@@ -1,0 +1,1201 @@
+cgpa,backlogs,degree,programming_languages,dsa_level,leetcode_solved,leetcode_streak,competitive_programming_rating,primary_domain,technical_skills_count,projects_count,major_projects,deployed_projects,github_repos,internship_type,internships_count,internship_months,certifications_count,hackathons_participated,hackathons_won,resume_score,communication_score,aptitude_score,technical_interview_score,open_source_contributions,github_activity,placement_status
+7.77,0,BTech CSE,2,Intermediate,116,7,1159,Other,3,1,0,0,8,None,0,0,1,2,0,65,5,5,5,2,Low,0
+6.36,0,BTech IT,1,Intermediate,137,74,1009,Data Science,6,1,0,1,6,Startup Internship,1,6,2,1,0,51,8,10,10,3,Low,1
+8.24,0,BTech CSE,2,Intermediate,48,13,1133,Full Stack Development,9,2,1,0,4,None,0,0,0,0,0,40,6,6,7,3,Low,1
+8.44,0,BTech CSE,3,Intermediate,35,15,947,Frontend Development,2,4,1,1,9,Virtual Internship,1,5,3,2,0,98,5,7,5,5,Low,1
+5.4,1,Other CS/IT,2,Intermediate,38,63,1010,Full Stack Development,3,1,0,0,2,Company Internship,1,4,1,2,0,67,6,6,6,4,High,0
+6.08,0,BTech CSE,3,Intermediate,212,33,887,Frontend Development,5,0,0,0,9,Startup Internship,2,4,0,0,0,59,7,6,7,3,Medium,1
+7.58,0,Other CS/IT,2,Advanced,132,38,1211,Data Science,9,2,0,0,7,None,0,0,3,2,0,54,7,5,7,3,High,1
+7.12,0,MCA,2,Intermediate,69,7,1034,Backend Development,6,3,1,2,8,Virtual Internship,2,8,3,1,0,82,7,9,8,2,Medium,1
+7.43,0,BCA,3,Beginner,189,26,909,AI / Machine Learning,8,3,1,1,7,Product-Based Company Internship,3,15,3,2,0,68,8,6,4,3,Medium,1
+6.55,1,BCA,4,Beginner,48,7,901,Mobile Development,2,1,0,0,7,Product-Based Company Internship,1,5,2,1,0,53,6,4,5,5,Medium,1
+8.37,2,BTech IT,4,Intermediate,85,12,922,Data Science,7,3,3,1,10,Company Internship,1,6,2,2,0,61,6,7,4,1,Medium,0
+8.27,0,BCA,4,Intermediate,31,81,958,Mobile Development,5,4,1,0,4,Product-Based Company Internship,2,8,3,5,0,71,8,6,5,2,Low,1
+7.52,0,BTech CSE,5,Advanced,183,10,935,Data Analytics,6,2,1,2,5,None,0,0,1,2,0,60,5,7,6,3,Medium,0
+8.63,1,Other CS/IT,5,Intermediate,44,37,805,Backend Development,6,1,0,0,5,None,0,0,3,1,0,78,6,6,4,2,Low,1
+7.94,2,BTech IT,2,Intermediate,45,11,1149,Other,4,2,1,1,6,None,0,0,3,2,1,98,4,5,7,2,Medium,1
+6.55,0,BTech CSE,4,Intermediate,118,12,1165,Data Science,6,1,0,1,11,None,0,0,3,1,0,60,9,8,7,1,Low,1
+7.84,1,BCA,2,Beginner,7,113,1414,Cybersecurity,4,0,0,0,5,Company Internship,1,4,2,4,1,62,10,9,4,3,Low,1
+6.44,0,BCA,2,Advanced,24,22,793,Full Stack Development,9,2,2,0,4,None,0,0,0,2,1,54,6,3,5,4,Medium,0
+8.37,0,BTech IT,2,Beginner,150,7,1123,Cybersecurity,5,5,2,2,9,Virtual Internship,1,6,3,1,0,64,8,6,5,6,Low,1
+7.4,1,BCA,2,Intermediate,38,38,454,Mobile Development,8,0,0,0,4,None,0,0,1,3,0,37,8,5,6,4,High,0
+7.26,1,BTech CSE,3,Advanced,382,53,1166,Backend Development,4,0,0,0,11,Company Internship,1,4,1,1,0,82,7,4,6,3,Medium,1
+6.74,1,BCA,6,Intermediate,102,40,571,Mobile Development,5,3,1,2,6,Company Internship,3,12,2,1,0,46,8,2,8,5,Medium,1
+8.73,0,BTech CSE,5,Advanced,15,20,694,Mobile Development,6,5,2,0,10,Company Internship,1,4,1,0,0,54,4,7,8,0,Low,1
+7.29,1,BTech CSE,4,Intermediate,249,21,1036,Cybersecurity,6,6,2,2,8,Virtual Internship,1,5,2,0,0,67,6,5,5,7,Medium,0
+7.0,0,BTech CSE,5,Advanced,102,15,788,Backend Development,10,2,0,1,10,Product-Based Company Internship,1,5,1,2,0,87,3,5,7,3,Low,1
+7.08,1,BTech IT,1,Intermediate,77,9,753,Cybersecurity,6,3,2,0,11,Product-Based Company Internship,1,3,0,1,0,53,5,8,8,3,Low,0
+8.01,0,BTech IT,4,Intermediate,101,29,824,Mobile Development,7,2,1,0,6,Company Internship,1,3,4,0,0,63,4,5,8,2,Medium,1
+7.83,0,BTech IT,3,Beginner,15,20,1140,AI / Machine Learning,7,1,0,1,7,Startup Internship,1,2,4,0,0,70,3,5,6,1,Low,0
+7.88,0,BTech CSE,4,Beginner,87,7,707,AI / Machine Learning,2,2,0,2,11,None,0,0,6,1,0,56,6,4,6,7,Medium,1
+7.9,1,BTech CSE,3,Intermediate,40,22,936,Backend Development,5,1,0,0,7,Company Internship,1,6,2,1,0,64,7,4,4,3,Medium,0
+9.7,0,BTech AIML,4,Beginner,83,13,852,Data Science,8,1,1,1,4,Product-Based Company Internship,2,6,2,2,0,42,5,9,5,3,High,1
+7.02,0,BTech CSE,3,Intermediate,60,28,1163,Cybersecurity,6,0,0,0,11,None,0,0,2,1,1,58,6,7,3,2,Medium,0
+6.91,0,BCA,2,Advanced,97,26,1170,Cybersecurity,3,3,1,0,5,None,0,0,1,2,0,84,5,8,8,5,Low,0
+6.6,2,Other CS/IT,1,Advanced,69,17,473,Frontend Development,3,3,1,0,4,None,0,0,4,0,0,78,7,5,6,7,High,0
+8.1,0,BTech IT,2,Beginner,57,23,1222,Frontend Development,7,2,0,0,9,MAANG / Top-Tier Tech Internship,2,8,2,0,0,59,5,7,6,7,Medium,1
+8.64,0,Other CS/IT,1,Advanced,36,24,791,Full Stack Development,1,1,1,0,13,Startup Internship,1,5,1,0,0,51,5,8,5,1,Low,1
+7.33,0,BTech CSE,5,Beginner,16,44,1011,Cloud / DevOps,4,2,0,1,4,MAANG / Top-Tier Tech Internship,1,3,2,0,0,63,8,7,4,4,Medium,1
+6.57,0,BTech CSE,2,Intermediate,12,22,706,AI / Machine Learning,7,1,0,0,9,Startup Internship,1,2,1,0,0,44,5,9,7,3,Medium,1
+6.58,0,BCA,3,Advanced,25,16,1046,Mobile Development,3,2,2,0,8,None,0,0,3,0,0,63,4,7,7,2,Low,0
+8.13,1,MCA,3,Beginner,142,19,1613,Mobile Development,2,4,2,2,7,Startup Internship,1,5,1,0,0,60,8,6,8,1,Medium,1
+8.23,0,MCA,4,Beginner,34,70,983,Frontend Development,11,1,0,0,10,None,0,0,0,1,0,59,4,2,3,2,High,0
+8.02,0,BTech CSE,1,Beginner,49,11,830,Cloud / DevOps,7,2,1,1,5,Virtual Internship,2,6,1,2,0,64,8,7,8,2,Medium,1
+6.75,0,MCA,2,Intermediate,50,20,890,Mobile Development,7,2,0,1,6,Virtual Internship,1,2,1,2,1,74,5,7,6,3,Low,1
+7.69,0,BTech IT,6,Advanced,61,20,568,Other,5,2,0,2,6,Startup Internship,2,6,2,0,0,50,7,8,7,1,Low,1
+7.57,0,BTech IT,4,Beginner,124,20,1327,Mobile Development,7,2,0,1,14,Virtual Internship,1,2,3,1,0,80,5,5,1,4,Medium,1
+7.68,1,BTech CSE,5,Beginner,68,8,1031,AI / Machine Learning,1,3,0,2,10,Virtual Internship,1,3,1,2,0,83,6,6,7,6,Low,1
+8.37,0,Other CS/IT,2,Intermediate,161,19,677,Other,4,5,2,3,12,Product-Based Company Internship,2,6,2,2,0,98,6,3,6,4,Low,1
+7.68,0,BTech CSE,1,Beginner,26,15,686,Backend Development,7,3,1,2,11,None,0,0,3,1,1,70,5,3,6,2,Medium,0
+8.16,1,MCA,3,Intermediate,149,28,954,Cybersecurity,5,4,1,0,6,Product-Based Company Internship,1,2,5,2,0,88,4,7,6,0,Medium,1
+7.52,2,BCA,4,Advanced,229,48,1192,AI / Machine Learning,3,2,1,1,7,Startup Internship,1,2,3,3,0,81,6,8,5,3,Low,0
+7.75,1,BCA,2,Intermediate,86,30,651,Other,10,3,1,1,5,Startup Internship,3,15,2,2,1,69,7,8,4,0,Medium,1
+8.11,1,BCA,2,Advanced,32,25,1239,Mobile Development,6,2,0,0,3,None,0,0,1,3,0,48,8,7,4,3,Low,1
+5.92,1,MCA,5,Intermediate,126,32,926,Data Analytics,7,7,2,2,7,None,0,0,0,0,0,79,5,10,6,6,Medium,0
+7.11,0,BTech CSE,5,Advanced,87,27,708,Backend Development,2,8,4,1,6,Company Internship,2,10,4,2,0,70,5,5,8,6,Medium,1
+6.96,0,BTech CSE,3,Beginner,110,23,828,Frontend Development,7,1,0,0,5,Product-Based Company Internship,1,4,4,0,0,93,6,8,8,0,Low,1
+6.78,1,BTech AIML,2,Beginner,164,43,1405,Other,7,2,2,1,4,Startup Internship,2,12,2,0,0,77,6,4,6,3,High,1
+7.16,0,BTech IT,2,Intermediate,64,18,589,Cybersecurity,5,1,1,0,9,None,0,0,1,1,0,82,6,1,5,1,Medium,0
+9.02,2,BTech CSE,5,Beginner,56,8,760,Data Analytics,4,2,1,2,8,Company Internship,1,3,3,1,0,57,6,5,10,4,High,1
+6.54,0,BTech CSE,5,Advanced,432,15,1198,Cybersecurity,5,3,2,1,6,Product-Based Company Internship,1,2,3,1,1,70,6,6,7,2,Low,1
+8.47,0,BTech IT,8,Intermediate,127,13,1006,Mobile Development,3,5,2,2,7,Company Internship,1,2,0,2,0,37,6,7,7,3,High,0
+5.68,1,BTech CSE,4,Advanced,185,83,744,AI / Machine Learning,6,3,2,0,5,None,0,0,2,2,0,74,2,6,4,2,Medium,1
+7.1,1,BTech CSE,3,Beginner,158,50,1201,Cybersecurity,7,4,2,3,4,Virtual Internship,2,6,0,1,0,84,6,7,6,2,Low,1
+7.62,0,Other CS/IT,2,Intermediate,186,25,1213,Mobile Development,2,4,1,0,4,Product-Based Company Internship,1,2,2,3,0,87,8,9,4,1,Medium,1
+8.07,0,BTech IT,1,Intermediate,113,13,1036,Data Science,7,3,0,2,6,None,0,0,3,2,0,61,9,7,10,3,High,1
+8.2,0,Other CS/IT,4,Beginner,171,42,791,Full Stack Development,6,3,2,0,4,None,0,0,1,2,1,39,8,5,5,2,High,0
+8.28,1,Other CS/IT,3,Intermediate,50,25,831,Mobile Development,8,8,2,1,10,Company Internship,1,3,2,2,0,58,7,2,5,2,Low,0
+7.08,0,BTech CSE,5,Intermediate,15,18,1024,AI / Machine Learning,6,2,1,0,9,Startup Internship,1,3,1,2,0,65,4,4,5,0,Low,1
+6.96,3,BCA,1,Advanced,39,25,609,AI / Machine Learning,4,5,4,2,4,None,0,0,2,0,0,72,5,9,5,3,Medium,0
+8.35,1,BTech AIML,3,Intermediate,77,19,1295,Mobile Development,7,2,0,1,6,Startup Internship,1,2,1,3,1,36,5,5,7,1,High,1
+7.25,0,BCA,8,Beginner,69,32,1392,Cybersecurity,6,3,1,1,4,Product-Based Company Internship,1,3,3,1,0,64,4,7,6,3,High,0
+6.11,0,BTech CSE,3,Intermediate,87,8,889,Full Stack Development,6,6,1,2,5,Product-Based Company Internship,1,6,2,2,0,50,5,7,6,6,Low,1
+6.26,1,BTech CSE,3,Intermediate,47,32,1043,Cybersecurity,7,4,1,1,7,None,0,0,3,2,0,88,5,6,7,4,Low,0
+6.48,0,BTech CSE,5,Beginner,9,19,1258,Backend Development,10,3,1,3,6,Product-Based Company Internship,1,2,2,2,0,31,4,6,3,3,Medium,1
+7.97,2,BTech AIML,5,Intermediate,62,43,1458,Data Analytics,5,2,0,0,8,Startup Internship,1,5,1,3,0,81,8,5,7,4,Low,0
+7.6,0,Other CS/IT,2,Beginner,22,51,1355,Cybersecurity,7,1,0,1,9,None,0,0,1,1,0,64,7,10,6,2,Low,0
+8.18,0,BCA,5,Beginner,85,58,499,Backend Development,5,0,0,0,6,None,0,0,1,0,0,35,6,4,5,6,Medium,0
+7.0,0,BCA,5,Intermediate,117,87,868,Backend Development,4,3,1,1,5,MAANG / Top-Tier Tech Internship,3,9,3,2,0,91,7,8,6,3,Low,1
+7.62,2,Other CS/IT,2,Beginner,61,57,1080,Other,4,3,1,1,6,None,0,0,1,1,0,86,7,8,6,6,Medium,0
+8.11,0,BCA,4,Intermediate,30,42,822,AI / Machine Learning,7,2,0,0,5,None,0,0,3,0,0,85,5,7,1,3,High,0
+7.13,1,BTech CSE,3,Beginner,91,9,1414,Other,5,6,1,2,3,Company Internship,4,16,3,1,0,67,9,6,8,1,Low,1
+7.93,0,MCA,3,Intermediate,447,2,1374,AI / Machine Learning,4,4,2,3,3,Company Internship,2,8,4,0,0,56,5,3,8,3,Medium,1
+6.75,0,BTech IT,2,Beginner,127,46,738,Cloud / DevOps,6,2,0,1,5,None,0,0,5,0,0,67,4,4,4,7,Medium,1
+7.07,1,BTech CSE,4,Advanced,134,11,908,Data Analytics,6,4,0,2,4,Company Internship,2,4,1,1,0,74,7,5,5,4,Medium,1
+7.05,1,BTech AIML,4,Beginner,56,120,755,Other,4,0,0,0,10,Company Internship,2,8,1,2,0,58,7,7,8,1,High,1
+6.19,1,Other CS/IT,1,Intermediate,42,6,899,Data Analytics,5,1,0,1,5,Company Internship,1,2,0,0,0,53,6,8,7,4,Low,0
+7.96,0,BTech CSE,4,Beginner,187,41,891,Data Analytics,4,2,1,0,11,Company Internship,2,8,2,3,0,73,8,7,7,1,High,1
+6.96,0,BTech AIML,1,Beginner,5,27,1198,Data Science,4,5,2,2,10,None,0,0,1,0,0,69,7,7,7,2,Medium,1
+7.46,0,BTech CSE,6,Intermediate,46,6,719,AI / Machine Learning,7,3,1,1,7,Product-Based Company Internship,1,6,4,0,0,80,5,8,7,3,Low,1
+7.95,0,BTech CSE,2,Advanced,265,27,270,Data Science,11,2,1,0,9,Startup Internship,1,4,4,1,0,89,5,2,4,4,Medium,1
+7.92,0,BTech CSE,1,Advanced,81,13,533,Data Science,11,0,0,0,5,Virtual Internship,2,6,4,1,0,79,7,2,5,8,Medium,1
+8.15,0,BCA,2,Beginner,18,22,683,Mobile Development,5,2,1,1,6,None,0,0,6,1,0,49,7,3,8,4,Low,1
+7.35,0,MCA,2,Beginner,120,22,780,Full Stack Development,6,3,2,0,7,Startup Internship,1,6,2,0,0,66,8,8,7,4,High,1
+7.01,1,BTech CSE,4,Intermediate,62,13,999,Data Analytics,3,4,2,2,6,None,0,0,2,3,3,72,8,2,6,4,Low,1
+7.37,2,BTech IT,1,Intermediate,13,17,669,Data Analytics,4,2,1,1,3,Startup Internship,1,5,2,1,0,78,4,6,5,5,Low,0
+5.68,1,BTech CSE,1,Beginner,104,12,635,Mobile Development,8,7,1,3,9,None,0,0,0,1,0,79,6,4,8,6,Medium,0
+5.93,1,BTech CSE,3,Intermediate,92,4,708,Cloud / DevOps,10,3,1,1,5,Company Internship,1,5,0,3,0,65,4,6,4,4,Medium,1
+6.06,0,BTech AIML,2,Intermediate,88,25,660,Data Science,3,1,1,0,10,None,0,0,1,3,0,59,9,6,9,7,Medium,1
+6.4,0,BCA,3,Intermediate,126,57,806,Frontend Development,5,5,1,1,10,Startup Internship,1,2,6,0,0,81,5,7,5,4,Medium,1
+7.87,0,BCA,2,Intermediate,28,12,795,AI / Machine Learning,6,5,1,2,8,Company Internship,1,2,0,2,0,72,7,5,4,4,Medium,1
+6.5,2,BTech IT,3,Intermediate,112,76,1129,Backend Development,11,7,3,2,10,Virtual Internship,1,2,4,1,0,70,5,7,6,2,Medium,1
+7.05,1,BTech AIML,3,Beginner,97,86,693,Backend Development,5,2,2,1,6,Product-Based Company Internship,1,5,1,0,0,55,3,9,6,2,Medium,1
+8.81,1,BTech CSE,3,Intermediate,184,16,857,Mobile Development,8,0,0,0,3,Startup Internship,1,6,4,2,0,97,4,8,6,2,Low,1
+7.08,2,BTech CSE,5,Beginner,45,20,808,Data Science,5,3,0,2,9,Company Internship,3,12,0,1,0,70,6,5,4,5,Low,1
+8.22,0,Other CS/IT,1,Intermediate,207,17,1160,Mobile Development,7,2,1,0,6,Virtual Internship,1,4,2,3,1,65,7,5,7,3,High,1
+6.47,1,MCA,3,Intermediate,156,9,910,Frontend Development,9,5,1,1,8,Company Internship,1,6,2,2,0,70,7,6,8,5,Medium,0
+7.23,0,Other CS/IT,3,Intermediate,78,20,1223,Other,4,1,1,0,4,Product-Based Company Internship,3,18,0,2,0,64,4,10,6,10,Medium,1
+6.45,1,Other CS/IT,3,Beginner,88,18,650,Data Science,6,6,4,2,10,Virtual Internship,2,10,4,0,0,47,7,6,3,2,Medium,0
+7.09,0,BCA,2,Beginner,6,25,937,Backend Development,8,5,3,1,4,MAANG / Top-Tier Tech Internship,1,4,2,1,0,70,8,8,6,4,Low,1
+8.33,0,Other CS/IT,5,Intermediate,86,26,800,AI / Machine Learning,4,5,3,1,4,None,0,0,0,0,0,44,7,8,4,4,Low,1
+5.64,0,BTech IT,1,Intermediate,148,8,631,Cybersecurity,6,4,3,0,8,Product-Based Company Internship,1,4,3,2,1,68,6,7,3,5,Low,1
+7.91,1,BTech CSE,1,Advanced,69,35,932,Mobile Development,4,4,3,1,12,Startup Internship,2,10,3,0,0,42,6,8,5,1,Medium,1
+7.7,0,BTech CSE,4,Intermediate,184,19,1401,Frontend Development,5,1,0,0,5,None,0,0,5,3,1,34,7,4,9,4,Low,1
+6.83,0,BTech CSE,1,Advanced,121,10,728,Other,9,2,1,1,10,Startup Internship,1,5,2,2,0,75,9,4,6,0,Low,1
+5.93,1,BTech CSE,3,Beginner,320,19,917,Frontend Development,10,5,0,2,7,None,0,0,2,1,0,49,9,6,6,1,High,0
+7.53,2,BTech IT,2,Intermediate,48,26,609,Backend Development,7,4,1,1,4,Product-Based Company Internship,1,2,3,0,0,73,7,8,7,2,Medium,1
+6.89,3,BCA,2,Beginner,138,64,571,Mobile Development,5,3,1,1,5,Company Internship,1,3,1,2,0,69,6,8,7,5,Low,0
+7.69,1,MCA,3,Intermediate,23,57,745,Data Analytics,4,3,0,2,7,Company Internship,1,3,1,1,0,68,6,6,3,2,Low,0
+7.47,0,BTech AIML,3,Beginner,74,15,833,Data Science,7,2,2,1,6,None,0,0,1,1,0,57,7,8,9,5,Medium,0
+9.13,3,BTech CSE,5,Beginner,127,20,845,Other,3,4,1,2,8,MAANG / Top-Tier Tech Internship,3,9,1,1,0,64,7,5,6,3,Low,1
+7.2,0,BCA,3,Intermediate,144,12,891,Mobile Development,7,3,0,1,4,Product-Based Company Internship,1,3,5,1,0,56,6,5,8,2,Low,1
+6.38,0,BTech IT,4,Intermediate,64,30,521,Other,4,6,1,1,4,Company Internship,2,10,3,1,0,80,10,4,5,2,High,1
+7.64,0,BTech CSE,3,Beginner,198,16,787,Backend Development,10,2,0,1,11,Virtual Internship,1,4,2,3,0,59,5,6,3,2,Medium,1
+7.68,0,BTech IT,8,Beginner,228,20,1080,Cybersecurity,3,4,0,0,8,Startup Internship,1,4,1,0,0,62,9,5,6,1,High,1
+8.88,0,BTech IT,2,Intermediate,49,47,597,Backend Development,4,1,0,1,6,None,0,0,4,4,0,77,3,8,4,2,Medium,0
+8.33,0,BTech CSE,1,Beginner,76,8,858,Cybersecurity,7,5,1,2,7,Product-Based Company Internship,1,6,1,0,0,57,6,7,8,0,Low,1
+7.82,1,MCA,7,Beginner,69,57,1026,Data Analytics,7,1,1,0,6,None,0,0,3,2,1,39,6,6,4,4,Medium,0
+8.99,1,BCA,2,Intermediate,56,32,747,Data Analytics,5,3,1,1,8,None,0,0,2,2,1,50,7,6,6,5,Low,1
+6.2,0,BCA,6,Beginner,218,55,1039,Frontend Development,11,4,2,2,12,None,0,0,1,1,0,82,6,5,7,2,Low,0
+6.78,0,BTech CSE,4,Intermediate,216,39,555,Cybersecurity,10,2,1,0,5,Virtual Internship,1,6,2,0,0,67,9,3,7,6,Low,1
+6.48,0,MCA,3,Intermediate,71,44,1181,Backend Development,5,2,0,0,9,Startup Internship,2,12,2,2,0,70,6,4,5,2,High,0
+7.04,1,BCA,1,Beginner,138,24,1045,Data Analytics,6,4,0,3,5,Company Internship,2,8,1,2,0,70,5,8,3,2,Medium,0
+6.0,0,BTech CSE,5,Beginner,182,10,964,Frontend Development,1,5,3,1,6,Product-Based Company Internship,1,4,1,2,1,93,5,6,3,3,Medium,1
+8.12,2,BCA,1,Beginner,105,14,1242,Other,8,2,1,0,7,None,0,0,4,5,0,35,6,4,5,7,Medium,0
+7.22,0,BTech AIML,5,Beginner,67,12,864,AI / Machine Learning,11,2,0,0,10,None,0,0,0,1,1,64,8,9,4,4,Low,1
+5.91,0,BTech IT,3,Beginner,46,3,789,Mobile Development,7,4,2,1,9,Virtual Internship,2,12,2,2,0,66,8,9,6,7,Medium,0
+6.38,0,BTech CSE,2,Advanced,147,47,1307,Mobile Development,13,4,1,1,4,Company Internship,1,3,1,0,0,66,4,8,5,1,Low,1
+7.78,0,BTech AIML,1,Advanced,25,22,1429,Data Analytics,3,1,0,0,6,Product-Based Company Internship,1,6,0,1,0,78,5,7,4,5,Low,1
+8.33,0,BTech CSE,4,Intermediate,69,11,770,Frontend Development,4,6,1,4,4,None,0,0,3,0,0,78,5,7,4,0,Low,1
+9.55,1,BTech CSE,2,Intermediate,59,84,920,Backend Development,10,3,2,0,6,None,0,0,5,2,0,63,6,6,3,0,Low,0
+10.0,1,BTech CSE,3,Intermediate,24,108,1222,Cloud / DevOps,5,2,0,0,8,Product-Based Company Internship,2,12,1,2,0,41,8,6,6,2,Medium,1
+7.89,1,Other CS/IT,1,Advanced,81,7,930,Data Analytics,2,9,3,2,3,Startup Internship,1,5,0,1,0,98,7,7,5,3,Medium,1
+6.41,2,BTech IT,1,Beginner,74,20,1105,Data Analytics,11,5,1,1,7,Virtual Internship,2,4,0,2,0,66,7,7,6,1,Medium,0
+5.21,0,BTech IT,1,Beginner,37,19,1153,Backend Development,7,4,0,0,9,None,0,0,8,1,0,67,8,7,6,3,High,0
+7.73,0,BTech IT,3,Beginner,212,11,804,Data Analytics,7,1,0,0,8,None,0,0,4,5,2,85,5,1,6,1,Low,0
+6.6,0,Other CS/IT,1,Beginner,148,46,1059,Full Stack Development,5,2,1,1,7,None,0,0,2,1,0,60,4,8,7,6,Medium,1
+7.01,1,BTech AIML,2,Beginner,89,3,948,Data Science,4,4,2,0,8,Company Internship,3,15,2,1,1,85,5,6,3,1,Low,1
+6.81,1,Other CS/IT,1,Advanced,164,70,634,Full Stack Development,6,5,2,3,5,Company Internship,1,3,2,0,0,61,8,4,7,5,Low,0
+7.3,0,BTech IT,2,Advanced,192,25,693,Cloud / DevOps,10,5,1,3,5,Virtual Internship,1,5,1,1,0,93,7,6,7,0,High,1
+8.57,0,BTech CSE,3,Beginner,219,80,780,Data Analytics,10,3,0,1,10,Startup Internship,1,4,1,0,0,73,7,7,6,3,Medium,1
+7.61,1,BTech AIML,2,Intermediate,48,23,1191,Cybersecurity,7,0,0,0,9,None,0,0,2,0,0,56,8,3,5,2,Medium,0
+7.28,0,BTech IT,2,Intermediate,164,19,1200,Data Science,4,1,0,1,6,None,0,0,2,2,0,98,7,5,6,4,Low,0
+6.36,0,MCA,2,Intermediate,75,49,1145,Frontend Development,7,2,1,1,7,None,0,0,1,2,0,75,6,4,7,2,High,1
+5.69,1,MCA,4,Intermediate,102,79,1064,Backend Development,9,1,0,0,11,None,0,0,0,0,0,57,4,4,4,1,Medium,0
+6.94,1,BTech IT,3,Beginner,50,71,1057,Cybersecurity,2,4,2,1,8,MAANG / Top-Tier Tech Internship,2,12,3,1,0,45,8,7,7,5,Low,1
+7.39,0,Other CS/IT,2,Advanced,86,5,1022,Other,7,0,0,0,10,None,0,0,2,3,0,76,6,5,9,3,Low,0
+9.31,0,BTech AIML,4,Advanced,166,59,1056,Full Stack Development,5,2,0,0,6,None,0,0,3,0,0,87,6,6,6,2,Medium,1
+7.59,0,BTech CSE,2,Intermediate,258,18,1074,Cloud / DevOps,6,2,1,1,7,Company Internship,1,3,1,3,0,72,6,7,8,4,Low,1
+8.48,0,BTech AIML,1,Intermediate,79,21,585,Data Science,6,4,2,2,7,Virtual Internship,2,12,3,1,0,71,9,5,7,3,Low,1
+6.93,0,BTech CSE,2,Intermediate,38,18,745,Backend Development,7,4,2,1,4,None,0,0,1,0,0,89,8,7,6,2,Low,1
+6.21,1,MCA,2,Beginner,284,14,682,Data Analytics,11,2,1,0,4,None,0,0,2,2,0,75,6,9,5,3,Low,1
+6.44,0,BTech CSE,2,Beginner,46,20,1238,Other,9,0,0,0,15,None,0,0,4,1,0,56,7,8,5,3,Low,0
+6.69,0,BTech IT,3,Intermediate,16,10,1380,Frontend Development,5,4,1,2,5,None,0,0,3,1,0,57,8,7,4,3,Medium,0
+9.68,0,BTech AIML,2,Beginner,54,59,386,Cybersecurity,9,3,1,3,2,Company Internship,2,12,0,3,0,74,7,8,8,2,Medium,1
+6.59,1,BTech CSE,2,Advanced,186,39,1357,Full Stack Development,4,3,3,0,7,Virtual Internship,2,4,1,2,1,74,7,7,5,3,Low,1
+8.33,1,BTech CSE,1,Intermediate,43,28,973,Mobile Development,4,3,0,0,6,None,0,0,1,1,0,82,3,8,9,4,High,1
+6.5,1,BCA,6,Intermediate,29,18,1213,Full Stack Development,2,3,2,0,6,Company Internship,1,3,0,0,0,72,8,4,7,5,Low,0
+8.43,1,BTech CSE,4,Beginner,95,15,1082,Full Stack Development,4,2,2,2,4,None,0,0,1,5,0,76,5,6,7,5,Medium,1
+7.85,0,BTech IT,1,Advanced,258,33,1325,Full Stack Development,7,3,1,1,6,Virtual Internship,1,5,0,0,0,71,3,7,4,3,Medium,1
+7.29,1,BTech IT,1,Beginner,123,29,1005,Cybersecurity,7,2,1,0,4,None,0,0,4,1,1,80,3,6,7,3,Medium,1
+7.41,1,BTech CSE,1,Beginner,25,51,596,Data Analytics,2,2,0,1,10,None,0,0,3,1,1,77,5,10,6,4,Low,1
+6.76,1,BTech CSE,6,Beginner,351,15,923,Cloud / DevOps,8,2,1,1,1,Startup Internship,1,6,1,2,0,62,7,6,5,6,Medium,1
+7.92,1,MCA,5,Intermediate,113,14,1084,Frontend Development,3,4,3,0,7,None,0,0,3,4,0,63,8,3,5,4,Medium,1
+6.97,1,Other CS/IT,5,Advanced,173,38,894,Other,8,1,1,1,4,None,0,0,0,2,1,71,7,6,4,3,Low,0
+6.16,1,BTech CSE,2,Beginner,19,44,1121,Cybersecurity,6,0,0,0,6,Virtual Internship,2,6,0,4,2,68,9,8,6,1,Low,0
+6.11,0,Other CS/IT,4,Advanced,312,103,933,Data Science,9,3,0,1,9,Product-Based Company Internship,2,4,2,1,1,86,6,5,6,3,Medium,1
+7.63,1,BTech AIML,5,Beginner,63,5,795,Cybersecurity,4,3,2,0,8,Startup Internship,1,6,2,1,0,69,6,6,4,3,Low,0
+9.11,1,BCA,2,Intermediate,18,61,668,Frontend Development,5,2,0,2,5,None,0,0,4,1,0,45,3,6,7,7,Low,1
+7.62,0,BCA,2,Beginner,104,26,848,Backend Development,5,3,1,0,11,None,0,0,2,1,0,48,5,6,10,1,Low,0
+7.33,1,BCA,5,Intermediate,173,16,1003,Full Stack Development,5,5,1,0,6,Virtual Internship,1,4,0,1,0,62,3,5,4,2,Medium,0
+7.75,0,MCA,2,Intermediate,137,33,441,Frontend Development,8,4,1,1,5,None,0,0,1,1,0,77,4,8,6,2,Medium,0
+8.82,1,BTech AIML,1,Intermediate,135,32,747,Cybersecurity,7,1,0,0,6,None,0,0,1,3,0,55,7,10,9,2,Medium,1
+7.68,1,BTech AIML,1,Beginner,128,16,431,Data Science,5,4,1,1,11,Startup Internship,1,6,3,0,0,76,4,5,5,7,Medium,0
+7.02,0,BTech IT,3,Advanced,97,5,790,Cloud / DevOps,2,2,2,0,5,Product-Based Company Internship,1,2,0,2,1,54,4,4,7,8,Low,1
+8.61,1,BTech CSE,3,Advanced,19,62,1261,Cybersecurity,2,3,0,0,8,Company Internship,1,3,1,0,0,68,3,5,7,3,Low,1
+7.9,0,BCA,2,Intermediate,74,13,642,Mobile Development,9,0,0,0,9,None,0,0,3,1,0,72,8,9,7,1,Medium,0
+9.06,0,BTech CSE,2,Intermediate,66,11,1133,AI / Machine Learning,6,2,2,2,4,Company Internship,1,5,0,2,0,49,9,6,9,3,Low,1
+7.64,0,BTech CSE,2,Intermediate,220,14,1691,AI / Machine Learning,8,1,0,0,3,Virtual Internship,1,3,0,3,0,72,6,7,3,1,Medium,0
+6.16,2,BTech CSE,5,Beginner,186,42,1328,Frontend Development,7,3,0,1,6,Company Internship,4,8,1,0,0,90,8,4,6,3,Medium,1
+6.01,0,BTech CSE,1,Advanced,59,18,985,Cybersecurity,1,3,0,0,8,Startup Internship,1,5,2,2,1,63,4,9,5,4,Medium,0
+9.18,0,BCA,5,Beginner,154,14,1173,Other,2,3,2,2,3,Company Internship,4,12,3,1,1,67,8,6,6,3,Low,1
+9.26,0,BCA,1,Intermediate,83,31,594,Data Analytics,3,2,1,0,6,Virtual Internship,2,12,2,2,0,70,5,7,6,3,Low,0
+7.26,0,BTech IT,2,Beginner,16,28,541,Data Science,5,5,0,0,5,Company Internship,1,3,2,0,0,67,8,5,5,4,Medium,1
+7.05,0,BTech CSE,5,Beginner,6,15,957,Cybersecurity,5,7,2,4,4,Startup Internship,1,6,2,1,0,66,6,4,4,1,Low,1
+8.98,0,BTech IT,5,Intermediate,141,5,1054,AI / Machine Learning,6,5,2,1,6,Startup Internship,3,18,3,2,1,65,3,6,4,2,Low,1
+6.29,0,BTech IT,3,Intermediate,33,41,1235,Data Science,8,2,1,1,5,Startup Internship,1,2,1,1,0,42,5,6,10,1,Low,1
+6.51,0,BCA,1,Advanced,33,29,802,Cybersecurity,8,2,1,1,7,None,0,0,2,3,0,73,7,8,4,2,Medium,0
+8.13,1,BTech AIML,2,Advanced,47,3,1000,AI / Machine Learning,3,5,3,2,7,Virtual Internship,1,5,1,1,0,50,3,3,8,3,High,1
+7.04,0,BTech AIML,1,Beginner,143,68,991,Other,5,5,1,0,4,None,0,0,2,0,0,72,7,4,4,3,Medium,0
+7.44,2,BTech AIML,1,Beginner,188,3,916,Frontend Development,4,3,0,2,9,None,0,0,1,1,0,77,4,5,6,3,Low,1
+7.28,0,Other CS/IT,3,Intermediate,185,12,931,Data Science,6,4,1,1,4,Virtual Internship,1,5,3,0,0,72,7,6,9,2,Medium,1
+7.8,1,BCA,1,Intermediate,14,13,728,Data Science,9,4,3,0,5,Virtual Internship,2,6,1,0,0,53,4,4,7,4,Medium,1
+8.93,0,BTech AIML,4,Intermediate,46,15,1023,AI / Machine Learning,7,3,1,1,4,None,0,0,3,1,0,71,7,6,3,1,Low,0
+7.55,0,BTech IT,3,Advanced,39,15,1001,Other,5,3,0,0,5,None,0,0,6,2,0,63,8,5,5,3,High,1
+8.13,0,BTech CSE,6,Intermediate,143,8,836,Data Science,4,3,2,1,3,Virtual Internship,2,8,2,3,0,57,6,6,6,6,High,1
+5.3,0,Other CS/IT,6,Beginner,46,27,1123,Cybersecurity,11,2,1,1,8,MAANG / Top-Tier Tech Internship,2,12,1,3,1,97,6,5,8,4,Medium,1
+7.4,0,BTech IT,3,Intermediate,78,46,1217,Backend Development,6,2,0,0,8,Startup Internship,1,4,4,1,0,53,9,4,6,2,Low,1
+6.56,1,BTech CSE,3,Intermediate,153,26,1126,AI / Machine Learning,9,4,0,0,8,Company Internship,1,3,2,0,0,73,5,7,6,2,Low,0
+6.17,0,Other CS/IT,4,Intermediate,90,30,679,Data Science,8,4,2,1,11,Virtual Internship,1,4,1,2,0,89,6,8,9,3,Low,1
+6.53,0,BCA,4,Beginner,112,18,976,Data Analytics,3,4,2,1,7,None,0,0,0,0,0,72,7,8,9,4,Medium,0
+7.1,0,BTech CSE,4,Intermediate,76,26,713,Backend Development,7,2,0,1,4,None,0,0,2,0,0,57,7,8,7,4,Medium,1
+8.41,0,BTech CSE,2,Intermediate,174,31,975,AI / Machine Learning,9,1,0,1,12,Virtual Internship,1,4,1,0,0,58,6,8,5,3,Medium,1
+6.06,0,BTech CSE,4,Beginner,187,39,714,Cloud / DevOps,9,3,0,1,9,Product-Based Company Internship,1,6,2,2,0,45,4,6,1,4,High,1
+7.48,0,BTech AIML,4,Intermediate,128,14,1282,Backend Development,4,1,1,0,5,None,0,0,1,0,0,67,8,9,4,3,High,1
+6.94,2,BTech CSE,3,Beginner,187,12,1154,Mobile Development,3,5,1,1,7,Virtual Internship,1,5,1,1,0,68,4,7,3,5,Low,1
+7.11,1,Other CS/IT,5,Intermediate,429,2,1250,Data Science,5,5,1,1,4,Company Internship,1,4,0,1,0,62,10,4,6,0,Medium,1
+8.5,2,Other CS/IT,5,Intermediate,151,81,1223,Other,10,6,2,0,9,Company Internship,1,6,3,2,1,87,4,5,8,1,High,1
+8.02,2,BTech AIML,5,Advanced,85,77,880,Backend Development,9,2,2,1,7,Startup Internship,2,12,1,1,1,65,5,6,9,2,High,1
+8.85,0,BTech AIML,4,Beginner,114,22,839,Cybersecurity,6,1,0,0,7,None,0,0,2,0,0,43,7,8,8,2,Medium,0
+7.29,0,BTech IT,2,Beginner,200,23,1403,Data Science,10,3,1,1,7,Product-Based Company Internship,1,5,2,2,0,89,7,6,5,4,Low,1
+6.72,0,BTech CSE,3,Beginner,63,64,907,Full Stack Development,5,3,1,0,4,Virtual Internship,1,5,2,0,0,49,5,4,6,2,Medium,1
+7.21,0,BCA,3,Intermediate,58,8,598,Mobile Development,5,2,1,0,9,None,0,0,5,1,0,74,9,8,7,2,Medium,1
+7.7,0,BTech CSE,3,Beginner,113,11,1212,Backend Development,2,5,3,1,10,Product-Based Company Internship,2,10,4,0,0,76,7,4,3,0,Low,0
+7.64,0,BTech CSE,3,Intermediate,84,67,987,Frontend Development,4,0,0,0,10,Product-Based Company Internship,1,3,2,0,0,65,6,7,4,2,High,1
+6.31,0,BTech IT,5,Beginner,39,18,1342,Data Analytics,3,1,1,0,5,Product-Based Company Internship,1,6,1,1,0,81,7,6,5,4,Medium,0
+7.55,1,BTech CSE,1,Beginner,100,10,1013,Mobile Development,6,0,0,0,5,Startup Internship,2,12,3,0,0,68,8,4,10,5,High,0
+7.69,0,BTech IT,2,Intermediate,229,33,945,Backend Development,10,3,1,1,1,Product-Based Company Internship,1,5,0,2,0,61,9,9,7,2,Low,1
+10.0,4,BCA,2,Intermediate,125,14,1347,Cloud / DevOps,5,4,1,2,8,None,0,0,5,1,0,35,7,6,4,2,Medium,1
+9.42,0,MCA,4,Advanced,32,59,550,Full Stack Development,5,1,0,1,5,Product-Based Company Internship,1,6,0,1,0,41,4,4,5,3,Medium,1
+6.55,0,BTech AIML,2,Intermediate,140,25,798,Frontend Development,6,4,2,1,8,Company Internship,1,4,1,0,0,98,4,6,7,2,Low,1
+7.15,0,MCA,1,Intermediate,70,14,719,Mobile Development,7,3,1,0,12,Virtual Internship,1,6,1,0,0,78,4,3,6,1,High,0
+5.91,1,BTech IT,4,Intermediate,338,15,379,Full Stack Development,5,2,0,1,6,None,0,0,2,1,0,85,5,7,5,4,Medium,0
+6.83,0,MCA,2,Intermediate,132,32,1177,AI / Machine Learning,8,1,0,1,9,Company Internship,1,3,3,2,1,98,6,8,7,1,Medium,1
+7.78,0,BTech AIML,4,Beginner,53,20,805,Data Analytics,6,7,1,0,9,Virtual Internship,4,8,0,1,0,61,7,10,8,3,High,1
+8.72,0,BTech CSE,4,Intermediate,148,18,1185,Full Stack Development,9,6,3,0,9,MAANG / Top-Tier Tech Internship,1,4,3,0,0,65,8,6,8,2,Medium,1
+6.68,0,Other CS/IT,3,Intermediate,106,40,1051,Other,6,4,1,1,4,Product-Based Company Internship,2,4,1,0,0,42,3,5,5,0,Medium,0
+6.76,0,BTech CSE,1,Beginner,214,65,1108,Data Analytics,6,1,0,0,6,Company Internship,1,5,3,0,0,62,6,6,6,4,Low,1
+5.2,0,BTech CSE,1,Intermediate,58,36,832,AI / Machine Learning,7,1,0,0,4,None,0,0,0,0,0,62,7,9,5,2,Medium,1
+7.28,1,BTech CSE,2,Intermediate,132,13,751,Other,6,2,0,0,8,Company Internship,2,4,1,0,0,61,2,7,8,5,Medium,0
+6.33,1,BTech IT,1,Intermediate,19,9,973,Data Analytics,7,4,1,3,9,Company Internship,1,3,0,2,2,83,7,8,5,4,Medium,1
+6.89,0,BTech IT,4,Beginner,97,38,1189,Cloud / DevOps,6,3,2,1,10,Virtual Internship,4,16,1,1,1,77,10,7,3,4,Low,1
+6.53,0,BTech AIML,6,Intermediate,31,36,937,Full Stack Development,9,3,1,1,9,None,0,0,0,0,0,81,8,7,7,2,High,1
+7.35,1,Other CS/IT,2,Advanced,103,17,767,Frontend Development,5,0,0,0,7,Company Internship,1,2,1,2,0,48,7,4,7,2,Medium,1
+5.6,1,BTech IT,3,Beginner,121,20,638,Full Stack Development,4,2,1,0,10,None,0,0,2,3,3,67,6,3,5,0,Medium,0
+5.91,1,BTech AIML,4,Intermediate,128,13,1003,Data Analytics,5,5,1,2,3,None,0,0,2,0,0,72,7,3,9,5,Medium,1
+9.69,0,BTech IT,4,Beginner,58,9,806,Cybersecurity,6,4,3,2,3,None,0,0,3,1,0,95,9,4,5,3,Low,1
+6.1,0,MCA,4,Beginner,99,14,931,Other,4,10,5,0,12,None,0,0,6,1,0,68,6,4,8,2,Medium,1
+6.3,1,BTech CSE,7,Advanced,197,1,888,Data Analytics,2,7,3,2,8,Startup Internship,1,2,1,1,0,64,8,9,4,2,Medium,1
+9.38,0,BTech CSE,1,Intermediate,277,52,834,Full Stack Development,9,6,3,1,7,None,0,0,3,2,0,83,7,5,6,5,Medium,1
+10.0,0,BTech AIML,3,Intermediate,102,7,1026,Cloud / DevOps,5,4,2,1,7,Startup Internship,2,8,3,4,1,63,9,6,5,4,Medium,1
+6.22,0,BCA,6,Beginner,200,23,1094,Cloud / DevOps,4,4,2,2,2,Product-Based Company Internship,1,5,3,3,1,74,8,6,6,2,Low,1
+7.06,2,MCA,1,Advanced,42,3,1461,Data Analytics,3,3,0,1,8,Startup Internship,1,3,1,3,0,73,7,6,7,4,Medium,1
+7.81,1,BTech AIML,4,Beginner,66,35,1147,Mobile Development,3,4,1,2,10,Startup Internship,1,5,4,1,0,59,7,6,5,1,Low,0
+9.27,0,MCA,1,Intermediate,110,43,1364,Data Analytics,9,6,1,1,11,None,0,0,0,0,0,56,6,4,5,6,Low,1
+6.41,0,BTech IT,3,Beginner,84,24,737,Mobile Development,3,0,0,0,7,Virtual Internship,1,3,1,2,0,66,8,7,6,7,Medium,0
+7.19,1,BTech CSE,5,Beginner,77,22,534,Data Science,5,2,1,1,4,Startup Internship,1,2,2,2,0,60,5,5,10,5,Medium,1
+8.27,0,BTech CSE,1,Intermediate,186,13,946,Frontend Development,6,3,1,1,9,Product-Based Company Internship,1,2,4,1,0,44,7,5,6,1,Low,1
+7.91,0,BTech CSE,3,Beginner,36,51,1173,Full Stack Development,8,4,3,0,2,Product-Based Company Internship,1,3,2,3,1,77,6,6,6,4,Medium,1
+7.06,1,BTech IT,2,Intermediate,39,5,1132,Other,9,4,0,2,9,Virtual Internship,1,3,2,1,1,75,4,8,7,3,High,1
+7.31,0,BTech AIML,3,Beginner,26,16,1265,Data Science,5,3,1,0,4,None,0,0,3,0,0,55,7,5,3,5,Low,0
+6.01,1,BTech IT,3,Intermediate,113,12,290,AI / Machine Learning,6,4,2,0,7,Company Internship,1,4,3,4,1,53,4,6,8,1,Medium,1
+7.2,0,BTech AIML,3,Intermediate,70,12,1276,Backend Development,10,5,3,2,8,Product-Based Company Internship,2,4,2,2,0,73,6,7,7,5,High,1
+7.17,0,BTech AIML,1,Intermediate,174,50,1037,Full Stack Development,5,3,2,0,8,Product-Based Company Internship,1,5,2,2,0,92,8,7,3,0,High,0
+7.69,0,BCA,1,Beginner,106,21,549,Other,4,5,1,0,4,MAANG / Top-Tier Tech Internship,1,3,4,1,0,81,7,6,10,3,Medium,1
+6.87,0,BCA,3,Intermediate,57,13,1138,Full Stack Development,4,5,4,0,4,None,0,0,2,4,0,84,7,4,6,1,Medium,1
+7.95,1,BTech IT,2,Advanced,50,29,994,Backend Development,5,0,0,0,7,Company Internship,1,2,1,1,0,61,5,6,4,2,Low,1
+8.51,2,BTech IT,4,Beginner,80,28,1049,Data Science,7,3,3,2,3,None,0,0,1,4,1,72,8,4,7,1,Medium,1
+7.61,0,BTech AIML,4,Beginner,31,42,1210,AI / Machine Learning,10,0,0,0,8,None,0,0,2,2,0,64,5,3,4,7,High,0
+7.82,1,BTech AIML,4,Advanced,189,32,1062,Full Stack Development,5,5,4,0,7,Company Internship,1,4,2,3,0,55,8,5,3,1,Low,1
+7.51,1,BTech IT,2,Beginner,68,22,567,AI / Machine Learning,4,6,2,1,11,None,0,0,4,0,0,69,9,5,6,3,Low,1
+7.45,0,BTech IT,2,Intermediate,22,23,913,Mobile Development,5,7,4,1,5,Virtual Internship,1,6,2,0,0,53,4,10,6,5,Low,1
+6.69,0,BCA,3,Intermediate,215,31,529,Backend Development,5,3,0,0,8,None,0,0,3,1,0,55,6,8,3,3,Medium,1
+7.78,0,BCA,2,Beginner,81,10,1119,Cybersecurity,11,5,1,1,6,None,0,0,2,2,1,59,6,8,5,5,Low,1
+7.35,0,BTech CSE,6,Intermediate,139,27,1313,AI / Machine Learning,6,2,0,1,6,None,0,0,1,4,1,61,7,5,4,3,Medium,1
+9.65,0,BTech IT,4,Intermediate,58,64,627,Full Stack Development,9,2,1,1,4,Startup Internship,1,5,1,4,1,66,5,6,5,5,Medium,1
+9.1,0,Other CS/IT,6,Beginner,221,24,775,Frontend Development,3,4,3,2,8,None,0,0,3,1,1,35,4,10,7,4,High,0
+7.86,3,BTech CSE,2,Advanced,44,17,721,Cybersecurity,5,2,1,1,6,Startup Internship,3,9,2,1,0,52,6,5,6,3,High,0
+6.65,0,MCA,5,Beginner,70,17,832,Data Science,7,6,2,1,6,Company Internship,1,5,1,2,1,90,5,7,6,1,Medium,1
+6.28,0,BTech CSE,4,Intermediate,15,30,1057,Other,3,2,1,0,12,None,0,0,1,1,0,66,6,9,3,2,Medium,0
+8.7,0,BTech AIML,1,Advanced,217,26,835,Mobile Development,6,4,1,1,5,Product-Based Company Internship,1,2,1,0,0,74,8,5,6,4,Medium,1
+7.73,1,BTech IT,1,Beginner,52,36,1120,Full Stack Development,1,3,1,1,3,None,0,0,3,1,0,72,4,6,4,2,Medium,0
+7.95,0,BTech CSE,1,Advanced,115,14,1227,AI / Machine Learning,5,6,2,2,9,Product-Based Company Internship,1,5,0,0,0,64,6,6,3,3,Medium,1
+5.62,1,Other CS/IT,2,Beginner,127,20,1236,Mobile Development,10,2,1,0,12,MAANG / Top-Tier Tech Internship,1,3,3,1,1,53,5,5,8,4,High,1
+8.42,0,BTech IT,2,Intermediate,193,41,659,Full Stack Development,7,1,0,1,5,Product-Based Company Internship,1,5,0,1,0,58,6,7,4,3,Low,0
+7.93,0,Other CS/IT,1,Beginner,108,43,1310,Other,6,3,2,0,6,Startup Internship,2,10,4,1,0,95,5,4,6,3,Medium,0
+6.28,1,BTech IT,3,Intermediate,85,43,1331,Frontend Development,6,1,0,0,13,Company Internship,2,6,1,2,1,58,4,7,5,6,Low,0
+6.95,0,MCA,3,Intermediate,180,38,1354,Mobile Development,5,3,1,3,11,None,0,0,0,3,0,92,7,7,4,3,Medium,1
+7.73,3,Other CS/IT,3,Advanced,125,39,909,Cybersecurity,9,5,2,1,9,Product-Based Company Internship,1,3,1,1,0,60,10,8,8,2,High,0
+7.51,0,BTech AIML,1,Advanced,75,27,755,Data Analytics,8,0,0,0,8,None,0,0,1,3,0,61,6,6,5,5,Medium,1
+7.14,1,BTech CSE,1,Intermediate,223,7,694,Cybersecurity,6,3,2,0,7,Startup Internship,1,3,3,1,0,67,5,7,5,1,High,0
+7.34,1,BCA,4,Intermediate,132,7,664,Cybersecurity,7,3,1,0,7,Virtual Internship,4,20,1,2,1,63,5,8,5,5,High,1
+7.19,0,BTech AIML,1,Intermediate,29,24,953,Mobile Development,12,5,3,1,4,Company Internship,4,20,1,1,0,52,8,4,6,2,Medium,1
+7.61,2,Other CS/IT,4,Advanced,251,25,1170,Mobile Development,5,5,2,2,6,Company Internship,1,6,3,2,0,66,5,4,6,4,Low,1
+9.0,0,BTech IT,3,Intermediate,56,11,1290,AI / Machine Learning,7,0,0,0,9,None,0,0,1,1,1,44,9,7,5,4,Low,0
+4.76,1,BTech CSE,3,Advanced,192,12,824,Backend Development,5,4,0,3,7,None,0,0,5,0,0,71,4,8,4,3,High,0
+7.2,2,BTech CSE,1,Beginner,22,21,940,Cybersecurity,3,2,1,1,3,Company Internship,2,6,4,3,0,69,7,6,6,2,Medium,1
+7.64,0,BCA,1,Intermediate,179,89,923,Backend Development,4,2,0,1,4,MAANG / Top-Tier Tech Internship,1,4,1,2,1,77,7,8,5,2,Medium,1
+7.76,0,Other CS/IT,6,Intermediate,30,10,785,Data Science,5,8,1,3,9,None,0,0,1,1,0,59,8,5,9,2,Low,1
+7.06,0,BTech CSE,5,Beginner,106,17,1141,Data Analytics,4,1,0,0,10,Company Internship,2,10,2,1,0,77,8,8,5,1,Low,1
+5.61,0,BCA,3,Beginner,130,42,1044,AI / Machine Learning,7,1,1,1,7,Startup Internship,1,2,2,2,0,72,7,6,7,1,Medium,0
+7.79,0,Other CS/IT,4,Advanced,76,37,987,AI / Machine Learning,4,2,1,1,7,None,0,0,0,1,0,68,8,5,6,2,Low,0
+9.26,1,BTech CSE,3,Intermediate,93,29,1043,Data Analytics,9,4,1,0,6,None,0,0,3,1,1,96,5,9,5,3,Low,1
+5.84,2,BTech CSE,2,Beginner,37,4,1110,AI / Machine Learning,10,5,2,3,6,Company Internship,2,6,2,2,0,73,5,8,8,2,High,1
+8.36,1,BCA,1,Beginner,166,19,1107,Other,8,3,1,1,4,None,0,0,2,0,0,59,6,5,7,2,Low,1
+7.11,0,BCA,5,Intermediate,110,73,732,Frontend Development,6,3,2,0,8,Product-Based Company Internship,2,4,2,0,0,89,9,5,7,1,Medium,1
+7.39,0,BTech CSE,5,Intermediate,44,12,1183,AI / Machine Learning,9,3,2,1,7,None,0,0,1,1,1,74,7,7,7,3,Low,1
+6.34,2,MCA,2,Advanced,114,11,1016,Cybersecurity,6,6,3,1,9,Startup Internship,1,3,1,3,0,93,8,4,3,2,Medium,1
+7.1,2,BTech AIML,2,Advanced,116,62,837,Data Science,13,3,1,0,7,None,0,0,2,2,0,38,6,7,7,3,Medium,1
+8.82,1,Other CS/IT,2,Intermediate,96,21,1011,Mobile Development,9,2,2,0,6,Company Internship,1,4,1,3,0,61,8,6,6,4,Low,1
+8.06,1,MCA,3,Intermediate,6,4,1040,Cloud / DevOps,12,5,3,2,11,None,0,0,0,1,0,62,4,6,5,1,Medium,0
+9.27,0,MCA,2,Beginner,68,9,1231,AI / Machine Learning,2,1,0,0,7,Virtual Internship,1,5,1,2,0,38,6,2,10,1,Medium,1
+8.69,1,BTech AIML,3,Advanced,164,14,678,Mobile Development,4,4,1,0,8,Startup Internship,2,8,1,0,0,68,6,4,3,8,High,1
+7.91,1,BTech CSE,7,Beginner,135,28,1294,Backend Development,7,3,1,1,7,Startup Internship,1,3,1,1,0,60,6,7,6,4,Low,0
+9.28,2,BTech AIML,3,Beginner,132,20,956,Mobile Development,9,4,2,0,6,Startup Internship,1,4,2,1,0,36,6,8,6,5,High,0
+7.91,1,BTech CSE,2,Advanced,110,11,818,Frontend Development,3,5,2,1,4,None,0,0,3,1,0,55,7,6,6,3,Medium,1
+8.32,1,BCA,1,Advanced,178,20,810,Cloud / DevOps,5,3,0,1,11,None,0,0,3,0,0,87,7,7,4,2,Low,1
+7.14,1,BTech CSE,5,Beginner,56,12,690,Frontend Development,7,2,0,0,8,None,0,0,0,1,0,80,8,3,6,2,Low,1
+7.52,0,BTech AIML,3,Intermediate,46,76,497,Cybersecurity,5,6,2,1,9,None,0,0,0,3,0,55,3,5,4,4,High,1
+6.72,1,BTech CSE,4,Intermediate,294,8,1126,Cloud / DevOps,3,4,2,1,7,None,0,0,0,2,0,55,9,7,6,2,Low,0
+8.49,0,BTech IT,1,Beginner,51,16,1465,Full Stack Development,1,1,0,0,5,None,0,0,3,1,0,79,5,6,6,1,Medium,0
+6.21,0,BTech CSE,1,Beginner,28,14,529,Frontend Development,4,3,0,2,7,Startup Internship,1,3,0,1,1,37,9,7,6,4,High,0
+8.27,0,BCA,4,Beginner,75,14,703,Frontend Development,7,2,1,0,11,None,0,0,4,1,0,75,6,6,6,2,High,1
+7.25,1,MCA,4,Intermediate,99,9,1145,Other,4,4,4,0,6,Virtual Internship,1,5,2,0,0,39,7,6,9,7,Medium,1
+8.68,0,BTech CSE,4,Intermediate,178,59,938,Data Analytics,5,4,0,0,10,Company Internship,1,2,2,0,0,91,5,7,7,1,Low,1
+8.24,1,MCA,6,Intermediate,68,93,1167,Backend Development,9,4,1,1,8,Company Internship,2,12,2,2,0,76,4,5,6,3,Low,1
+9.36,1,MCA,4,Beginner,67,30,924,Backend Development,5,2,0,0,8,Startup Internship,3,15,0,3,0,38,7,4,7,3,Low,1
+8.22,2,BTech IT,4,Advanced,92,28,799,Full Stack Development,5,3,0,1,4,None,0,0,1,3,2,60,2,7,6,4,Medium,0
+5.8,0,BCA,3,Intermediate,58,5,891,Backend Development,3,2,1,1,7,Startup Internship,1,5,3,1,0,71,4,4,7,2,Medium,0
+7.38,0,BTech IT,1,Advanced,22,58,331,Cybersecurity,1,4,3,0,5,None,0,0,1,1,0,36,8,9,5,6,Medium,0
+6.22,1,BTech CSE,6,Beginner,30,12,653,Data Analytics,10,4,1,1,8,Startup Internship,3,18,1,6,1,65,6,3,10,5,Medium,0
+6.91,0,BTech AIML,4,Intermediate,212,5,1197,AI / Machine Learning,8,5,1,3,4,Product-Based Company Internship,1,2,2,0,0,73,5,6,6,4,Low,1
+9.04,0,BTech CSE,3,Advanced,153,34,1260,Full Stack Development,5,4,0,1,5,Startup Internship,1,4,3,2,1,35,9,9,10,0,Low,1
+8.12,2,MCA,4,Beginner,90,48,1316,AI / Machine Learning,2,2,1,1,7,Product-Based Company Internship,2,10,1,3,0,77,9,10,10,4,Medium,1
+6.72,1,Other CS/IT,5,Beginner,135,58,1065,AI / Machine Learning,6,3,0,1,7,None,0,0,1,2,0,64,6,6,5,4,High,0
+6.39,0,MCA,2,Beginner,156,16,363,Frontend Development,10,1,0,0,7,None,0,0,3,0,0,80,9,8,6,1,High,0
+7.48,0,BTech AIML,3,Beginner,53,14,785,Cloud / DevOps,7,3,0,1,6,None,0,0,2,2,2,62,9,7,7,1,High,1
+6.17,1,BTech AIML,4,Intermediate,37,27,1294,Cloud / DevOps,5,2,1,0,8,None,0,0,2,1,0,50,6,5,8,3,Medium,0
+6.75,2,Other CS/IT,1,Beginner,198,20,1372,Other,5,1,1,0,11,None,0,0,1,4,1,49,6,7,6,3,High,0
+7.78,1,BTech CSE,2,Beginner,8,35,1304,AI / Machine Learning,8,4,0,1,2,Product-Based Company Internship,1,6,1,0,0,61,7,5,8,1,High,1
+8.66,3,BTech CSE,5,Intermediate,136,27,889,Backend Development,8,3,2,2,6,Virtual Internship,3,18,1,2,1,63,4,3,3,1,Medium,0
+8.09,0,BTech AIML,3,Beginner,105,11,610,Cybersecurity,9,3,2,0,3,Product-Based Company Internship,1,2,2,1,0,82,7,7,5,2,Medium,1
+5.04,0,BTech IT,8,Intermediate,184,59,939,AI / Machine Learning,9,0,0,0,4,Product-Based Company Internship,1,3,2,1,1,62,6,7,6,5,Low,0
+7.77,0,BTech IT,2,Intermediate,140,35,954,Cloud / DevOps,5,2,0,1,6,Company Internship,1,6,5,1,0,43,6,4,5,4,High,1
+7.53,0,BTech CSE,5,Beginner,134,47,1357,Mobile Development,2,3,2,0,4,Product-Based Company Internship,1,2,4,1,0,59,6,6,3,1,Medium,1
+7.88,0,BTech AIML,2,Beginner,40,11,1009,Cybersecurity,5,2,1,1,9,None,0,0,1,2,0,43,5,4,8,3,High,1
+9.15,1,BTech CSE,1,Beginner,160,34,954,AI / Machine Learning,8,0,0,0,4,Product-Based Company Internship,1,4,3,0,0,71,6,5,4,1,Low,1
+5.28,0,BTech CSE,2,Beginner,125,41,969,Cloud / DevOps,6,3,1,1,6,Company Internship,1,3,1,1,0,75,4,5,5,2,Low,1
+6.83,1,BTech CSE,3,Intermediate,45,26,1054,Frontend Development,6,2,1,0,4,Startup Internship,2,6,0,1,0,77,6,7,7,7,Low,0
+8.07,1,BTech IT,1,Beginner,106,9,1113,Mobile Development,6,4,1,3,7,Startup Internship,1,6,3,2,0,61,5,5,8,3,High,1
+5.79,1,MCA,5,Beginner,33,24,762,Full Stack Development,6,4,0,2,5,Product-Based Company Internship,1,3,1,2,0,56,5,4,5,3,High,0
+9.0,0,BTech IT,2,Advanced,80,38,675,Cloud / DevOps,8,1,0,0,7,Product-Based Company Internship,1,5,1,1,0,58,3,9,4,2,Medium,1
+7.84,1,BCA,2,Advanced,375,49,1306,Backend Development,7,0,0,0,4,None,0,0,0,1,0,65,6,7,5,3,Medium,0
+8.34,0,BCA,1,Beginner,38,6,523,Data Science,9,1,1,1,12,None,0,0,1,2,0,58,7,8,8,5,Low,1
+6.85,0,BTech IT,5,Beginner,22,26,1376,Full Stack Development,4,3,2,0,4,None,0,0,3,0,0,90,7,7,8,5,High,1
+8.3,0,MCA,4,Intermediate,30,7,453,Cloud / DevOps,5,4,1,2,7,Company Internship,1,5,1,1,0,61,8,8,7,1,Medium,1
+8.57,1,BCA,1,Advanced,79,39,798,Data Science,9,3,0,1,9,None,0,0,6,4,0,64,5,7,6,2,Low,1
+7.69,0,BTech AIML,2,Advanced,147,46,1203,Cloud / DevOps,7,2,0,1,6,Company Internship,1,2,3,2,0,55,6,7,4,4,High,1
+7.7,0,BTech CSE,5,Beginner,94,10,950,AI / Machine Learning,8,2,2,0,8,Virtual Internship,1,4,1,0,0,55,8,6,7,2,Low,0
+7.73,1,BTech CSE,7,Beginner,26,9,608,Full Stack Development,4,2,0,1,9,Product-Based Company Internship,1,6,1,1,1,47,6,5,7,5,Low,0
+6.54,2,Other CS/IT,6,Intermediate,146,14,1061,Data Analytics,3,8,5,3,7,Company Internship,1,6,4,1,0,51,7,8,6,4,Medium,1
+7.3,1,MCA,5,Advanced,13,20,967,Cloud / DevOps,1,3,0,1,7,Startup Internship,1,2,0,1,1,94,10,6,6,4,Medium,0
+7.29,0,Other CS/IT,1,Advanced,29,12,894,Cloud / DevOps,3,5,0,3,6,Virtual Internship,1,5,0,0,0,74,6,6,4,5,High,1
+7.85,2,Other CS/IT,4,Beginner,56,41,788,Backend Development,11,2,0,0,4,Company Internship,1,4,2,0,0,61,6,7,8,1,High,1
+8.5,0,BTech CSE,6,Intermediate,193,49,941,Mobile Development,3,1,0,0,8,None,0,0,3,1,0,56,5,7,4,3,Low,1
+6.34,0,MCA,4,Beginner,97,25,799,Data Analytics,5,4,1,1,8,Startup Internship,1,4,0,0,0,85,6,4,6,2,Low,1
+7.32,0,BTech IT,8,Intermediate,100,13,1583,Backend Development,3,4,3,0,7,Product-Based Company Internship,1,4,7,0,0,53,8,6,7,3,Medium,1
+9.01,1,MCA,4,Advanced,26,20,888,Frontend Development,8,5,2,2,8,Startup Internship,1,4,3,3,2,40,7,4,8,4,Medium,1
+6.67,1,BTech CSE,3,Intermediate,61,25,853,AI / Machine Learning,8,4,0,1,7,Product-Based Company Internship,1,2,3,4,0,73,9,6,8,5,High,1
+6.59,1,BTech IT,2,Beginner,174,19,809,Full Stack Development,5,1,0,0,5,Virtual Internship,4,16,3,0,0,52,7,8,8,5,Low,0
+7.66,1,BCA,3,Intermediate,119,22,1412,Mobile Development,8,4,1,2,8,Startup Internship,2,4,1,2,0,47,3,9,5,4,Low,0
+8.34,0,MCA,3,Intermediate,150,47,524,Full Stack Development,1,5,2,3,7,Product-Based Company Internship,2,8,2,0,0,50,7,7,10,6,Low,1
+7.46,0,BTech AIML,2,Advanced,89,12,1043,Full Stack Development,8,1,1,0,11,Company Internship,1,4,1,1,0,72,7,8,8,4,Low,1
+8.85,0,BTech IT,6,Intermediate,175,80,888,Frontend Development,9,5,4,0,6,Product-Based Company Internship,1,5,1,0,0,64,6,4,5,2,Low,1
+8.35,0,BTech IT,4,Advanced,26,25,580,AI / Machine Learning,5,2,1,0,5,Company Internship,1,6,3,2,0,51,8,7,5,2,Medium,1
+8.33,0,Other CS/IT,1,Beginner,78,18,737,Full Stack Development,7,0,0,0,5,None,0,0,3,4,1,73,6,4,7,4,High,0
+8.03,1,BTech IT,1,Beginner,132,12,1032,Cloud / DevOps,6,5,1,2,8,None,0,0,1,0,0,54,7,8,5,4,High,0
+9.89,1,BTech IT,6,Beginner,18,13,725,Frontend Development,5,2,1,1,8,Company Internship,1,5,1,0,0,41,5,4,4,5,Low,0
+7.23,1,BTech AIML,8,Beginner,4,23,1017,Cybersecurity,7,3,1,1,9,Product-Based Company Internship,1,3,3,2,0,46,4,4,6,1,Low,1
+5.35,0,BTech IT,1,Beginner,294,25,1400,Data Analytics,5,2,1,1,6,Company Internship,1,2,2,4,2,66,5,7,2,1,Medium,1
+9.13,1,BTech AIML,1,Intermediate,98,18,994,Full Stack Development,3,4,0,1,5,None,0,0,2,0,0,54,6,9,7,3,Low,1
+6.97,0,BTech IT,1,Beginner,16,7,572,Data Science,8,4,1,1,3,Startup Internship,1,6,0,0,0,68,7,8,7,4,Medium,1
+7.56,0,MCA,4,Beginner,96,23,730,Frontend Development,5,6,5,2,9,Company Internship,3,15,0,1,0,83,5,5,6,3,Medium,1
+8.83,1,Other CS/IT,1,Beginner,29,13,876,Other,7,4,3,0,10,Virtual Internship,1,5,2,3,0,57,9,4,8,2,High,1
+5.77,0,Other CS/IT,5,Beginner,40,4,858,Data Analytics,7,2,0,0,10,Startup Internship,1,3,0,1,0,98,5,5,7,2,Low,0
+6.14,0,BTech AIML,3,Advanced,197,36,990,Cybersecurity,7,5,4,2,10,MAANG / Top-Tier Tech Internship,1,5,2,4,0,70,6,6,4,3,Low,1
+5.77,0,BTech IT,1,Advanced,58,5,1031,AI / Machine Learning,3,5,3,1,10,Startup Internship,1,6,1,0,0,63,6,6,6,5,Low,0
+6.62,1,BCA,1,Beginner,57,17,1400,Frontend Development,9,1,0,0,6,None,0,0,0,2,1,46,7,4,5,2,Medium,1
+7.91,0,MCA,1,Intermediate,28,21,949,Backend Development,4,3,2,2,9,Startup Internship,1,4,3,0,0,61,7,8,5,2,Low,1
+8.0,1,BTech AIML,2,Intermediate,68,54,650,Data Science,3,5,4,1,2,None,0,0,1,3,1,62,10,8,8,2,Low,1
+7.74,0,BCA,4,Advanced,103,5,1250,Mobile Development,6,5,2,2,11,Company Internship,3,9,3,0,0,77,5,9,7,1,Low,1
+5.97,0,BCA,4,Intermediate,58,38,1278,Data Science,11,4,2,2,5,Product-Based Company Internship,1,5,0,0,0,57,7,3,5,4,Low,0
+5.02,0,BCA,3,Beginner,346,43,1010,Other,4,1,0,1,6,Company Internship,1,2,3,1,0,72,6,5,6,5,High,0
+7.51,0,BCA,2,Intermediate,35,65,886,AI / Machine Learning,3,4,2,2,11,Product-Based Company Internship,1,6,0,1,0,67,8,7,5,3,High,1
+6.95,0,BTech CSE,2,Advanced,35,48,1112,Backend Development,5,2,1,1,6,Company Internship,1,2,3,2,0,81,7,6,5,4,Medium,1
+7.93,1,BTech AIML,2,Intermediate,66,22,895,Data Science,8,6,2,2,11,Virtual Internship,2,4,1,1,0,82,7,5,9,4,High,0
+8.19,0,BTech AIML,1,Intermediate,319,40,416,Frontend Development,6,7,2,2,8,Startup Internship,2,8,1,0,0,71,4,5,10,4,Low,1
+7.6,0,BTech CSE,1,Beginner,152,56,1097,Cloud / DevOps,5,6,3,3,8,Startup Internship,1,5,2,0,0,77,6,4,9,6,High,0
+8.25,0,MCA,6,Intermediate,56,3,1182,Frontend Development,6,3,2,1,7,Virtual Internship,1,3,2,2,0,83,5,10,6,1,Medium,1
+7.69,1,BTech AIML,2,Advanced,56,7,1325,Cloud / DevOps,7,4,2,2,5,None,0,0,3,2,1,74,6,4,6,3,Low,0
+8.01,1,BTech CSE,4,Intermediate,34,27,760,AI / Machine Learning,5,4,0,0,7,Company Internship,1,3,2,2,0,70,5,3,8,4,Medium,1
+6.71,1,MCA,7,Intermediate,65,42,1009,AI / Machine Learning,11,4,1,1,7,None,0,0,1,0,0,72,6,4,6,2,Medium,1
+7.26,1,BCA,1,Intermediate,76,35,1014,Cloud / DevOps,13,1,0,0,3,None,0,0,3,1,0,90,6,6,4,4,Medium,1
+7.66,1,BCA,5,Intermediate,147,29,972,Mobile Development,6,0,0,0,4,Virtual Internship,2,8,2,2,0,68,6,6,9,4,High,1
+8.31,3,BTech IT,2,Intermediate,125,64,980,Other,12,7,3,3,4,MAANG / Top-Tier Tech Internship,1,2,3,3,0,77,6,7,4,4,Medium,1
+7.04,0,MCA,1,Intermediate,63,18,960,Backend Development,6,3,0,1,5,None,0,0,0,2,0,56,5,5,8,2,High,0
+8.0,0,BTech IT,2,Advanced,243,12,1005,Cybersecurity,3,5,3,1,5,Company Internship,1,2,3,3,1,89,6,6,7,3,High,1
+7.17,0,BTech AIML,1,Intermediate,49,15,1143,Cybersecurity,4,4,2,1,7,Virtual Internship,2,12,2,0,0,73,5,6,9,2,Medium,0
+7.33,2,BTech CSE,1,Intermediate,22,28,1267,Other,8,2,0,1,9,None,0,0,3,2,1,61,5,9,8,2,Medium,0
+8.32,0,BCA,3,Intermediate,107,21,753,Other,7,3,2,2,7,None,0,0,0,2,2,65,6,9,5,5,Low,1
+5.36,1,BCA,7,Beginner,187,44,905,Mobile Development,4,0,0,0,11,None,0,0,3,0,0,63,2,6,8,3,Medium,0
+6.09,1,BTech AIML,3,Beginner,87,13,840,Backend Development,4,5,1,0,4,Virtual Internship,1,5,2,1,0,66,10,8,5,4,Low,0
+5.89,0,BTech AIML,5,Beginner,27,30,803,Cloud / DevOps,4,5,0,0,9,Virtual Internship,1,5,2,1,0,69,7,6,4,3,Low,0
+5.0,1,MCA,4,Intermediate,100,40,530,Mobile Development,6,3,0,1,13,Startup Internship,2,6,2,0,0,63,7,7,3,4,Low,0
+6.74,0,BCA,3,Beginner,110,56,956,Backend Development,7,2,1,1,7,None,0,0,3,0,0,42,6,7,6,4,Low,0
+8.24,4,BTech CSE,2,Intermediate,119,8,1075,Cybersecurity,5,5,3,1,5,None,0,0,1,2,1,93,7,7,3,5,High,0
+7.15,0,Other CS/IT,3,Intermediate,102,15,910,Mobile Development,4,3,0,1,3,None,0,0,2,0,0,70,4,8,9,5,High,1
+7.66,0,BCA,6,Beginner,205,20,948,Data Science,9,5,2,3,12,Product-Based Company Internship,1,4,1,0,0,70,7,7,3,3,Low,1
+8.59,0,Other CS/IT,7,Intermediate,33,6,1059,Cybersecurity,6,3,0,0,11,Virtual Internship,1,6,2,2,0,65,4,6,5,4,Low,1
+8.84,0,Other CS/IT,2,Advanced,2,29,1317,Full Stack Development,2,3,1,1,5,Startup Internship,3,9,1,5,0,80,4,8,5,2,High,1
+7.38,1,Other CS/IT,5,Intermediate,13,29,841,Cloud / DevOps,9,4,2,0,6,Company Internship,1,2,2,0,0,67,5,6,6,4,Low,1
+8.87,1,BCA,1,Beginner,26,27,645,Mobile Development,7,1,1,1,9,None,0,0,1,0,0,61,9,5,4,3,High,0
+7.55,0,BTech AIML,4,Intermediate,165,19,926,Full Stack Development,6,2,2,1,9,None,0,0,1,0,0,62,5,3,8,0,Medium,0
+6.57,0,BTech CSE,1,Intermediate,68,52,1440,Data Science,9,7,3,2,7,Startup Internship,1,2,2,2,0,85,7,7,6,1,Medium,1
+6.83,0,BTech AIML,3,Intermediate,256,15,648,Data Analytics,6,3,1,3,10,Product-Based Company Internship,1,3,1,0,0,69,3,7,6,0,Low,1
+5.9,1,MCA,3,Beginner,31,48,1119,Backend Development,4,4,0,0,8,Product-Based Company Internship,1,2,4,2,0,65,6,3,5,4,Low,0
+6.52,0,BTech AIML,1,Intermediate,252,15,1251,Cybersecurity,8,1,0,1,9,None,0,0,4,2,1,59,9,5,7,3,High,0
+7.07,1,MCA,2,Intermediate,41,8,335,Cloud / DevOps,6,1,1,1,8,None,0,0,1,3,0,61,7,7,8,3,Low,0
+8.29,0,BTech CSE,4,Beginner,76,22,1057,Backend Development,7,2,1,1,3,Virtual Internship,1,6,1,2,0,82,3,6,10,3,High,1
+9.26,0,BTech IT,5,Intermediate,16,25,1107,Data Science,5,5,1,2,6,None,0,0,2,1,0,52,6,6,4,2,Medium,1
+6.0,0,BTech AIML,2,Beginner,230,31,880,Frontend Development,5,2,0,0,11,MAANG / Top-Tier Tech Internship,2,10,1,1,0,76,6,8,6,1,High,1
+7.86,1,BTech IT,4,Beginner,85,2,782,Full Stack Development,4,1,0,0,7,None,0,0,2,1,0,77,8,6,3,2,Medium,0
+6.36,0,BTech CSE,3,Advanced,357,17,796,Mobile Development,6,3,2,0,11,None,0,0,3,1,0,69,6,7,7,2,Medium,1
+7.95,0,BTech CSE,3,Beginner,193,76,865,Other,4,5,1,3,3,None,0,0,2,1,0,63,4,4,4,3,High,1
+7.31,1,MCA,3,Intermediate,74,14,871,Backend Development,4,3,2,1,5,Product-Based Company Internship,1,6,0,0,0,44,6,7,6,2,High,0
+5.53,1,BTech AIML,1,Intermediate,47,43,822,Backend Development,5,3,1,1,9,Virtual Internship,1,3,2,2,0,76,5,4,8,1,High,0
+8.42,1,BTech CSE,2,Beginner,170,120,860,Cloud / DevOps,8,4,2,0,9,None,0,0,0,0,0,42,3,4,5,5,Low,1
+6.81,0,BTech CSE,1,Advanced,92,86,1260,Data Analytics,5,3,0,1,3,Virtual Internship,3,18,0,1,0,69,6,5,4,4,Medium,1
+6.89,0,BTech IT,3,Intermediate,45,9,634,Frontend Development,3,2,0,0,4,None,0,0,0,0,0,67,6,7,8,3,Medium,1
+6.33,2,BTech CSE,1,Beginner,97,40,495,Cloud / DevOps,4,3,0,1,7,None,0,0,2,2,1,78,7,6,7,5,Medium,0
+6.76,0,BCA,4,Advanced,10,42,1264,Backend Development,6,4,1,1,10,Product-Based Company Internship,1,5,2,2,0,53,8,5,4,2,High,1
+7.9,1,MCA,4,Intermediate,121,36,900,Frontend Development,7,4,3,0,7,Company Internship,2,12,1,2,0,52,6,8,6,3,Low,1
+7.25,0,BTech CSE,6,Intermediate,138,8,849,Data Science,8,4,2,0,5,Startup Internship,1,3,1,1,1,74,4,7,5,2,Medium,1
+7.8,0,BTech AIML,5,Beginner,30,27,921,Mobile Development,2,1,0,1,7,Virtual Internship,1,6,4,3,2,63,5,8,8,1,Low,1
+7.83,1,BTech CSE,3,Beginner,209,27,1004,Data Analytics,6,1,0,0,9,Startup Internship,2,12,5,0,0,36,6,4,6,3,Medium,1
+8.84,1,BTech IT,3,Intermediate,179,7,814,Cloud / DevOps,4,1,0,0,8,Company Internship,1,6,2,2,0,66,8,9,9,5,Low,1
+7.09,0,Other CS/IT,1,Beginner,113,18,1082,Backend Development,6,5,2,3,9,None,0,0,1,1,0,93,6,9,4,1,Low,0
+5.9,0,BTech AIML,6,Beginner,38,28,700,Data Science,9,3,0,1,10,Company Internship,1,3,0,3,0,74,6,8,6,3,Medium,1
+8.57,0,Other CS/IT,4,Intermediate,144,21,872,Mobile Development,6,2,0,1,7,Startup Internship,2,12,0,1,0,48,6,7,6,6,Low,1
+7.1,0,BTech CSE,3,Beginner,65,38,374,Data Analytics,3,3,0,1,4,None,0,0,1,3,0,73,6,7,6,0,Low,1
+8.62,0,BTech IT,1,Beginner,104,18,1255,Backend Development,10,5,3,1,9,None,0,0,2,0,0,81,10,7,5,4,Low,1
+7.85,0,BTech IT,4,Beginner,154,25,904,Other,7,6,2,1,8,Product-Based Company Internship,1,6,2,2,0,40,6,4,2,5,Low,1
+7.31,0,BTech AIML,2,Intermediate,22,45,1124,Full Stack Development,8,3,2,2,7,Product-Based Company Internship,2,10,4,1,0,62,6,5,7,1,Medium,1
+7.82,1,Other CS/IT,5,Intermediate,15,71,1074,Other,10,1,1,0,7,None,0,0,3,1,0,85,6,6,6,5,Medium,1
+9.5,0,BTech CSE,6,Advanced,60,8,1093,Mobile Development,8,2,0,0,10,None,0,0,1,0,0,43,5,4,5,3,Low,0
+9.63,1,MCA,1,Beginner,317,37,948,Frontend Development,10,2,0,1,10,Company Internship,3,18,1,4,1,62,4,9,5,5,Low,1
+7.52,2,MCA,2,Beginner,367,16,1051,Backend Development,6,2,0,0,6,Company Internship,2,12,1,3,0,63,4,7,4,3,Low,0
+7.62,0,BTech AIML,2,Intermediate,119,31,700,AI / Machine Learning,7,2,1,1,11,Startup Internship,1,6,1,0,0,60,5,9,3,2,Low,0
+8.58,0,BTech IT,2,Intermediate,182,7,645,Other,4,3,1,1,2,Product-Based Company Internship,1,3,1,3,0,87,8,8,8,1,Low,1
+6.56,1,BTech AIML,4,Intermediate,87,52,924,Data Analytics,5,2,0,0,7,Product-Based Company Internship,1,2,3,0,0,84,8,4,7,4,Low,1
+7.8,0,BTech IT,1,Advanced,97,12,773,Backend Development,6,2,0,0,8,None,0,0,1,0,0,61,5,8,4,8,Medium,0
+7.42,0,MCA,5,Intermediate,76,45,1321,Other,6,2,1,0,9,None,0,0,2,0,0,51,6,5,10,2,Medium,1
+7.78,0,BTech AIML,2,Intermediate,198,8,1048,Frontend Development,3,4,2,2,7,None,0,0,2,1,0,85,7,9,4,5,Low,1
+6.57,0,Other CS/IT,5,Advanced,258,6,764,Cybersecurity,4,5,0,3,6,Product-Based Company Internship,1,3,0,4,0,78,5,9,7,5,Low,1
+5.78,0,BCA,3,Beginner,95,19,879,Cybersecurity,4,2,1,1,8,Startup Internship,4,20,0,3,1,66,9,9,6,6,High,1
+5.27,2,BTech AIML,2,Advanced,97,27,985,AI / Machine Learning,7,0,0,0,5,Product-Based Company Internship,2,12,1,2,0,76,8,8,4,3,High,1
+6.28,1,BCA,3,Intermediate,79,91,932,Full Stack Development,3,1,0,0,9,Company Internship,1,4,1,0,0,76,7,7,7,5,Medium,1
+6.97,2,BTech AIML,1,Intermediate,262,26,1021,Cybersecurity,9,1,0,0,8,Company Internship,1,6,2,3,0,53,7,6,6,3,Medium,1
+7.14,4,Other CS/IT,1,Advanced,166,9,968,Other,5,7,2,2,6,None,0,0,2,1,0,57,4,9,5,2,High,0
+9.48,0,BTech CSE,3,Intermediate,37,40,588,AI / Machine Learning,8,6,3,2,7,None,0,0,2,1,0,66,9,7,8,4,Low,1
+8.61,1,Other CS/IT,2,Intermediate,310,58,391,Frontend Development,10,5,2,0,6,Product-Based Company Internship,1,3,2,1,0,37,7,5,7,1,Low,0
+6.44,1,MCA,5,Beginner,6,11,853,Backend Development,4,6,2,1,11,Startup Internship,3,6,1,3,1,61,7,7,7,6,Medium,1
+7.82,0,MCA,1,Intermediate,245,44,1096,Frontend Development,4,10,3,1,4,MAANG / Top-Tier Tech Internship,1,3,3,0,0,54,5,8,6,1,Low,1
+7.02,0,BTech AIML,4,Intermediate,187,53,856,Cloud / DevOps,8,1,0,0,8,None,0,0,1,1,1,69,5,8,7,4,High,1
+7.15,1,MCA,4,Beginner,95,41,1272,Data Analytics,4,5,1,2,9,Startup Internship,1,5,2,2,0,49,7,4,6,2,Medium,1
+7.64,2,BTech IT,2,Intermediate,94,13,938,AI / Machine Learning,5,2,0,2,9,Startup Internship,1,2,1,1,0,72,8,8,7,4,High,1
+8.1,0,MCA,2,Intermediate,82,27,1303,Cloud / DevOps,5,8,3,1,7,None,0,0,2,2,0,69,9,7,4,1,Low,1
+7.09,0,BTech CSE,2,Intermediate,39,31,1249,Cloud / DevOps,4,0,0,0,4,Startup Internship,1,4,3,1,1,64,5,5,2,0,Low,0
+8.57,2,BTech IT,3,Beginner,294,51,1223,Full Stack Development,8,3,1,1,7,Product-Based Company Internship,1,4,2,2,0,73,6,5,8,6,High,1
+6.25,0,BTech IT,2,Intermediate,91,14,637,Data Science,6,4,0,1,8,Virtual Internship,2,12,1,2,0,75,3,9,6,6,Medium,1
+7.46,0,BTech IT,4,Beginner,38,45,954,Cybersecurity,8,6,1,1,7,Virtual Internship,1,2,3,0,0,62,2,9,7,1,Medium,1
+10.0,0,BTech IT,4,Beginner,282,21,1268,Mobile Development,5,3,0,0,4,Company Internship,1,3,2,1,0,67,7,9,5,2,Low,1
+7.68,2,MCA,3,Intermediate,129,17,1021,Cybersecurity,7,0,0,0,15,Company Internship,1,3,2,1,0,56,5,4,6,7,Low,1
+8.95,1,BTech CSE,5,Beginner,134,24,1094,Other,7,2,1,0,8,Company Internship,3,15,2,1,0,56,3,6,9,3,Medium,1
+7.55,1,BCA,2,Beginner,326,2,589,Full Stack Development,10,5,1,1,9,Virtual Internship,1,5,6,2,0,90,4,6,7,1,Low,1
+8.06,1,BTech CSE,4,Intermediate,148,3,1449,Backend Development,9,4,2,2,4,Virtual Internship,2,12,1,1,0,63,7,9,10,2,High,1
+7.39,0,MCA,1,Beginner,54,4,744,Data Science,6,1,0,0,4,Virtual Internship,1,4,2,3,0,66,7,8,8,4,Low,0
+7.27,2,MCA,3,Advanced,148,32,431,Data Analytics,5,4,1,1,2,MAANG / Top-Tier Tech Internship,1,6,4,3,1,65,4,6,5,0,Low,1
+6.63,0,BTech IT,5,Advanced,42,19,859,Mobile Development,10,4,1,1,8,Product-Based Company Internship,1,2,3,0,0,72,8,6,7,2,Medium,1
+7.9,1,BCA,2,Intermediate,63,13,314,Mobile Development,5,1,0,0,10,Startup Internship,1,2,3,5,0,58,5,7,9,2,Low,0
+6.56,0,Other CS/IT,1,Advanced,116,22,668,Mobile Development,12,3,2,0,9,None,0,0,1,2,0,59,7,7,6,3,Low,0
+8.15,0,MCA,5,Advanced,180,45,1615,Frontend Development,8,2,0,0,5,Product-Based Company Internship,1,3,1,0,0,80,6,9,7,2,Low,1
+8.59,1,BTech IT,1,Beginner,56,22,851,Cloud / DevOps,9,6,1,1,10,None,0,0,2,1,0,44,6,9,8,3,Medium,1
+7.83,0,BTech AIML,4,Intermediate,80,9,579,Mobile Development,7,3,1,0,8,None,0,0,1,4,1,69,5,8,2,4,Low,0
+7.15,1,MCA,2,Beginner,80,101,957,Mobile Development,1,2,0,2,3,Virtual Internship,1,2,3,3,1,54,6,5,7,4,Medium,1
+7.93,1,BTech IT,5,Intermediate,203,23,717,Data Analytics,9,2,2,2,6,Company Internship,1,3,1,4,0,36,7,5,8,0,High,1
+7.13,2,MCA,3,Intermediate,94,54,1175,Full Stack Development,5,3,3,1,5,None,0,0,2,1,0,65,6,4,5,8,Low,1
+8.43,1,BTech IT,2,Beginner,308,41,719,Frontend Development,7,4,1,1,4,None,0,0,2,1,0,49,7,7,8,5,Low,1
+5.53,0,MCA,1,Beginner,63,16,1020,Mobile Development,4,6,1,2,11,Company Internship,1,6,1,2,2,46,8,5,6,2,Low,0
+7.1,0,BTech CSE,4,Advanced,59,70,652,Cybersecurity,9,1,0,0,8,Company Internship,1,4,1,2,0,98,6,7,3,4,Medium,1
+5.36,1,BTech CSE,3,Beginner,242,14,1626,Cybersecurity,5,3,1,1,6,None,0,0,3,2,0,74,7,7,7,2,Medium,0
+5.88,0,Other CS/IT,4,Beginner,139,32,1081,Data Science,11,1,0,0,6,None,0,0,1,2,1,74,6,7,6,1,High,1
+8.88,0,MCA,4,Beginner,236,29,912,Data Analytics,6,2,0,2,10,Company Internship,1,2,1,0,0,65,9,8,6,1,High,1
+8.39,0,Other CS/IT,1,Intermediate,29,31,874,Frontend Development,4,2,0,1,7,None,0,0,1,0,0,48,4,5,7,6,Low,0
+6.69,0,Other CS/IT,1,Advanced,92,62,806,Data Analytics,4,2,0,0,9,None,0,0,3,2,0,64,9,3,4,4,Low,0
+5.87,0,BTech IT,6,Intermediate,116,24,752,Frontend Development,3,1,0,0,6,MAANG / Top-Tier Tech Internship,1,5,1,2,0,61,6,5,7,3,Low,0
+4.5,0,BTech IT,2,Intermediate,110,27,745,Mobile Development,11,2,1,1,5,Startup Internship,1,3,3,3,1,37,10,8,4,2,Medium,1
+6.88,0,BTech CSE,3,Beginner,82,28,1386,Mobile Development,1,1,1,1,3,Virtual Internship,2,8,1,1,0,93,7,9,9,2,Low,0
+9.99,1,BTech AIML,7,Beginner,108,88,806,Full Stack Development,5,5,1,1,8,Startup Internship,1,4,3,3,0,65,8,9,8,1,High,1
+7.91,1,BTech CSE,1,Intermediate,112,51,396,Other,7,2,1,0,5,Company Internship,1,2,2,2,0,54,6,6,9,5,Medium,1
+6.86,0,Other CS/IT,5,Advanced,57,6,647,Mobile Development,8,2,0,0,6,Startup Internship,1,6,4,1,0,68,8,8,7,3,Low,1
+7.94,0,BTech CSE,1,Intermediate,197,15,1191,AI / Machine Learning,8,4,0,1,9,Company Internship,2,6,4,1,0,45,8,4,5,2,Medium,0
+5.81,0,BTech CSE,2,Intermediate,284,25,884,Data Science,3,7,3,1,8,Company Internship,1,6,3,0,0,52,6,9,5,0,Medium,1
+7.14,0,BTech CSE,4,Intermediate,157,61,915,Full Stack Development,9,5,1,0,9,None,0,0,2,4,1,89,8,7,5,4,High,1
+7.55,1,BTech CSE,1,Intermediate,126,65,1254,Other,2,5,3,1,9,Virtual Internship,2,10,3,0,0,58,1,8,6,2,Medium,1
+7.36,0,BTech CSE,1,Intermediate,87,23,748,Frontend Development,7,0,0,0,8,None,0,0,3,0,0,66,5,3,5,3,Medium,0
+8.28,1,BCA,4,Intermediate,115,14,1114,Other,9,5,3,1,10,Company Internship,1,6,3,3,1,68,6,7,7,4,Low,1
+7.81,0,BTech IT,5,Intermediate,124,20,776,Cloud / DevOps,3,2,0,1,6,Company Internship,1,5,2,0,0,63,7,9,5,3,Medium,1
+8.15,0,BTech AIML,2,Intermediate,39,26,1100,Other,10,2,0,1,7,Company Internship,1,4,3,3,1,58,8,7,5,4,Medium,1
+6.73,0,Other CS/IT,1,Advanced,190,19,848,AI / Machine Learning,7,2,0,0,11,Virtual Internship,1,3,0,1,0,98,6,6,5,4,High,0
+8.39,0,BTech AIML,3,Intermediate,67,55,887,Cybersecurity,14,1,1,0,10,Startup Internship,2,12,1,2,1,55,6,6,5,3,High,1
+9.16,2,BCA,5,Beginner,251,18,1163,Data Science,8,4,0,2,10,Company Internship,1,2,0,1,0,53,8,5,5,5,High,0
+6.43,1,BTech IT,2,Beginner,105,11,1144,AI / Machine Learning,3,3,2,1,10,None,0,0,0,0,0,73,8,6,7,0,Medium,0
+6.52,0,BTech CSE,3,Intermediate,193,20,907,AI / Machine Learning,3,1,0,0,4,MAANG / Top-Tier Tech Internship,1,3,0,0,0,47,8,4,4,2,Medium,0
+8.85,1,BTech IT,5,Intermediate,156,30,827,Other,9,3,1,0,8,Virtual Internship,1,4,2,0,0,81,6,7,4,1,Medium,1
+7.25,2,Other CS/IT,1,Intermediate,29,55,1366,Data Science,8,2,0,0,10,Startup Internship,1,2,4,1,0,63,10,8,6,2,Medium,0
+8.92,0,BCA,2,Intermediate,236,11,1103,Data Science,5,3,2,2,6,Company Internship,1,5,2,2,0,68,7,5,4,3,Low,1
+6.99,0,BTech CSE,1,Beginner,49,30,848,Cloud / DevOps,5,5,2,1,7,Company Internship,3,15,2,1,1,70,7,7,8,3,Low,1
+8.98,0,BTech IT,3,Intermediate,63,30,780,Data Analytics,4,3,0,1,5,Startup Internship,1,5,1,2,1,61,9,6,5,3,Low,1
+7.59,0,MCA,3,Intermediate,68,35,1216,Data Analytics,6,4,1,0,4,Virtual Internship,2,10,4,2,0,80,9,7,6,3,Medium,1
+7.72,1,BCA,7,Intermediate,19,18,980,AI / Machine Learning,3,5,2,1,5,Startup Internship,2,4,1,2,0,76,8,8,7,3,Low,1
+9.09,0,BTech AIML,4,Intermediate,109,34,907,Frontend Development,14,3,1,1,9,Virtual Internship,1,5,0,0,0,74,5,7,4,7,Medium,0
+7.07,1,Other CS/IT,7,Beginner,201,40,980,Other,8,3,2,1,2,Startup Internship,1,3,3,2,0,43,7,8,5,3,Low,1
+6.46,0,BCA,5,Intermediate,246,18,1038,Data Science,4,4,1,2,8,Company Internship,1,5,1,4,1,61,7,7,5,3,Medium,1
+6.98,1,BCA,4,Intermediate,82,27,935,Other,8,4,3,1,16,None,0,0,1,1,0,64,10,8,7,2,Low,1
+7.92,0,BTech CSE,3,Advanced,93,21,1263,Data Science,11,4,1,1,9,Company Internship,2,6,1,1,0,92,10,7,9,4,Medium,1
+5.81,0,BTech CSE,2,Intermediate,163,13,1277,Data Analytics,9,2,1,2,8,None,0,0,1,0,0,45,5,7,9,1,High,1
+8.12,1,Other CS/IT,2,Beginner,83,7,1088,Data Analytics,5,0,0,0,6,Company Internship,2,4,1,1,0,56,8,7,8,3,Medium,1
+6.88,0,BTech AIML,5,Intermediate,214,14,1307,Other,6,2,2,0,8,None,0,0,2,2,0,82,5,6,4,1,Low,1
+8.66,0,BTech IT,1,Intermediate,89,15,952,Frontend Development,8,2,1,1,3,Startup Internship,1,4,1,1,0,52,6,7,4,3,Medium,0
+4.94,0,BTech AIML,4,Beginner,43,7,1129,Data Analytics,4,1,1,0,4,None,0,0,5,0,0,56,5,5,8,1,High,1
+6.62,1,BTech CSE,4,Advanced,111,33,1211,Frontend Development,3,0,0,0,6,None,0,0,2,2,0,91,9,3,9,2,Medium,1
+5.68,1,MCA,1,Beginner,23,42,1215,Cybersecurity,3,4,1,0,5,Startup Internship,1,3,4,0,0,71,7,6,7,4,Low,1
+6.58,0,BTech CSE,3,Beginner,110,20,1188,Data Analytics,3,2,1,2,7,Virtual Internship,1,6,4,1,0,79,7,5,7,5,Medium,1
+7.71,1,MCA,1,Beginner,126,23,1114,Other,8,3,0,0,4,Startup Internship,1,5,2,0,0,77,6,10,5,0,Medium,1
+7.26,0,BTech AIML,4,Beginner,49,16,1459,Backend Development,4,5,1,2,7,MAANG / Top-Tier Tech Internship,1,5,4,2,0,68,7,5,9,4,High,0
+7.18,1,BTech CSE,5,Advanced,122,22,810,Frontend Development,6,3,1,0,2,None,0,0,3,0,0,67,7,8,5,1,Low,1
+7.28,0,BTech CSE,4,Intermediate,75,34,910,Cloud / DevOps,6,8,4,3,8,Virtual Internship,1,5,4,1,0,79,5,5,3,4,High,1
+7.66,1,MCA,4,Beginner,48,30,894,Frontend Development,3,5,4,2,9,Startup Internship,1,5,1,0,0,53,4,6,7,1,Medium,1
+6.39,0,BTech CSE,7,Intermediate,20,22,854,AI / Machine Learning,5,3,1,0,5,Company Internship,1,6,0,1,0,92,4,4,5,1,Medium,1
+8.19,0,BTech CSE,1,Intermediate,26,15,433,AI / Machine Learning,2,4,2,3,7,None,0,0,2,2,0,58,4,4,4,2,Medium,1
+8.15,0,BCA,4,Beginner,268,40,1307,Backend Development,5,5,3,0,9,Virtual Internship,1,5,1,2,0,81,7,7,8,5,Low,1
+7.85,0,BTech IT,1,Beginner,73,16,683,Frontend Development,3,3,2,1,11,Company Internship,1,4,3,2,0,74,5,5,3,4,Low,0
+8.03,1,BTech IT,2,Intermediate,124,8,994,Cloud / DevOps,7,4,0,0,5,Startup Internship,4,24,1,3,2,58,8,8,7,2,Low,1
+7.76,1,BTech CSE,2,Beginner,81,26,580,Mobile Development,11,0,0,0,4,Product-Based Company Internship,4,20,4,2,0,73,7,8,5,5,Medium,0
+9.59,0,MCA,3,Intermediate,272,4,1111,AI / Machine Learning,7,2,1,1,7,None,0,0,2,2,0,68,3,3,9,2,Medium,1
+7.36,0,BTech IT,4,Beginner,48,29,746,Backend Development,6,5,2,1,8,None,0,0,2,0,0,40,6,8,7,2,High,1
+7.13,1,BTech CSE,2,Intermediate,99,30,655,Frontend Development,6,2,1,1,10,Startup Internship,2,4,2,1,0,65,3,4,8,2,Medium,0
+6.66,0,BTech IT,4,Advanced,63,14,1001,Cloud / DevOps,5,4,2,2,3,None,0,0,4,1,0,47,5,6,4,4,Medium,1
+6.37,1,BTech CSE,1,Beginner,191,16,768,Cybersecurity,8,5,3,2,5,Startup Internship,1,4,1,0,0,74,6,4,3,3,Medium,0
+6.14,0,BTech IT,4,Beginner,123,44,801,Data Analytics,10,4,3,3,11,None,0,0,1,0,0,64,5,4,5,3,Medium,1
+6.52,1,BTech CSE,1,Advanced,96,83,995,Data Science,9,6,2,3,5,Startup Internship,1,4,1,0,0,79,10,3,7,4,Low,1
+7.38,0,BTech CSE,3,Intermediate,30,24,1158,Cloud / DevOps,10,2,1,0,6,Product-Based Company Internship,2,8,3,3,0,56,8,5,6,1,Low,1
+7.8,0,BTech IT,2,Intermediate,355,14,737,Other,8,3,1,1,8,Product-Based Company Internship,1,3,1,2,0,47,6,6,8,7,Low,1
+7.5,0,MCA,3,Beginner,83,31,692,Other,12,2,1,0,9,None,0,0,1,2,0,50,9,5,7,3,High,0
+6.65,0,BTech CSE,4,Beginner,41,21,956,Frontend Development,6,3,1,0,5,None,0,0,3,1,0,96,5,3,4,3,Medium,0
+8.4,1,BTech CSE,6,Intermediate,20,29,1090,Data Science,8,6,4,2,7,Product-Based Company Internship,1,5,0,0,0,98,6,3,7,6,Medium,1
+8.23,2,Other CS/IT,5,Advanced,25,26,1330,Cybersecurity,5,5,3,1,4,Startup Internship,1,4,1,2,0,96,8,6,6,4,Low,1
+7.28,1,Other CS/IT,4,Beginner,96,27,671,Cloud / DevOps,6,4,2,1,6,Startup Internship,2,10,0,4,0,43,5,8,8,1,Medium,1
+6.76,1,BCA,1,Intermediate,193,3,867,Cybersecurity,4,4,1,1,16,Company Internship,4,16,1,2,0,45,8,7,4,2,High,0
+8.03,0,BTech CSE,4,Intermediate,117,16,1256,Other,4,2,1,1,9,Virtual Internship,3,18,3,1,0,50,7,9,5,3,Medium,0
+7.65,0,BTech IT,2,Beginner,22,15,1463,Frontend Development,5,4,2,3,6,Virtual Internship,1,2,1,0,0,78,7,6,7,4,Low,0
+5.93,0,BTech CSE,4,Beginner,96,14,692,Cloud / DevOps,9,5,3,1,4,Product-Based Company Internship,1,5,0,2,0,98,9,7,8,6,High,1
+7.38,0,BTech CSE,1,Beginner,234,36,758,Data Analytics,11,1,1,0,10,Startup Internship,2,8,1,3,0,80,7,6,6,3,Low,1
+7.73,1,BTech IT,4,Intermediate,71,8,1049,Backend Development,3,2,1,0,6,Company Internship,2,6,2,2,0,69,7,5,7,3,Medium,1
+6.51,1,BTech AIML,3,Intermediate,117,3,800,Cloud / DevOps,5,1,1,0,10,Product-Based Company Internship,1,5,2,0,0,52,4,6,6,1,Low,1
+7.65,0,BTech IT,2,Intermediate,74,14,753,Frontend Development,5,3,0,3,8,Virtual Internship,3,18,3,0,0,62,7,8,6,5,High,1
+5.92,0,BTech AIML,6,Beginner,137,12,1014,Data Science,4,2,1,0,4,Product-Based Company Internship,1,3,1,3,1,67,6,8,8,2,High,0
+8.85,0,BTech IT,2,Intermediate,47,24,1353,Data Science,8,2,0,0,2,None,0,0,3,2,1,79,6,7,6,2,Low,1
+8.76,0,BTech IT,4,Intermediate,1,12,610,AI / Machine Learning,8,3,2,1,15,Product-Based Company Internship,1,3,1,2,0,59,6,9,5,1,High,1
+7.18,0,MCA,3,Intermediate,32,19,1340,Cloud / DevOps,7,4,0,1,6,None,0,0,3,1,0,72,7,7,5,6,High,0
+7.83,0,MCA,3,Intermediate,64,17,801,Other,2,4,3,1,10,None,0,0,3,1,0,70,5,7,5,3,Medium,1
+4.92,0,BTech IT,1,Beginner,88,54,1040,Other,6,4,1,3,5,Company Internship,1,3,1,1,0,68,7,9,5,2,Medium,0
+6.24,0,BTech AIML,3,Intermediate,66,12,1364,Mobile Development,6,4,0,2,10,Product-Based Company Internship,2,12,2,1,0,60,5,5,6,1,Medium,1
+7.14,0,BTech CSE,5,Intermediate,65,35,1035,AI / Machine Learning,6,4,2,1,9,Company Internship,2,6,2,1,0,68,3,9,6,3,Low,1
+6.32,0,BTech CSE,3,Intermediate,194,22,873,Other,5,2,1,1,6,Company Internship,2,4,0,0,0,65,6,4,7,1,Low,0
+8.2,0,BCA,3,Beginner,37,45,1137,Other,4,1,1,1,9,MAANG / Top-Tier Tech Internship,1,3,2,1,0,54,7,6,4,2,Low,1
+9.55,0,BTech CSE,4,Intermediate,96,65,905,Cybersecurity,9,7,3,1,11,Startup Internship,1,3,1,2,0,79,5,3,5,4,Low,1
+6.21,0,BTech IT,3,Intermediate,23,21,1086,Cybersecurity,6,2,1,1,5,Product-Based Company Internship,1,3,4,0,0,90,7,7,5,4,Medium,1
+6.57,0,BTech AIML,4,Intermediate,157,5,897,Cybersecurity,2,6,1,2,6,None,0,0,5,0,0,69,6,8,5,3,Low,1
+7.7,3,BTech CSE,1,Advanced,115,9,1174,Mobile Development,7,3,2,1,2,None,0,0,5,1,0,65,5,4,5,1,Medium,1
+9.14,0,BTech CSE,1,Advanced,351,7,587,Mobile Development,3,9,6,1,3,None,0,0,5,0,0,77,7,6,8,3,Medium,1
+6.17,0,BTech IT,2,Beginner,36,16,686,Cloud / DevOps,6,3,2,1,7,Product-Based Company Internship,1,6,2,1,0,69,5,6,8,0,Low,0
+7.71,2,Other CS/IT,5,Intermediate,281,14,584,Cloud / DevOps,5,4,0,2,4,None,0,0,1,1,0,83,7,6,5,7,Low,1
+9.36,1,BTech AIML,2,Intermediate,40,27,935,AI / Machine Learning,3,2,1,1,5,Virtual Internship,1,6,2,0,0,68,4,4,5,4,Medium,0
+5.72,2,BTech IT,3,Advanced,71,42,552,Cybersecurity,6,3,0,0,4,None,0,0,1,2,0,75,7,6,6,6,High,1
+6.1,1,BTech CSE,2,Beginner,27,4,770,Cloud / DevOps,5,4,3,0,16,None,0,0,1,0,0,92,7,9,6,4,Medium,0
+7.01,2,BTech AIML,1,Beginner,348,23,662,Cloud / DevOps,9,4,0,2,7,Startup Internship,4,12,2,2,0,85,7,5,7,7,High,1
+6.9,1,BTech CSE,3,Intermediate,128,12,1335,Mobile Development,4,3,0,1,9,None,0,0,3,2,0,64,8,7,5,1,High,1
+8.3,2,BTech AIML,1,Beginner,129,24,692,Full Stack Development,4,2,0,2,9,Product-Based Company Internship,2,12,3,2,0,82,7,6,5,6,Medium,1
+7.7,1,BCA,1,Intermediate,44,16,615,Other,9,3,2,1,5,Product-Based Company Internship,2,12,0,1,0,50,7,5,10,3,Medium,1
+5.59,0,BTech IT,2,Intermediate,6,38,1015,Data Analytics,6,1,1,0,6,Startup Internship,1,3,0,0,0,63,8,7,4,3,Medium,1
+7.99,0,BTech IT,4,Beginner,68,9,1389,Other,6,3,2,1,3,Virtual Internship,1,2,3,0,0,79,6,5,8,3,Low,1
+6.84,0,BTech CSE,2,Intermediate,58,13,920,Frontend Development,4,4,1,2,11,Product-Based Company Internship,1,4,2,4,1,89,7,7,9,6,Low,1
+8.79,0,BTech CSE,2,Advanced,14,20,940,Backend Development,4,3,2,1,9,Startup Internship,1,6,3,0,0,55,6,6,6,5,Low,1
+6.79,0,BTech IT,4,Intermediate,72,17,1286,Other,6,3,1,1,8,None,0,0,2,2,0,66,9,4,7,3,Low,1
+6.78,0,Other CS/IT,2,Intermediate,96,20,1178,Cloud / DevOps,8,3,0,0,8,Virtual Internship,1,4,2,2,1,66,7,3,3,1,Low,0
+8.02,0,BTech CSE,1,Beginner,134,5,1061,Cloud / DevOps,9,6,3,1,10,Virtual Internship,1,4,1,1,0,65,4,2,6,2,Low,1
+8.25,1,BTech AIML,5,Beginner,8,58,799,Data Science,7,1,0,0,10,Startup Internship,1,6,2,2,1,48,7,5,8,4,Medium,1
+7.92,1,BCA,4,Advanced,29,15,1069,Data Analytics,13,0,0,0,5,Virtual Internship,2,4,2,2,0,74,5,8,6,4,Low,1
+5.68,0,BTech CSE,3,Intermediate,45,10,596,Data Analytics,6,5,2,1,7,Company Internship,1,3,3,0,0,47,8,5,6,3,Medium,0
+8.01,0,BTech CSE,4,Intermediate,200,21,788,Frontend Development,2,1,0,0,11,Startup Internship,1,2,1,3,0,83,8,6,9,1,Medium,1
+6.36,0,BTech IT,5,Advanced,198,23,1322,Data Analytics,4,3,1,0,7,None,0,0,4,1,0,86,5,5,7,3,Medium,1
+7.7,0,BCA,2,Beginner,123,75,1289,Data Analytics,11,1,0,1,5,Virtual Internship,2,12,5,1,0,56,5,5,7,2,Medium,1
+5.96,0,BTech IT,1,Intermediate,71,47,1064,AI / Machine Learning,7,2,1,0,3,Company Internship,1,3,3,0,0,47,7,10,5,0,Medium,0
+7.92,0,BCA,3,Beginner,209,17,448,AI / Machine Learning,5,2,1,1,13,None,0,0,5,2,1,66,5,5,2,3,Low,1
+6.6,0,MCA,2,Beginner,112,67,636,Mobile Development,6,2,1,1,6,None,0,0,3,1,0,58,5,4,7,4,High,0
+6.1,0,BCA,1,Intermediate,201,58,773,Cloud / DevOps,3,1,0,0,2,Company Internship,1,3,3,3,0,63,6,4,6,5,Medium,1
+8.2,0,Other CS/IT,2,Intermediate,127,10,905,Data Science,6,4,1,1,4,Virtual Internship,1,6,1,1,0,67,7,6,7,3,Medium,1
+7.7,1,BCA,4,Advanced,16,87,625,Cloud / DevOps,8,4,1,3,8,None,0,0,2,1,0,52,4,5,6,3,Low,0
+6.81,4,MCA,5,Beginner,6,15,886,Backend Development,11,2,1,2,12,Virtual Internship,1,4,4,1,0,91,5,7,6,5,High,1
+8.97,0,MCA,2,Advanced,65,25,1409,Data Science,6,1,0,0,7,Startup Internship,1,2,5,1,1,56,10,5,6,4,Low,1
+6.99,0,BCA,3,Intermediate,171,52,1054,Data Analytics,5,3,1,1,8,None,0,0,2,1,0,80,10,5,4,3,High,1
+7.48,1,MCA,2,Intermediate,57,4,1007,Backend Development,3,1,0,0,7,Company Internship,1,3,3,3,0,53,8,5,3,2,Low,0
+7.73,0,Other CS/IT,4,Advanced,237,20,685,Frontend Development,8,1,0,0,7,Startup Internship,1,4,1,1,0,67,6,6,4,5,High,0
+6.8,1,BTech IT,2,Intermediate,160,28,524,Data Analytics,8,2,1,0,4,None,0,0,0,0,0,73,8,7,4,2,High,0
+7.94,0,BCA,3,Intermediate,223,46,631,Other,8,2,0,2,5,Product-Based Company Internship,2,12,2,2,1,68,6,8,6,7,Low,0
+6.89,1,BTech AIML,8,Beginner,67,22,513,Data Science,7,6,3,2,11,Startup Internship,1,4,1,1,1,62,2,9,3,6,Low,1
+7.02,1,MCA,6,Beginner,38,4,970,Other,6,8,3,1,8,MAANG / Top-Tier Tech Internship,2,6,2,0,0,59,5,4,5,6,High,1
+8.88,0,BTech IT,1,Advanced,33,75,1050,Cybersecurity,9,2,1,2,9,None,0,0,3,1,0,60,6,4,9,2,Medium,1
+6.36,0,MCA,1,Intermediate,136,23,699,Mobile Development,6,3,1,1,9,Virtual Internship,1,3,1,1,0,56,6,4,6,3,Low,0
+4.92,0,MCA,5,Intermediate,18,29,988,Cybersecurity,9,2,0,0,6,Company Internship,1,4,0,1,0,71,7,6,6,4,Medium,1
+9.14,1,Other CS/IT,1,Beginner,19,6,1332,Data Science,13,7,1,3,7,Product-Based Company Internship,3,18,4,0,0,93,9,4,6,5,High,1
+10.0,2,BTech CSE,8,Intermediate,54,57,1459,Mobile Development,9,2,1,1,7,Company Internship,2,12,2,1,0,71,6,5,6,6,High,1
+7.02,0,BCA,1,Intermediate,109,15,1150,Frontend Development,3,6,3,1,2,Company Internship,4,12,1,0,0,75,5,7,5,3,Low,1
+5.42,1,BCA,3,Beginner,46,12,905,AI / Machine Learning,3,0,0,0,4,Company Internship,1,6,4,0,0,82,6,8,6,2,Medium,0
+7.12,0,Other CS/IT,2,Intermediate,198,48,1142,Data Analytics,4,3,0,0,4,None,0,0,0,1,0,59,7,7,5,4,Medium,1
+7.15,0,Other CS/IT,3,Intermediate,225,7,1301,Full Stack Development,5,1,0,0,8,Company Internship,1,5,3,1,0,39,6,7,3,1,Low,0
+7.25,0,BTech AIML,5,Intermediate,3,29,428,Mobile Development,5,2,1,0,12,Startup Internship,1,3,4,0,0,66,5,5,8,1,Low,0
+6.28,1,BTech AIML,2,Beginner,129,12,1335,Other,9,3,1,2,10,None,0,0,2,1,0,79,7,6,4,1,Low,0
+8.06,1,BTech CSE,3,Intermediate,57,32,808,Frontend Development,8,3,2,0,6,None,0,0,1,1,0,96,5,8,9,3,Low,0
+8.0,1,Other CS/IT,3,Beginner,177,38,811,Other,7,4,0,1,4,None,0,0,3,2,1,51,5,7,5,3,Medium,0
+5.88,0,BTech CSE,5,Intermediate,132,15,858,Full Stack Development,4,4,3,3,4,None,0,0,1,1,0,82,7,8,4,3,Low,0
+8.18,2,BCA,7,Intermediate,105,54,1033,Frontend Development,8,1,1,1,4,None,0,0,3,1,0,70,5,8,9,1,Medium,1
+9.61,0,MCA,4,Intermediate,83,23,661,Mobile Development,8,3,2,2,8,None,0,0,2,1,1,60,6,6,3,0,Medium,1
+7.63,0,BTech IT,4,Beginner,19,76,876,Cloud / DevOps,5,2,0,1,6,Company Internship,4,20,3,1,0,50,6,7,2,0,Low,0
+7.1,0,BTech CSE,3,Advanced,385,49,1087,Other,5,1,0,1,7,Startup Internship,1,4,4,2,0,57,6,5,3,2,Medium,0
+7.3,0,BTech CSE,4,Beginner,29,25,1007,Data Science,7,3,0,2,4,None,0,0,3,3,1,75,5,7,6,4,Low,0
+8.1,1,MCA,1,Intermediate,283,25,1049,Data Analytics,5,1,1,0,7,Company Internship,1,3,0,0,0,84,7,8,4,5,Medium,1
+5.63,1,BTech AIML,3,Advanced,151,7,866,Frontend Development,7,5,1,0,5,None,0,0,1,3,1,25,5,9,5,5,Low,0
+7.62,0,BTech CSE,1,Intermediate,60,48,1130,Cloud / DevOps,7,4,1,0,6,Startup Internship,1,3,1,0,0,74,9,7,2,1,Medium,1
+7.04,1,BCA,4,Advanced,52,14,1225,Other,4,3,1,1,11,Product-Based Company Internship,1,3,2,0,0,57,6,7,8,3,Medium,1
+9.39,1,BTech CSE,1,Intermediate,18,27,1209,Data Analytics,8,5,3,1,12,Company Internship,1,4,1,2,1,59,7,9,7,0,Medium,1
+7.27,3,MCA,1,Intermediate,94,75,1061,Other,6,4,1,1,11,Startup Internship,2,8,4,1,0,72,8,5,4,6,Low,1
+9.2,0,BTech IT,2,Intermediate,17,54,1194,AI / Machine Learning,4,3,1,0,4,Startup Internship,1,3,1,1,0,95,6,9,2,5,High,1
+6.29,0,BTech CSE,2,Intermediate,206,10,1176,Other,10,3,2,1,8,None,0,0,1,3,0,55,5,6,4,2,Medium,1
+8.07,0,BTech CSE,3,Beginner,113,23,1646,Data Analytics,7,6,4,1,8,Virtual Internship,2,10,3,0,0,65,8,6,7,1,Medium,1
+7.79,0,BTech AIML,3,Intermediate,90,29,1267,Frontend Development,6,1,1,0,8,None,0,0,1,3,0,42,4,5,8,4,Medium,0
+6.54,0,BTech IT,4,Beginner,99,58,927,AI / Machine Learning,9,3,1,1,8,Virtual Internship,1,3,5,1,0,73,4,4,6,6,High,0
+7.64,0,BCA,3,Advanced,116,52,713,Data Science,7,2,0,0,7,Product-Based Company Internship,1,4,2,1,0,56,7,9,5,1,Medium,1
+8.72,0,BTech IT,5,Beginner,69,35,882,Full Stack Development,3,2,0,0,3,Company Internship,1,4,2,1,0,90,6,7,5,1,Medium,1
+7.11,0,BTech IT,4,Beginner,77,32,864,Cybersecurity,9,1,0,0,8,Startup Internship,1,4,0,1,0,71,5,5,7,3,Medium,1
+5.67,0,BTech CSE,5,Advanced,304,23,1083,Backend Development,3,4,1,2,9,Company Internship,2,4,2,2,0,62,6,7,8,2,Medium,0
+7.43,0,BTech CSE,4,Beginner,192,28,768,Cloud / DevOps,1,1,0,1,4,Company Internship,1,6,6,4,0,62,5,5,6,2,Medium,1
+6.5,1,Other CS/IT,1,Intermediate,146,19,1260,Other,10,4,1,0,7,Virtual Internship,2,12,4,1,0,71,10,3,5,3,Medium,1
+7.09,0,BTech CSE,3,Intermediate,60,40,589,Data Science,9,3,1,2,7,Product-Based Company Internship,2,8,2,1,0,76,8,6,7,3,Medium,1
+7.36,0,Other CS/IT,3,Beginner,11,33,526,Cloud / DevOps,9,4,2,2,8,Startup Internship,2,6,5,5,0,48,5,4,9,4,Medium,0
+5.66,1,BTech IT,2,Beginner,134,47,915,Data Analytics,2,2,0,2,8,Company Internship,1,4,2,0,0,64,6,7,5,2,Medium,0
+5.75,1,BTech CSE,1,Intermediate,99,46,731,Mobile Development,9,1,1,1,7,None,0,0,2,2,1,66,7,9,6,3,Low,0
+7.96,0,BTech CSE,6,Beginner,76,14,623,Full Stack Development,11,1,1,0,6,Startup Internship,1,2,4,0,0,69,5,5,5,1,Medium,1
+6.9,2,BTech CSE,2,Beginner,86,2,784,AI / Machine Learning,7,3,1,0,6,Virtual Internship,1,3,1,1,0,86,5,8,6,8,Medium,1
+4.76,0,MCA,2,Beginner,30,13,752,Cloud / DevOps,6,3,1,0,4,None,0,0,1,2,1,45,6,5,4,1,Medium,0
+8.27,2,BTech AIML,4,Intermediate,40,28,953,Full Stack Development,6,4,3,0,6,Company Internship,1,3,2,1,0,80,5,6,8,5,Medium,1
+7.74,0,BTech IT,5,Beginner,192,19,789,Cybersecurity,4,1,1,0,6,Product-Based Company Internship,1,3,1,0,0,71,8,5,8,4,Medium,0
+6.7,0,BCA,5,Beginner,7,18,810,Cloud / DevOps,1,4,1,3,7,Company Internship,1,2,1,3,1,59,5,7,9,1,Low,0
+6.07,0,BCA,2,Intermediate,173,12,949,Full Stack Development,5,2,0,0,6,None,0,0,5,3,0,78,6,9,5,2,Medium,0
+8.33,1,Other CS/IT,4,Intermediate,244,31,1214,Full Stack Development,12,1,1,0,7,None,0,0,5,0,0,60,7,6,10,3,Low,0
+7.82,2,Other CS/IT,4,Beginner,132,4,1332,Frontend Development,5,3,1,3,6,Virtual Internship,1,5,2,1,1,39,9,7,6,3,Low,1
+9.95,1,BCA,4,Beginner,127,34,988,Cloud / DevOps,9,0,0,0,5,None,0,0,1,3,0,20,6,7,6,5,High,0
+7.89,2,MCA,1,Advanced,40,35,1009,Data Analytics,6,4,2,0,7,None,0,0,3,3,0,48,10,6,8,3,Low,1
+7.86,0,MCA,3,Intermediate,46,46,902,Data Science,9,1,0,0,8,None,0,0,4,0,0,58,6,8,4,8,Low,1
+7.27,0,BTech AIML,2,Intermediate,64,120,1075,Data Analytics,10,3,2,0,4,Virtual Internship,1,2,1,3,1,69,6,5,6,2,Low,1
+8.31,1,BCA,6,Intermediate,24,2,1051,Data Science,7,5,2,1,3,None,0,0,2,0,0,75,8,3,6,2,Low,1
+8.11,0,BTech CSE,2,Beginner,43,34,1295,AI / Machine Learning,6,2,1,1,6,None,0,0,0,0,0,62,10,4,7,6,Low,0
+8.76,0,BCA,4,Advanced,98,38,459,Full Stack Development,3,5,2,1,5,Product-Based Company Internship,1,2,3,2,0,45,6,7,5,6,Low,1
+6.9,0,Other CS/IT,2,Advanced,61,13,889,Full Stack Development,5,1,0,0,11,MAANG / Top-Tier Tech Internship,1,2,1,0,0,60,8,5,5,5,Low,1
+6.99,1,BTech CSE,4,Advanced,105,20,1038,Cloud / DevOps,8,6,2,1,11,Company Internship,1,4,4,0,0,63,8,6,5,3,High,1
+6.95,0,MCA,4,Beginner,192,16,943,Mobile Development,2,0,0,0,10,None,0,0,3,1,0,92,5,6,5,3,Medium,0
+8.28,2,Other CS/IT,4,Beginner,105,35,706,Backend Development,7,3,1,1,3,None,0,0,1,1,0,74,6,6,6,0,Low,0
+9.02,0,BTech CSE,5,Beginner,129,50,612,Backend Development,2,5,2,1,14,Startup Internship,1,3,2,1,0,41,6,8,8,4,High,1
+6.97,2,BTech AIML,1,Beginner,17,8,1160,Data Science,9,2,2,0,5,Company Internship,2,12,3,2,0,61,5,9,2,1,Medium,1
+7.0,0,Other CS/IT,1,Beginner,189,31,753,Cloud / DevOps,5,3,1,0,6,Company Internship,1,6,4,1,0,76,7,4,7,3,Low,0
+7.78,0,Other CS/IT,4,Intermediate,17,57,494,Data Analytics,7,3,1,2,10,Company Internship,2,12,2,0,0,66,7,8,5,2,Low,1
+7.19,0,BTech CSE,4,Beginner,57,14,1173,Data Analytics,2,7,2,2,12,Startup Internship,1,3,4,2,0,42,7,6,6,3,Low,1
+8.45,1,BTech IT,3,Advanced,32,11,1069,Full Stack Development,5,1,0,0,11,MAANG / Top-Tier Tech Internship,2,4,0,2,0,78,7,4,4,2,Medium,1
+5.09,0,BCA,4,Beginner,11,10,920,Data Science,5,4,0,1,7,Company Internship,2,12,0,2,0,71,5,7,6,4,Medium,0
+6.58,2,BTech CSE,4,Beginner,100,12,712,Mobile Development,3,2,1,0,7,None,0,0,3,0,0,64,10,9,5,3,Medium,0
+6.63,0,BTech IT,4,Advanced,137,74,921,Data Analytics,4,2,0,1,8,Virtual Internship,4,16,2,0,0,54,7,5,6,4,Medium,0
+5.01,0,BTech CSE,4,Intermediate,249,86,1266,Cybersecurity,3,4,1,3,8,Startup Internship,1,5,6,2,0,81,9,6,7,4,Low,1
+6.44,0,BTech CSE,3,Intermediate,112,62,530,Cloud / DevOps,2,1,0,0,9,None,0,0,2,0,0,39,7,3,7,2,Low,0
+6.49,0,BTech AIML,4,Intermediate,42,19,543,Cybersecurity,7,3,1,1,7,Virtual Internship,1,2,4,5,0,43,9,6,8,3,Medium,1
+7.24,0,BCA,4,Beginner,60,64,787,Data Analytics,4,1,0,0,4,Startup Internship,1,4,0,0,0,55,5,6,5,1,Low,0
+8.62,0,BCA,3,Beginner,13,9,943,Data Analytics,7,1,0,1,12,Startup Internship,2,12,0,1,0,71,6,10,7,2,Medium,1
+7.19,1,MCA,2,Intermediate,65,41,821,Data Analytics,5,6,1,0,10,Product-Based Company Internship,1,5,1,1,0,46,6,4,7,3,Low,1
+6.37,1,BTech IT,5,Intermediate,89,15,1117,Backend Development,5,5,3,2,6,None,0,0,2,0,0,58,5,8,6,2,Medium,1
+7.39,0,BTech CSE,1,Intermediate,133,8,1233,Data Science,9,1,0,1,6,Product-Based Company Internship,1,2,2,1,1,61,7,7,9,3,Medium,1
+8.55,0,BTech CSE,2,Beginner,160,31,1022,Frontend Development,6,3,2,1,5,None,0,0,5,1,0,71,6,10,5,5,Low,1
+6.43,0,BTech CSE,4,Intermediate,129,31,1096,Data Science,7,2,1,1,3,Product-Based Company Internship,2,8,1,1,0,62,4,6,6,2,Medium,1
+6.49,0,BTech IT,1,Intermediate,38,34,1021,Frontend Development,8,0,0,0,9,None,0,0,5,0,0,62,6,6,7,5,Medium,1
+8.04,0,BTech CSE,6,Beginner,28,36,952,Data Science,7,4,3,0,5,Startup Internship,1,3,1,1,0,55,6,8,4,4,Medium,1
+7.22,1,BTech CSE,2,Beginner,152,30,614,Other,6,4,2,3,4,Product-Based Company Internship,1,4,3,1,0,82,8,7,8,1,Medium,1
+8.13,1,BTech CSE,4,Intermediate,10,21,683,Data Science,9,1,0,1,7,None,0,0,4,1,0,76,4,8,6,3,Medium,0
+7.44,0,BCA,2,Intermediate,333,25,599,Mobile Development,7,4,1,1,8,Product-Based Company Internship,2,8,1,2,0,75,6,7,7,3,Medium,1
+8.19,0,BCA,5,Intermediate,46,42,911,Data Science,7,4,2,0,9,Startup Internship,1,4,2,0,0,54,5,3,9,1,Low,0
+6.36,0,Other CS/IT,1,Intermediate,208,29,1010,Other,5,2,1,1,4,Virtual Internship,1,5,1,1,0,58,8,7,6,5,Medium,1
+7.44,0,MCA,1,Intermediate,54,16,573,Backend Development,6,3,1,1,5,Company Internship,3,15,3,2,0,73,5,7,6,2,Low,0
+7.23,1,BTech AIML,5,Beginner,139,13,969,Cybersecurity,8,1,1,0,6,None,0,0,1,2,0,57,8,5,6,2,Medium,0
+6.17,0,BTech CSE,2,Intermediate,29,24,722,Mobile Development,3,7,1,4,6,Company Internship,2,6,3,2,0,52,6,7,4,1,High,1
+5.81,0,BTech AIML,3,Beginner,93,57,672,Cybersecurity,6,5,1,2,11,None,0,0,1,3,1,70,7,3,5,2,Low,0
+8.17,0,BTech CSE,3,Intermediate,14,37,787,Frontend Development,5,1,0,1,3,Company Internship,2,4,2,1,0,46,8,7,6,1,Low,1
+7.08,1,BTech IT,1,Beginner,116,59,659,Cybersecurity,6,5,2,1,8,Startup Internship,3,18,3,1,0,63,4,7,6,6,Medium,1
+6.38,1,BTech IT,2,Beginner,29,18,1108,Other,8,1,1,0,8,None,0,0,2,2,2,79,6,8,8,6,Medium,1
+7.35,0,BTech IT,5,Intermediate,34,27,906,Backend Development,4,2,1,0,3,None,0,0,6,4,1,68,7,7,8,1,Medium,1
+8.63,2,BTech CSE,3,Intermediate,63,30,1162,Cloud / DevOps,7,4,1,1,9,Startup Internship,2,8,4,1,1,50,7,5,5,5,Low,1
+5.06,0,BCA,2,Intermediate,74,43,835,Data Analytics,4,1,0,0,4,None,0,0,2,3,0,73,4,3,6,2,Low,0
+5.88,0,MCA,5,Intermediate,133,18,845,Full Stack Development,3,0,0,0,5,Startup Internship,1,4,1,2,0,57,8,8,8,7,Low,1
+6.48,0,MCA,2,Advanced,123,37,1437,Data Analytics,6,4,1,0,3,MAANG / Top-Tier Tech Internship,1,2,3,4,0,79,6,7,3,1,High,1
+8.98,0,BCA,6,Advanced,101,55,528,Cloud / DevOps,6,4,1,2,12,None,0,0,4,4,2,74,7,7,6,0,Medium,1
+7.75,1,BTech AIML,6,Advanced,173,22,1284,Backend Development,1,4,2,0,9,Virtual Internship,1,4,4,0,0,61,6,9,4,2,Medium,1
+8.26,1,BTech CSE,4,Intermediate,121,11,1380,AI / Machine Learning,7,4,2,0,6,Product-Based Company Internship,1,2,1,1,1,55,1,3,10,4,High,1
+6.25,2,BCA,4,Intermediate,127,56,1149,Data Analytics,5,4,2,1,5,Product-Based Company Internship,3,9,2,5,1,53,7,9,7,4,Low,1
+6.27,0,BTech AIML,1,Intermediate,33,39,864,Other,6,3,1,1,8,None,0,0,1,0,0,98,7,5,5,1,High,1
+7.92,0,BTech CSE,6,Intermediate,182,7,1321,Full Stack Development,6,4,1,2,9,Company Internship,1,4,2,3,0,32,6,8,6,2,High,1
+7.51,1,BTech IT,2,Beginner,167,23,866,Other,3,4,1,1,5,None,0,0,0,0,0,40,4,6,5,3,Low,0
+8.03,0,Other CS/IT,1,Intermediate,104,77,766,Cybersecurity,7,5,1,1,6,Company Internship,1,3,1,0,0,83,6,5,9,1,High,1
+7.25,0,BCA,7,Beginner,162,35,849,Cybersecurity,4,6,0,2,6,Virtual Internship,3,15,1,2,0,79,8,3,2,1,Medium,0
+7.74,1,BTech IT,3,Beginner,87,24,802,Full Stack Development,5,2,1,1,10,None,0,0,1,0,0,71,6,5,7,3,Low,0
+7.62,0,BCA,1,Advanced,257,10,704,Data Analytics,10,2,0,0,4,Virtual Internship,1,4,4,0,0,36,6,7,6,1,Medium,1
+8.27,1,BTech IT,2,Beginner,97,10,1239,AI / Machine Learning,2,3,0,0,5,None,0,0,3,1,1,74,6,7,4,3,Low,0
+8.3,1,BTech IT,3,Intermediate,85,41,749,Other,10,2,1,2,10,Virtual Internship,1,5,2,3,0,51,7,8,6,1,Medium,1
+5.75,0,BTech IT,2,Intermediate,121,11,942,Mobile Development,3,2,1,0,4,Virtual Internship,1,4,5,0,0,65,4,5,3,3,Low,0
+5.09,2,BTech IT,8,Beginner,295,30,575,Cloud / DevOps,9,4,0,1,8,MAANG / Top-Tier Tech Internship,1,5,1,2,1,72,6,7,9,4,Low,1
+8.5,0,BCA,3,Advanced,56,22,958,Full Stack Development,3,3,1,0,3,Startup Internship,1,6,1,2,0,74,8,6,6,5,Medium,1
+8.7,0,BTech CSE,3,Beginner,115,29,649,Cybersecurity,5,4,0,2,4,Company Internship,1,2,2,2,0,56,5,7,8,2,Medium,1
+6.38,0,MCA,3,Advanced,59,21,643,Data Science,6,4,1,1,8,None,0,0,2,0,0,85,6,7,5,3,Low,1
+5.5,0,BTech IT,2,Intermediate,85,33,922,Frontend Development,4,1,0,1,7,MAANG / Top-Tier Tech Internship,1,3,2,1,0,78,8,5,8,1,Low,1
+7.55,0,BCA,5,Beginner,42,46,1225,Cybersecurity,12,3,1,2,7,Startup Internship,1,2,1,0,0,52,8,7,6,3,Medium,0
+8.43,0,BCA,2,Beginner,125,21,1065,Other,9,1,1,1,5,None,0,0,3,2,0,59,7,7,8,4,Medium,1
+9.34,0,BCA,4,Beginner,91,43,1082,Data Science,7,1,0,0,9,Startup Internship,1,6,2,2,1,55,7,8,7,4,Medium,1
+7.99,0,BTech AIML,3,Intermediate,160,61,916,Cloud / DevOps,4,4,1,1,7,None,0,0,0,0,0,65,7,9,6,4,Medium,1
+7.06,0,Other CS/IT,1,Beginner,192,30,863,Cloud / DevOps,9,2,1,1,8,None,0,0,3,0,0,75,6,5,8,3,Low,0
+6.51,0,BTech AIML,1,Advanced,213,40,1156,AI / Machine Learning,10,3,1,3,9,None,0,0,3,2,0,38,8,4,10,3,High,1
+7.46,1,BCA,4,Beginner,61,8,804,Mobile Development,6,2,0,1,3,Virtual Internship,1,4,1,3,0,36,6,8,4,4,Low,0
+7.14,0,BCA,4,Advanced,121,21,1167,Other,5,3,1,2,12,None,0,0,0,1,0,54,5,4,6,1,Medium,1
+6.38,2,BTech CSE,6,Beginner,223,6,1271,Other,8,3,0,1,10,Company Internship,1,4,3,4,0,86,4,8,4,4,Low,0
+9.6,0,BTech IT,2,Advanced,42,16,731,Cloud / DevOps,7,5,2,1,8,None,0,0,1,2,1,70,5,4,7,3,Low,1
+9.32,0,BTech IT,3,Beginner,99,22,769,AI / Machine Learning,7,2,1,1,8,None,0,0,2,2,1,90,5,5,6,2,Low,0
+8.64,0,BTech CSE,6,Intermediate,44,82,808,Other,11,5,3,1,7,None,0,0,0,2,1,64,5,6,9,5,High,1
+6.48,2,BTech IT,3,Intermediate,292,13,569,Other,4,2,1,0,10,Virtual Internship,2,4,1,1,0,53,4,3,6,3,Low,0
+8.35,1,BTech IT,2,Beginner,221,24,828,Full Stack Development,5,2,1,0,5,None,0,0,3,1,0,41,7,4,8,3,Medium,0
+8.12,1,BTech AIML,1,Advanced,137,11,1288,AI / Machine Learning,12,3,2,0,8,None,0,0,2,2,0,54,5,3,2,3,Low,0
+7.91,0,BTech CSE,1,Beginner,136,20,678,Data Analytics,2,1,0,0,10,None,0,0,1,1,0,57,7,7,6,4,Low,1
+8.76,0,MCA,4,Intermediate,48,34,1295,Data Analytics,7,4,2,1,7,MAANG / Top-Tier Tech Internship,1,3,2,4,0,30,8,6,4,1,Medium,1
+8.12,2,BTech IT,7,Intermediate,239,38,837,Mobile Development,3,3,2,1,3,None,0,0,0,2,0,53,10,6,7,3,Medium,0
+8.23,0,BCA,3,Intermediate,71,18,1500,Data Analytics,4,5,3,2,4,None,0,0,4,1,0,53,6,6,8,0,Low,1
+8.12,0,BTech CSE,4,Beginner,53,14,773,Full Stack Development,6,2,1,1,6,Startup Internship,1,3,5,3,2,66,6,6,5,3,Low,1
+7.81,0,BTech IT,4,Beginner,200,66,913,Frontend Development,4,3,2,1,5,Startup Internship,2,8,2,1,0,65,5,5,7,1,Medium,1
+5.58,1,BTech CSE,7,Beginner,66,17,713,Mobile Development,3,2,1,0,8,None,0,0,4,1,0,71,4,8,5,3,High,0
+7.54,2,BCA,2,Beginner,55,3,771,Cloud / DevOps,11,5,4,1,4,Product-Based Company Internship,2,4,1,1,0,42,6,3,6,2,Medium,1
+6.87,0,BTech IT,3,Beginner,167,55,1298,Cloud / DevOps,5,3,1,1,13,Company Internship,1,5,0,2,0,49,5,4,7,2,High,1
+6.11,0,Other CS/IT,2,Advanced,31,4,1073,Data Science,9,1,0,0,7,Startup Internship,1,5,4,0,0,80,4,9,4,1,Low,1
+9.22,0,BTech IT,4,Intermediate,138,55,1217,Backend Development,8,8,2,3,5,Startup Internship,1,3,2,4,1,62,7,7,4,2,Medium,1
+9.27,0,BTech AIML,2,Intermediate,100,6,608,AI / Machine Learning,8,3,1,1,4,Company Internship,1,6,5,4,2,79,5,2,8,4,Medium,0
+8.88,3,BTech CSE,5,Intermediate,157,7,1120,Cloud / DevOps,8,5,0,1,2,None,0,0,0,6,1,64,7,7,5,3,High,0
+7.72,0,BCA,1,Beginner,127,9,697,Data Analytics,4,2,0,1,8,Product-Based Company Internship,2,8,4,1,0,69,8,3,8,2,Medium,0
+8.87,0,BTech IT,4,Intermediate,419,16,602,Frontend Development,9,4,1,1,10,None,0,0,1,2,0,74,5,8,3,5,Low,1
+7.46,0,BTech IT,1,Beginner,107,55,1012,AI / Machine Learning,5,2,1,1,7,Virtual Internship,2,8,1,2,1,58,9,8,8,2,Medium,0
+7.66,0,BTech CSE,3,Intermediate,65,9,1009,Cybersecurity,5,4,0,2,3,None,0,0,2,2,0,56,7,10,6,3,High,1
+6.3,0,BTech CSE,2,Intermediate,91,34,964,Data Analytics,9,5,2,2,5,Company Internship,2,12,4,0,0,56,6,6,6,2,Medium,1
+7.87,0,BTech CSE,5,Intermediate,126,29,1137,Cybersecurity,6,4,2,1,4,Company Internship,1,6,1,0,0,65,3,4,6,4,High,1
+7.51,1,Other CS/IT,2,Advanced,281,25,1177,Data Analytics,5,6,3,2,7,Startup Internship,1,3,2,0,0,75,4,5,3,0,Medium,1
+6.08,0,BTech IT,4,Beginner,145,49,1332,Data Science,5,3,1,0,6,None,0,0,2,0,0,60,9,5,8,1,Low,0
+7.4,1,BTech CSE,1,Intermediate,46,27,641,Other,6,1,0,0,7,Company Internship,1,6,3,3,1,83,9,7,5,2,Low,1
+7.37,2,Other CS/IT,2,Beginner,500,28,1341,Data Analytics,3,3,3,1,7,Product-Based Company Internship,1,5,2,0,0,92,9,3,5,4,Low,0
+9.34,1,BTech CSE,3,Intermediate,187,40,1439,Frontend Development,6,5,3,0,12,None,0,0,5,2,0,53,9,6,10,6,Low,0
+8.39,2,BTech IT,2,Intermediate,44,17,855,Data Science,6,5,1,0,8,None,0,0,1,1,0,84,9,4,5,0,Medium,1
+7.46,1,BCA,2,Beginner,34,24,516,Cloud / DevOps,7,2,0,2,9,Startup Internship,1,4,1,1,0,66,7,5,4,2,Low,0
+7.71,2,Other CS/IT,4,Intermediate,28,30,590,AI / Machine Learning,3,3,1,0,7,Company Internship,1,4,1,1,0,72,7,9,7,3,Low,0
+7.5,1,BCA,3,Intermediate,88,45,830,Data Science,1,2,1,1,10,None,0,0,3,2,1,64,5,8,6,2,Low,1
+7.24,2,BTech IT,1,Beginner,91,21,1474,Cybersecurity,1,3,2,0,3,None,0,0,1,0,0,84,7,7,8,2,High,1
+6.31,0,Other CS/IT,3,Advanced,52,23,954,Data Science,6,6,4,1,12,Startup Internship,1,5,4,0,0,71,8,7,6,6,Medium,1
+7.29,0,BTech CSE,3,Intermediate,24,33,790,AI / Machine Learning,5,1,1,0,10,Company Internship,2,8,1,1,0,61,8,6,8,0,Low,0
+6.67,0,Other CS/IT,5,Intermediate,34,22,772,Frontend Development,10,4,2,1,6,None,0,0,3,2,0,60,6,6,10,1,Medium,0
+6.14,0,MCA,3,Intermediate,147,13,606,Data Science,7,3,0,1,6,Startup Internship,1,6,2,2,0,48,3,3,5,3,High,0
+7.99,0,Other CS/IT,5,Advanced,72,40,1177,Mobile Development,8,3,0,1,5,Company Internship,1,4,2,2,0,57,4,4,5,3,Medium,0
+7.86,0,BTech CSE,4,Beginner,38,27,926,Backend Development,7,0,0,0,7,None,0,0,1,4,0,84,7,6,3,4,Medium,0
+5.57,1,BTech CSE,2,Intermediate,99,18,1496,Data Science,8,1,0,0,3,None,0,0,4,4,1,82,6,4,7,1,Low,0
+7.32,1,BCA,3,Intermediate,114,9,1113,Cloud / DevOps,9,7,1,3,6,None,0,0,1,1,0,56,7,7,6,4,Medium,1
+8.5,1,BTech AIML,1,Intermediate,124,4,1166,Other,4,4,0,1,9,Company Internship,1,3,2,1,0,50,4,6,8,1,Low,0
+8.56,1,BTech AIML,3,Intermediate,96,34,887,Cybersecurity,8,2,1,1,9,Company Internship,1,2,2,1,0,80,9,6,6,2,Low,1
+8.53,1,Other CS/IT,1,Advanced,85,13,666,Backend Development,4,5,3,1,7,Company Internship,1,4,2,2,0,72,5,5,6,2,Low,1
+7.49,0,BCA,2,Intermediate,211,6,723,Frontend Development,7,4,0,1,8,Startup Internship,1,4,4,3,0,36,9,7,6,1,Low,1
+6.56,0,BTech IT,3,Intermediate,36,12,594,Cloud / DevOps,7,2,1,0,5,None,0,0,4,1,0,98,4,7,6,3,Low,1
+6.31,2,BTech IT,1,Intermediate,77,30,1187,Backend Development,7,2,2,0,7,Virtual Internship,1,5,3,1,1,66,7,5,7,2,Low,0
+7.81,1,BTech CSE,1,Advanced,13,13,850,AI / Machine Learning,1,3,0,1,5,Virtual Internship,2,8,3,1,0,92,5,5,6,3,Low,1
+7.85,2,BTech CSE,2,Advanced,69,31,1198,Frontend Development,1,3,0,3,10,Company Internship,1,3,2,1,0,69,6,6,7,4,Medium,1
+8.8,1,BTech CSE,2,Intermediate,105,15,985,Mobile Development,9,2,1,0,4,Product-Based Company Internship,4,12,0,2,2,50,8,7,6,1,High,1
+8.6,0,MCA,1,Beginner,165,24,874,Frontend Development,8,3,2,0,12,Virtual Internship,1,3,4,1,0,69,8,7,7,3,Low,1
+7.31,2,BCA,1,Beginner,13,25,646,AI / Machine Learning,11,4,2,3,7,Startup Internship,4,8,1,2,1,44,5,6,7,1,Medium,1
+6.14,0,BTech AIML,1,Intermediate,102,39,1028,Data Science,2,2,0,0,9,None,0,0,0,3,0,64,5,7,5,5,Low,0
+7.11,0,BTech IT,7,Advanced,309,39,893,Full Stack Development,6,4,2,1,9,Startup Internship,1,4,2,1,1,50,4,6,6,3,Medium,1
+7.68,0,BCA,1,Intermediate,131,24,1185,Mobile Development,2,4,2,2,7,Company Internship,1,6,3,3,1,63,3,4,6,5,Low,1
+7.24,0,MCA,2,Beginner,30,11,764,Cloud / DevOps,8,3,0,1,2,Company Internship,1,6,2,5,0,70,5,9,4,1,High,0
+6.84,0,Other CS/IT,4,Beginner,69,52,1110,Data Analytics,5,0,0,0,9,MAANG / Top-Tier Tech Internship,1,4,1,2,0,70,5,8,5,1,Low,0
+7.72,1,BTech AIML,2,Intermediate,134,17,1377,Frontend Development,6,3,1,1,6,MAANG / Top-Tier Tech Internship,1,3,0,2,0,44,4,4,7,5,Low,1
+6.92,0,MCA,3,Advanced,54,2,1021,Full Stack Development,11,1,0,1,8,Startup Internship,1,5,2,2,0,56,6,6,7,5,Medium,1
+6.79,0,BTech AIML,6,Beginner,112,29,1154,Full Stack Development,9,3,0,1,9,Product-Based Company Internship,1,3,0,0,0,36,6,8,7,6,Medium,0
+7.78,0,BTech IT,3,Intermediate,107,30,1099,Cloud / DevOps,4,3,2,1,5,Company Internship,1,4,3,0,0,75,6,6,4,4,Medium,1
+7.03,1,MCA,1,Intermediate,87,18,1444,Mobile Development,5,0,0,0,3,Startup Internship,1,4,3,1,0,69,5,7,8,6,Low,0
+7.71,2,BTech IT,2,Advanced,27,6,1047,Mobile Development,11,1,0,0,4,None,0,0,2,2,0,48,5,8,9,1,Medium,0
+7.74,2,BTech IT,1,Beginner,49,5,1132,Cybersecurity,5,1,1,0,6,MAANG / Top-Tier Tech Internship,1,2,2,0,0,87,6,7,7,4,High,1
+6.25,0,BTech IT,5,Advanced,330,19,941,AI / Machine Learning,7,4,2,2,7,MAANG / Top-Tier Tech Internship,2,6,1,2,1,73,8,10,6,3,Medium,1
+6.94,2,BTech AIML,1,Intermediate,65,10,749,Full Stack Development,11,6,1,3,5,Startup Internship,3,15,0,1,1,64,5,7,4,6,Low,1
+8.96,0,BTech AIML,5,Intermediate,72,45,636,Backend Development,7,6,3,3,7,Virtual Internship,1,4,2,1,1,59,4,6,6,4,High,1
+6.23,0,BCA,4,Beginner,71,18,1279,Mobile Development,4,1,0,0,10,None,0,0,0,1,0,56,6,6,5,2,Medium,0
+5.23,1,BTech IT,3,Intermediate,163,17,688,Mobile Development,6,2,0,1,11,None,0,0,6,1,0,54,6,6,6,6,Medium,0
+5.5,0,BTech CSE,6,Intermediate,75,76,1144,Data Analytics,3,5,1,0,7,Company Internship,1,3,0,0,0,84,4,5,8,4,Low,0
+7.48,2,MCA,5,Beginner,88,2,1058,Full Stack Development,6,2,2,1,4,Virtual Internship,1,4,1,4,2,70,6,4,8,0,Low,0
+7.48,0,BTech IT,2,Intermediate,103,23,1189,Mobile Development,6,3,2,1,9,Startup Internship,1,2,1,2,0,50,5,4,5,2,Medium,0
+7.33,0,Other CS/IT,1,Intermediate,176,4,816,Cybersecurity,3,2,0,0,6,None,0,0,3,0,0,85,6,6,6,8,Medium,1
+8.72,2,BTech CSE,2,Intermediate,89,56,744,Backend Development,7,1,0,0,10,Startup Internship,1,4,0,0,0,65,7,8,6,4,Low,1
+4.64,1,BTech AIML,8,Beginner,96,5,1048,Cybersecurity,6,1,1,1,8,Company Internship,2,6,1,1,0,52,6,7,5,4,Medium,0
+7.87,0,BTech AIML,7,Intermediate,56,31,874,Cloud / DevOps,5,5,2,3,5,Product-Based Company Internship,2,8,0,3,0,96,7,6,4,0,Low,1
+9.09,0,MCA,3,Beginner,114,28,630,Cybersecurity,1,4,0,0,9,Startup Internship,1,2,3,1,0,50,6,10,7,4,High,0
+6.27,0,BTech CSE,2,Advanced,139,4,1454,Cloud / DevOps,3,1,0,0,8,None,0,0,5,3,1,54,6,9,8,2,Low,1
+7.05,0,Other CS/IT,1,Advanced,146,31,744,Full Stack Development,12,1,0,0,7,None,0,0,0,3,1,66,6,4,5,5,High,0
+6.66,1,BTech AIML,4,Beginner,297,15,692,Cloud / DevOps,5,2,0,0,5,Product-Based Company Internship,1,3,3,2,0,71,6,7,5,5,Medium,1
+6.51,0,BTech AIML,1,Beginner,46,36,887,Frontend Development,4,2,1,0,11,Product-Based Company Internship,3,9,4,1,0,55,4,4,8,4,Medium,1
+7.11,0,BTech AIML,7,Beginner,91,14,1276,Backend Development,4,1,1,0,12,Virtual Internship,1,4,3,0,0,33,3,7,5,3,Low,1
+8.95,0,BTech CSE,1,Intermediate,75,31,387,Cybersecurity,5,3,1,0,3,None,0,0,3,1,0,66,8,4,4,1,Low,1
+9.38,0,BTech AIML,5,Advanced,262,22,1254,Other,8,8,2,2,8,Company Internship,1,3,0,1,0,50,7,5,5,2,High,1
+7.1,0,BTech CSE,1,Intermediate,150,31,713,Data Science,4,5,2,3,9,Company Internship,2,8,3,3,1,61,6,7,8,4,High,1
+9.45,0,BTech IT,3,Beginner,19,35,1019,Backend Development,2,1,0,1,12,Company Internship,1,5,3,4,1,54,8,5,5,0,Medium,1
+7.49,1,BCA,1,Beginner,52,20,774,AI / Machine Learning,5,3,2,1,4,None,0,0,1,1,1,50,10,4,5,2,Medium,0
+9.29,0,BTech AIML,5,Beginner,68,17,1468,Backend Development,5,4,0,0,8,MAANG / Top-Tier Tech Internship,1,3,0,2,0,62,4,5,5,2,Medium,1
+7.35,3,BTech CSE,1,Advanced,22,35,982,Data Analytics,3,2,0,1,9,Startup Internship,1,5,1,0,0,57,6,4,4,0,Medium,0
+7.59,1,BTech CSE,3,Intermediate,97,15,766,Data Science,6,4,1,1,11,Startup Internship,1,4,1,2,0,53,8,7,4,1,Medium,1
+7.83,1,BTech CSE,4,Intermediate,58,20,872,Full Stack Development,8,1,0,1,3,None,0,0,3,1,1,80,4,8,6,0,Medium,1
+10.0,1,BTech CSE,2,Beginner,306,63,973,Cloud / DevOps,5,3,1,1,6,None,0,0,2,0,0,51,4,6,4,3,Medium,1
+8.34,1,BTech AIML,2,Advanced,113,24,996,Cloud / DevOps,4,3,1,1,6,None,0,0,1,1,0,62,8,8,5,5,Medium,1
+6.71,0,BTech CSE,4,Beginner,66,39,1064,Cloud / DevOps,7,6,2,1,11,Virtual Internship,1,6,3,2,1,65,6,5,6,3,High,1
+8.47,0,Other CS/IT,1,Advanced,38,13,950,Other,10,1,0,1,3,Product-Based Company Internship,1,3,0,0,0,41,5,6,7,5,Medium,1
+7.07,0,BTech CSE,2,Advanced,85,31,592,Mobile Development,8,4,2,2,6,Company Internship,1,6,1,1,0,49,4,9,6,3,Medium,1
+6.94,0,BTech CSE,3,Intermediate,247,21,862,Cloud / DevOps,6,5,2,1,6,MAANG / Top-Tier Tech Internship,2,6,4,2,1,65,7,6,4,3,Medium,0
+8.4,0,MCA,4,Advanced,76,18,1108,Backend Development,8,4,2,3,9,Company Internship,1,2,1,0,0,65,4,8,5,0,Medium,1
+7.48,0,BTech IT,2,Beginner,86,4,776,Data Science,6,1,1,0,7,None,0,0,1,0,0,54,5,5,7,0,Medium,0
+7.74,0,BTech IT,3,Intermediate,193,10,1125,Data Science,3,4,2,0,3,Company Internship,1,6,1,0,0,66,5,6,7,4,Low,1
+7.46,0,Other CS/IT,4,Beginner,110,80,958,Other,9,3,0,1,6,Company Internship,1,2,1,0,0,70,6,5,6,4,Medium,0
+7.8,1,Other CS/IT,1,Intermediate,160,21,893,Data Science,2,0,0,0,6,Product-Based Company Internship,1,2,0,5,1,75,5,6,5,4,Low,0
+7.9,0,BCA,5,Beginner,119,24,1260,Cloud / DevOps,2,5,3,2,5,Startup Internship,2,4,2,0,0,76,5,7,6,2,Low,0
+5.42,0,BTech CSE,3,Beginner,114,44,498,Data Analytics,6,4,1,0,9,None,0,0,0,0,0,84,8,7,5,2,Low,1
+8.15,0,BTech AIML,4,Beginner,18,29,774,Full Stack Development,4,0,0,0,4,Company Internship,1,3,2,0,0,68,7,5,4,7,Medium,0
+6.42,0,Other CS/IT,3,Beginner,33,18,1270,Other,6,1,1,0,2,Company Internship,3,12,0,0,0,45,6,6,7,5,Medium,1
+5.94,2,Other CS/IT,2,Intermediate,102,18,1426,Cloud / DevOps,8,1,1,0,11,Startup Internship,1,2,0,0,0,62,7,8,6,4,Medium,0
+7.39,1,BTech CSE,1,Intermediate,41,9,1544,Backend Development,6,1,0,0,7,None,0,0,3,2,0,47,5,4,4,8,High,0
+7.54,0,BTech IT,3,Beginner,85,33,963,Full Stack Development,10,0,0,0,6,Virtual Internship,2,10,1,1,0,79,7,2,5,3,Medium,1
+6.72,0,BTech IT,4,Advanced,30,34,1069,Other,5,3,0,1,9,Company Internship,2,8,4,0,0,87,7,5,6,3,High,1
+8.32,0,BTech CSE,2,Advanced,194,24,1163,AI / Machine Learning,5,2,0,0,8,None,0,0,1,4,2,66,5,7,3,2,Low,1
+6.04,1,BCA,3,Beginner,46,21,1282,Full Stack Development,7,3,3,1,3,Company Internship,1,3,0,3,0,83,7,6,5,1,Low,0
+7.02,1,BTech CSE,2,Intermediate,38,34,1031,Cloud / DevOps,8,1,0,0,6,None,0,0,1,2,0,82,7,4,7,6,Low,0
+6.84,1,BTech IT,5,Intermediate,24,9,1191,Full Stack Development,6,1,1,1,9,None,0,0,1,1,0,71,7,6,5,2,High,1
+7.4,0,BTech CSE,1,Intermediate,144,30,1070,Backend Development,4,4,0,3,12,None,0,0,3,3,1,74,9,5,5,2,Medium,1
+7.74,0,BTech AIML,1,Intermediate,85,66,1086,Cybersecurity,7,3,0,0,4,None,0,0,0,1,0,80,7,3,8,4,Medium,1
+6.39,2,BTech CSE,1,Intermediate,189,14,711,Full Stack Development,10,0,0,0,3,Virtual Internship,3,15,2,1,0,45,5,5,7,2,High,1
+8.21,0,BTech IT,7,Beginner,57,19,864,Mobile Development,7,1,0,0,9,Company Internship,3,18,1,2,1,70,7,7,7,3,Medium,1
+7.52,2,BTech CSE,3,Beginner,32,54,814,Cloud / DevOps,5,2,1,0,8,Virtual Internship,1,2,4,0,0,74,6,6,5,3,Medium,0
+5.46,1,Other CS/IT,3,Intermediate,82,24,641,AI / Machine Learning,8,5,0,1,13,None,0,0,0,0,0,44,5,3,6,3,Low,0
+5.39,1,BTech CSE,6,Intermediate,215,42,521,Backend Development,12,1,1,0,6,Company Internship,2,8,4,3,1,95,3,9,6,1,High,1
+7.44,1,BTech AIML,3,Advanced,17,31,840,Data Science,9,0,0,0,5,Startup Internship,2,4,1,1,0,82,6,4,6,6,Medium,1
+7.22,1,BTech CSE,1,Beginner,109,33,881,Data Analytics,3,2,1,0,10,Virtual Internship,1,6,0,2,1,83,8,7,10,2,Low,0
+7.34,0,BTech CSE,2,Beginner,117,13,977,Cybersecurity,5,3,2,1,3,Company Internship,1,4,1,3,0,72,8,8,6,5,Low,1
+7.42,0,BTech CSE,1,Beginner,240,13,1094,Backend Development,8,6,2,4,8,Virtual Internship,1,3,5,1,0,52,7,7,8,3,Medium,1
+7.69,0,BTech CSE,6,Beginner,43,38,999,Data Analytics,4,4,1,1,4,Startup Internship,1,2,2,2,0,47,9,6,10,2,Medium,1
+8.45,0,BTech CSE,6,Beginner,16,7,883,Cloud / DevOps,3,2,0,0,6,None,0,0,3,1,0,65,7,3,9,0,Low,0
+6.28,0,BTech AIML,4,Intermediate,61,20,712,Full Stack Development,6,2,1,1,10,None,0,0,4,1,1,76,6,8,6,2,Low,0
+6.22,0,BCA,1,Intermediate,159,34,1178,Cybersecurity,6,5,2,2,9,None,0,0,4,3,1,74,7,4,8,4,Medium,1
+6.3,0,BTech CSE,4,Intermediate,90,19,924,Other,7,1,0,0,4,Product-Based Company Internship,1,3,2,1,1,92,5,8,6,2,Low,0
+7.75,2,BTech IT,3,Intermediate,126,21,837,Full Stack Development,6,4,3,1,8,None,0,0,2,2,0,61,4,8,6,6,High,0
+8.76,0,BTech AIML,1,Beginner,34,43,902,Backend Development,4,2,0,0,13,Company Internship,1,6,1,2,0,61,5,4,7,1,High,1
+7.0,0,BTech CSE,3,Intermediate,72,59,759,Mobile Development,5,6,1,2,5,Company Internship,1,6,1,4,1,66,6,4,8,6,Low,1
+4.82,1,BTech IT,3,Beginner,92,101,812,Cybersecurity,6,7,3,3,7,None,0,0,4,2,0,49,8,5,7,2,High,0
+5.66,0,BTech CSE,2,Advanced,20,55,804,Frontend Development,6,6,2,1,12,None,0,0,2,3,1,89,4,8,6,2,Medium,0
+6.58,2,BTech CSE,5,Beginner,92,16,875,Other,4,5,1,1,6,None,0,0,0,0,0,62,5,5,5,4,Low,0
+6.86,1,BTech IT,5,Intermediate,67,11,1120,AI / Machine Learning,3,4,4,1,8,None,0,0,6,0,0,70,8,6,4,6,Medium,1
+7.02,1,Other CS/IT,4,Advanced,475,16,1056,Backend Development,5,4,1,1,15,Product-Based Company Internship,1,6,4,2,0,78,6,5,6,6,Low,1
+7.49,0,Other CS/IT,2,Intermediate,87,34,1352,AI / Machine Learning,9,3,1,2,3,None,0,0,2,1,0,55,6,8,6,1,Medium,0
+7.12,1,Other CS/IT,4,Intermediate,249,18,1265,Cloud / DevOps,7,5,0,1,10,Virtual Internship,1,5,4,2,0,70,6,5,7,2,Medium,0
+8.55,1,BTech IT,1,Intermediate,125,14,1459,Backend Development,5,5,0,2,9,None,0,0,1,1,0,66,10,5,3,2,High,1
+6.74,2,BTech CSE,3,Beginner,79,64,1095,Data Analytics,6,1,0,1,7,Company Internship,1,3,3,1,0,81,7,4,6,5,Low,0
+6.54,1,BTech IT,1,Intermediate,224,17,1091,Full Stack Development,2,4,2,2,13,None,0,0,3,0,0,66,7,4,6,1,Medium,1
+7.95,0,BTech CSE,1,Advanced,30,33,823,Frontend Development,6,0,0,0,6,Virtual Internship,1,6,1,1,0,23,7,8,6,2,High,0
+5.84,0,BTech CSE,5,Advanced,60,32,1165,Mobile Development,4,2,1,0,10,None,0,0,5,3,0,52,7,5,8,2,High,1
+7.86,3,BTech CSE,1,Intermediate,165,4,779,AI / Machine Learning,10,1,0,0,8,Product-Based Company Internship,1,5,1,2,0,44,9,4,8,5,Low,1
+7.56,1,BTech IT,5,Intermediate,7,61,568,Mobile Development,4,2,0,1,9,Startup Internship,1,2,1,0,0,95,6,3,8,3,Low,1
+7.3,1,BTech IT,5,Intermediate,85,8,1347,Mobile Development,5,6,4,0,9,None,0,0,1,1,0,87,7,6,6,3,Low,1
+9.12,0,BTech CSE,5,Intermediate,84,6,625,Other,4,2,0,0,7,Company Internship,1,2,2,1,0,34,6,5,6,5,Low,0
+6.8,0,BCA,3,Beginner,106,16,1064,Frontend Development,4,4,2,0,8,Company Internship,1,5,1,4,1,51,8,4,8,5,High,1
+9.61,0,BTech IT,7,Beginner,73,11,721,Other,6,0,0,0,8,Virtual Internship,1,6,5,0,0,45,9,5,9,3,Low,1
+7.21,0,MCA,3,Beginner,161,55,1243,Cybersecurity,6,4,0,3,3,MAANG / Top-Tier Tech Internship,1,2,2,1,0,69,5,6,9,1,High,0
+6.11,0,BTech CSE,2,Intermediate,45,29,1278,Data Science,4,4,0,2,4,None,0,0,3,3,1,52,7,4,7,4,Low,0
+7.52,0,BTech AIML,2,Beginner,177,15,1088,Frontend Development,8,2,0,1,6,Product-Based Company Internship,1,6,1,1,0,62,7,6,6,2,Low,1
+6.32,0,BTech CSE,4,Beginner,33,6,1274,Frontend Development,8,1,0,1,8,Product-Based Company Internship,4,8,1,2,0,45,4,8,7,4,Low,1
+6.66,1,BTech AIML,4,Beginner,112,31,952,Data Analytics,3,3,1,1,7,Startup Internship,2,6,2,2,2,72,8,5,7,2,Medium,1
+7.87,0,BTech CSE,3,Advanced,206,19,1531,Full Stack Development,7,4,1,1,4,Startup Internship,1,6,0,0,0,41,9,4,5,1,Low,1
+8.03,0,BTech CSE,1,Beginner,41,34,1144,Full Stack Development,5,1,1,0,3,None,0,0,0,0,0,98,8,8,6,5,High,1
+6.8,0,BTech AIML,5,Beginner,51,29,716,Data Analytics,3,4,0,2,9,None,0,0,2,4,1,89,5,6,10,0,Low,1
+8.49,0,BTech CSE,1,Intermediate,181,12,968,Data Analytics,5,5,2,3,7,Virtual Internship,1,5,4,1,0,98,4,6,5,3,High,1
+8.67,1,BTech CSE,4,Beginner,101,37,910,Cybersecurity,10,3,1,2,9,Product-Based Company Internship,1,3,1,3,1,75,7,7,7,3,Low,1
+8.96,1,Other CS/IT,3,Advanced,16,7,885,Other,1,5,1,1,8,None,0,0,1,1,0,89,5,6,5,5,Medium,1
+8.01,0,BTech CSE,1,Advanced,103,18,519,Backend Development,3,5,0,2,7,Virtual Internship,3,9,1,2,0,79,5,6,6,0,Medium,1
+8.88,1,BTech AIML,2,Intermediate,142,20,1051,AI / Machine Learning,9,3,0,1,9,None,0,0,0,0,0,51,7,3,4,7,Medium,1
+5.48,2,BTech AIML,4,Intermediate,186,22,590,Frontend Development,7,6,0,1,6,None,0,0,2,2,1,60,8,5,4,4,Medium,1
+7.12,1,BTech CSE,1,Intermediate,110,7,293,Backend Development,11,0,0,0,15,Virtual Internship,1,5,1,2,0,72,6,9,7,3,Low,1
+6.54,1,BTech IT,1,Beginner,129,53,861,Data Science,7,4,1,1,6,MAANG / Top-Tier Tech Internship,1,2,1,0,0,83,6,4,7,4,Low,1
+7.58,2,BTech CSE,8,Beginner,265,12,753,Other,4,3,0,0,5,None,0,0,3,1,0,66,6,6,9,2,Medium,1
+6.85,1,BCA,2,Beginner,169,4,726,Cybersecurity,2,7,2,1,11,None,0,0,2,1,0,74,5,9,6,2,Medium,0
+7.28,0,BTech CSE,2,Beginner,71,29,143,Other,1,1,0,1,7,None,0,0,1,1,0,61,6,7,6,2,High,1
+9.43,0,BTech CSE,2,Intermediate,78,79,729,Data Science,6,4,1,0,4,Startup Internship,2,8,1,0,0,60,4,7,6,6,Low,1
+7.27,0,BTech IT,3,Beginner,200,4,905,Cloud / DevOps,5,2,0,1,7,Startup Internship,1,4,0,0,0,44,8,5,4,7,Low,0
+7.88,1,Other CS/IT,1,Beginner,109,43,785,Mobile Development,3,2,1,0,10,None,0,0,3,0,0,73,10,5,7,4,Low,0
+7.21,0,MCA,4,Intermediate,97,24,1051,Backend Development,7,2,0,0,11,None,0,0,0,0,0,59,6,6,6,6,Medium,0
+7.53,0,Other CS/IT,2,Intermediate,69,7,1312,Data Science,10,1,1,0,2,None,0,0,2,1,0,47,8,7,3,3,Low,0
+7.46,0,BCA,1,Beginner,195,20,1084,Data Analytics,7,3,0,0,9,None,0,0,1,2,0,57,6,8,8,3,Medium,1
+7.92,2,BCA,6,Beginner,44,66,1217,AI / Machine Learning,9,0,0,0,8,Company Internship,3,9,4,0,0,70,4,6,5,2,Medium,0
+8.67,0,BTech AIML,2,Beginner,60,57,1238,Data Science,4,3,0,0,5,Company Internship,3,18,0,1,0,76,10,5,7,2,Medium,1
+9.18,0,Other CS/IT,5,Beginner,194,113,685,Data Science,3,6,3,0,7,None,0,0,0,0,0,63,5,6,7,3,Medium,1
+7.78,1,BTech AIML,4,Advanced,193,39,1064,Full Stack Development,9,6,1,2,5,Startup Internship,1,5,2,1,0,82,8,7,6,2,Medium,1
+8.07,0,BTech IT,5,Advanced,376,15,1209,Mobile Development,5,4,1,1,5,None,0,0,1,0,0,88,7,7,4,6,High,1
+6.24,0,BCA,1,Intermediate,85,43,837,Other,3,3,2,1,10,None,0,0,1,1,1,62,8,6,8,6,Medium,1
+7.36,1,BTech AIML,3,Intermediate,70,13,744,Mobile Development,7,5,2,0,8,Startup Internship,1,2,1,1,0,81,6,4,5,4,High,1
+8.44,0,BTech CSE,3,Intermediate,76,21,1088,Other,6,1,0,0,5,Company Internship,1,5,1,3,1,56,4,8,2,2,Medium,1
+8.36,2,BTech IT,4,Intermediate,19,13,565,Data Science,5,5,0,0,4,None,0,0,3,2,0,46,5,6,7,2,Medium,0
+7.67,2,BTech IT,5,Beginner,9,38,667,Full Stack Development,7,4,1,0,5,None,0,0,1,2,0,52,10,7,7,4,High,1
+8.38,1,MCA,4,Beginner,110,36,777,Backend Development,4,1,0,1,7,None,0,0,0,1,1,53,7,5,4,0,High,1
+7.97,1,BTech IT,3,Intermediate,65,14,1067,Cybersecurity,8,3,2,1,9,Virtual Internship,1,6,3,2,0,59,10,5,6,1,Low,1
+8.71,1,MCA,4,Intermediate,47,50,1007,Frontend Development,8,2,0,1,7,Virtual Internship,2,6,3,1,0,96,6,7,8,3,Medium,1
+7.75,0,BTech IT,1,Beginner,96,61,1218,Data Analytics,4,2,1,1,8,Company Internship,2,6,4,2,1,58,8,4,8,5,Low,1
+7.08,1,BCA,5,Beginner,112,16,710,Full Stack Development,7,3,2,0,7,None,0,0,3,3,0,60,4,4,7,2,Low,1
+7.8,3,BTech CSE,2,Beginner,80,32,696,AI / Machine Learning,7,4,3,2,9,Company Internship,1,3,1,4,1,68,6,9,7,3,High,1
+4.5,1,Other CS/IT,2,Beginner,82,63,1086,Frontend Development,4,4,0,2,5,MAANG / Top-Tier Tech Internship,1,2,1,4,0,46,10,8,7,3,High,1
+7.85,0,BTech AIML,3,Intermediate,65,30,742,Frontend Development,4,3,1,1,5,None,0,0,2,1,0,68,5,7,6,2,Medium,0
+4.5,2,BTech CSE,2,Intermediate,150,18,793,Frontend Development,5,8,3,4,6,Startup Internship,1,6,2,2,1,76,5,4,4,6,Medium,0
+5.64,0,BTech CSE,3,Intermediate,57,22,467,Data Analytics,7,3,2,0,11,Virtual Internship,2,10,1,3,0,88,8,6,6,4,Medium,1
+7.92,1,BTech CSE,3,Beginner,38,15,1026,Cloud / DevOps,9,3,2,1,5,Startup Internship,1,3,2,1,0,86,7,6,8,6,High,0
+7.95,0,BTech IT,5,Beginner,63,51,1351,Backend Development,6,3,2,1,8,Product-Based Company Internship,1,6,2,0,0,71,10,5,8,1,High,1
+6.23,1,BCA,3,Advanced,106,47,682,Cybersecurity,6,4,2,2,7,Product-Based Company Internship,2,6,4,1,0,63,6,6,6,4,High,1
+6.7,0,Other CS/IT,4,Intermediate,156,13,1216,AI / Machine Learning,2,1,0,0,3,Virtual Internship,1,5,2,2,0,64,7,4,5,0,Medium,0
+8.89,2,BCA,2,Beginner,301,15,935,Mobile Development,1,3,1,0,5,Company Internship,1,2,0,1,1,72,7,2,9,3,Low,0
+6.94,0,BTech AIML,4,Beginner,96,6,491,Data Analytics,4,4,2,3,7,Startup Internship,3,18,1,1,1,65,5,7,6,0,Low,1
+9.81,0,BTech IT,1,Advanced,251,35,717,Mobile Development,7,0,0,0,10,Company Internship,1,3,1,2,0,65,4,6,7,4,Low,1
+7.45,1,MCA,1,Intermediate,53,9,701,Other,2,2,1,0,9,Product-Based Company Internship,1,4,1,0,0,52,4,7,4,2,Low,1
+7.88,0,MCA,5,Advanced,45,86,868,Other,1,2,1,0,10,Company Internship,3,12,4,0,0,76,1,7,6,5,Low,1
+9.15,1,BTech IT,2,Intermediate,124,11,1059,Data Analytics,6,3,1,0,6,None,0,0,2,3,1,70,6,7,8,0,Medium,1
+7.59,0,Other CS/IT,1,Intermediate,138,3,1431,Other,3,3,1,1,13,None,0,0,1,1,0,55,4,9,4,1,High,0
+6.4,0,BTech IT,4,Intermediate,104,8,578,Mobile Development,5,5,4,0,6,Company Internship,1,5,2,2,1,88,6,8,6,3,Medium,1
+7.33,1,MCA,2,Beginner,482,29,824,Backend Development,3,3,1,0,9,None,0,0,6,1,0,69,8,6,7,6,Low,1
+7.41,0,Other CS/IT,5,Intermediate,56,22,717,Other,4,3,2,2,6,Startup Internship,1,3,2,2,0,45,5,6,8,3,Low,1
+6.02,0,BCA,3,Intermediate,219,11,620,Frontend Development,5,4,2,0,4,Startup Internship,3,15,2,1,0,80,8,7,8,2,High,1
+7.18,2,BTech CSE,3,Beginner,46,21,975,Data Science,4,2,1,0,6,Company Internship,1,4,4,2,0,56,4,3,9,4,High,1
+6.67,0,BTech AIML,7,Advanced,146,14,950,Frontend Development,4,0,0,0,5,Company Internship,1,4,3,1,0,60,5,8,7,3,High,1
+8.42,1,BTech CSE,5,Intermediate,93,34,478,Mobile Development,3,1,0,0,5,None,0,0,5,3,0,63,9,7,8,1,High,1
+7.49,0,MCA,2,Beginner,109,9,955,Cybersecurity,7,4,1,0,8,Company Internship,1,6,7,0,0,79,6,3,4,1,Low,1
+7.15,0,BTech IT,4,Beginner,125,26,637,Cybersecurity,2,2,1,0,8,Company Internship,2,10,2,3,0,65,9,9,4,6,Medium,0
+7.34,0,BCA,3,Advanced,96,27,953,Frontend Development,3,2,0,1,11,None,0,0,1,2,0,75,10,5,9,2,Low,1
+7.68,0,Other CS/IT,4,Advanced,82,22,1280,Backend Development,5,3,2,1,3,Startup Internship,1,2,3,1,0,42,6,6,5,1,Low,1
+8.1,0,BTech CSE,7,Intermediate,14,31,1070,AI / Machine Learning,7,8,4,2,7,Company Internship,1,5,1,2,0,49,5,6,5,1,Medium,1
+6.4,0,BTech IT,4,Advanced,174,21,996,Frontend Development,12,1,0,1,7,Virtual Internship,1,4,1,1,0,66,3,6,2,3,Medium,1
+6.36,0,BCA,4,Advanced,28,38,813,Data Analytics,7,1,0,1,4,Virtual Internship,1,4,1,0,0,55,7,10,8,4,Medium,1
+8.61,1,BTech IT,7,Advanced,66,22,967,Full Stack Development,8,2,0,1,11,None,0,0,1,0,0,63,7,6,4,2,Low,0
+7.02,0,BTech CSE,1,Advanced,115,52,1096,Cloud / DevOps,2,3,0,1,3,Company Internship,1,3,0,2,0,77,8,6,5,5,High,1
+5.96,1,BTech CSE,4,Intermediate,33,26,1071,Data Analytics,11,5,0,2,5,None,0,0,3,2,0,54,9,6,8,2,Low,1
+7.92,1,BTech IT,4,Intermediate,82,50,924,Data Analytics,6,4,0,0,6,Virtual Internship,1,5,1,2,0,55,5,5,2,2,Medium,1
+7.94,1,BCA,4,Intermediate,160,14,1007,Other,12,2,2,1,6,Startup Internship,1,5,0,1,0,68,9,7,8,6,Medium,1
+5.84,0,BTech AIML,3,Intermediate,65,10,608,Mobile Development,8,9,4,1,8,None,0,0,1,1,0,34,6,5,5,5,Low,0
+7.69,0,BTech CSE,4,Beginner,83,38,759,Backend Development,4,1,1,0,8,Virtual Internship,1,6,2,2,0,81,7,7,6,1,Medium,1
+8.22,0,BTech IT,3,Intermediate,40,23,1134,Data Analytics,2,8,3,5,10,None,0,0,1,1,0,68,6,4,5,1,Low,1
+7.84,0,BTech IT,5,Advanced,71,2,1169,Cybersecurity,6,4,2,0,7,None,0,0,2,0,0,67,5,5,4,3,Medium,1
+8.11,2,BTech CSE,1,Beginner,29,12,974,Cybersecurity,8,4,3,1,5,Virtual Internship,2,10,3,1,1,58,4,4,5,5,Medium,1
+5.98,3,BCA,3,Advanced,105,29,1335,Cloud / DevOps,8,4,1,0,7,Startup Internship,2,4,0,1,0,76,7,5,5,5,Low,1
+7.8,1,BTech IT,1,Intermediate,22,21,1082,Full Stack Development,5,4,2,1,3,Virtual Internship,1,4,4,4,0,64,5,3,4,2,Medium,1
+7.13,2,BTech AIML,2,Beginner,54,12,889,Data Science,11,5,3,3,9,None,0,0,3,1,1,84,6,2,9,7,Medium,1
+6.94,0,Other CS/IT,4,Beginner,94,22,633,Cybersecurity,7,4,3,1,5,Virtual Internship,1,3,2,2,0,40,6,6,4,2,Medium,1
+8.36,0,BTech AIML,1,Intermediate,77,25,1324,Full Stack Development,4,2,1,1,5,None,0,0,2,1,1,67,6,3,3,2,Medium,0
+9.0,1,BTech AIML,1,Intermediate,120,4,1150,Data Analytics,10,4,2,1,9,None,0,0,2,2,0,67,3,9,2,2,High,1
+9.33,1,BTech CSE,6,Beginner,83,49,1418,Data Analytics,6,3,1,2,5,None,0,0,3,2,1,71,1,5,7,2,Medium,0
+8.83,1,BTech CSE,5,Intermediate,14,57,1513,Backend Development,7,4,1,2,10,None,0,0,6,3,0,87,8,7,3,5,Medium,1
+7.33,2,BTech CSE,6,Beginner,33,12,615,AI / Machine Learning,3,4,1,0,6,Startup Internship,2,6,2,0,0,46,8,7,6,5,Low,0
+7.82,1,MCA,1,Intermediate,90,77,616,Other,8,5,2,3,15,Product-Based Company Internship,3,9,0,4,0,45,2,4,9,1,Medium,1
+8.26,1,MCA,2,Advanced,190,21,206,Data Analytics,4,2,0,0,11,None,0,0,3,1,0,61,7,5,6,4,Low,0
+7.58,0,BTech CSE,4,Intermediate,167,13,1189,Other,5,4,0,1,5,Company Internship,1,5,3,2,0,38,7,7,7,3,Medium,1
+7.59,0,BTech CSE,3,Intermediate,474,13,1121,Data Science,3,2,0,0,7,None,0,0,1,3,0,98,4,7,5,3,Low,1
+8.31,0,BTech IT,1,Intermediate,59,74,975,Cybersecurity,6,8,4,2,6,None,0,0,0,0,0,80,8,8,6,2,High,1
+7.39,0,BTech AIML,3,Advanced,156,9,631,Cloud / DevOps,3,2,2,2,6,Virtual Internship,1,6,5,0,0,74,8,5,6,3,Low,1
+6.68,1,BCA,4,Beginner,148,26,927,Other,5,3,2,1,13,None,0,0,3,1,0,78,8,7,7,1,High,1
+7.01,0,BCA,2,Beginner,257,28,998,AI / Machine Learning,6,2,1,1,10,Startup Internship,1,2,1,1,0,85,9,5,9,0,Low,0
+8.12,1,Other CS/IT,1,Beginner,212,38,1154,AI / Machine Learning,5,4,3,3,6,None,0,0,1,1,1,57,8,8,5,1,Medium,1
+7.45,0,BTech IT,2,Intermediate,111,24,1021,Full Stack Development,10,4,1,1,10,Company Internship,1,4,3,2,0,61,5,8,5,3,Low,1
+7.81,1,BCA,5,Intermediate,139,70,1123,Backend Development,7,2,1,0,6,Startup Internship,1,3,2,2,1,71,6,4,6,7,High,1
+8.15,1,BTech AIML,4,Intermediate,120,79,918,Frontend Development,3,1,0,1,7,Company Internship,1,4,1,1,0,58,7,7,8,4,Medium,1
+7.06,3,BTech IT,3,Beginner,88,60,1257,Frontend Development,4,2,0,0,13,None,0,0,4,0,0,52,9,4,5,1,Low,0
+8.24,1,Other CS/IT,4,Beginner,132,30,1114,AI / Machine Learning,5,4,2,2,8,None,0,0,1,3,1,58,6,8,6,1,Low,1
+7.85,1,BTech CSE,3,Intermediate,103,44,641,Cybersecurity,3,4,1,0,4,Company Internship,1,4,2,2,0,72,5,4,7,5,Medium,1
+6.15,1,BCA,2,Advanced,100,18,1311,AI / Machine Learning,4,3,3,0,7,Virtual Internship,1,2,3,3,1,80,4,7,10,1,High,1
+8.96,0,BCA,1,Beginner,265,51,1269,Cybersecurity,9,3,0,1,9,Startup Internship,1,4,2,0,0,47,8,7,8,3,Medium,1
+6.92,1,Other CS/IT,5,Beginner,113,14,1071,Cybersecurity,7,1,0,0,6,Virtual Internship,1,2,1,0,0,63,7,6,4,1,Medium,0
+5.71,0,BTech AIML,1,Beginner,96,11,1023,Other,7,3,1,0,6,Company Internship,2,10,3,5,0,65,5,8,2,2,High,0
+6.35,0,BTech IT,4,Intermediate,79,10,1381,Data Analytics,3,6,1,0,7,Company Internship,2,8,1,2,0,45,8,7,6,5,Medium,1
+6.38,1,MCA,3,Beginner,74,35,525,Cybersecurity,7,2,2,0,7,None,0,0,3,1,0,73,6,9,5,4,Low,1
+7.5,0,MCA,1,Intermediate,32,65,1273,Data Science,3,3,1,1,8,Product-Based Company Internship,1,3,1,3,2,64,4,4,5,4,Low,1
+7.16,0,BTech AIML,3,Intermediate,88,68,826,Cloud / DevOps,8,5,1,1,9,Company Internship,1,3,3,1,0,52,9,5,4,2,Medium,1
+7.1,2,MCA,2,Intermediate,197,2,1235,Cybersecurity,6,2,1,0,9,None,0,0,0,0,0,59,3,3,5,7,High,0
+8.1,0,BTech CSE,4,Intermediate,58,46,981,Frontend Development,6,7,2,0,10,None,0,0,2,0,0,74,7,6,5,6,Medium,1
+7.81,0,BTech AIML,3,Beginner,8,10,627,Full Stack Development,5,5,1,1,4,Company Internship,3,12,2,1,0,81,6,4,6,3,Low,1
+7.78,0,MCA,3,Advanced,128,100,821,Frontend Development,8,5,1,1,9,Startup Internship,1,3,2,1,0,71,4,4,5,7,Medium,1
+7.88,1,BTech IT,2,Intermediate,106,7,1216,Mobile Development,4,3,1,1,10,Product-Based Company Internship,2,6,5,4,0,95,7,3,5,3,Low,1
+8.1,1,BTech AIML,3,Beginner,262,4,895,Data Science,7,5,2,0,4,Company Internship,1,4,3,1,0,83,5,5,7,5,High,1
+5.24,1,Other CS/IT,2,Beginner,52,46,788,Backend Development,3,5,3,4,1,None,0,0,3,1,0,74,9,7,6,3,Low,1
+7.07,3,MCA,7,Intermediate,28,17,787,Mobile Development,8,1,0,0,10,None,0,0,4,1,0,55,8,7,6,4,High,0
+5.16,0,Other CS/IT,1,Advanced,76,16,1117,Full Stack Development,3,3,1,1,11,Startup Internship,1,2,3,0,0,83,7,8,6,3,Low,1
+7.49,2,BTech IT,1,Beginner,67,12,1405,Frontend Development,9,0,0,0,10,Startup Internship,1,4,3,1,0,54,2,8,4,3,Medium,1
+7.45,0,Other CS/IT,1,Beginner,18,14,393,Data Science,5,2,1,1,4,Product-Based Company Internship,2,6,0,0,0,77,5,4,9,1,Medium,0
+8.55,0,BTech CSE,5,Beginner,97,48,1678,Other,11,2,0,0,6,Company Internship,1,2,3,2,0,29,5,5,10,5,High,1
+8.7,1,BTech AIML,4,Intermediate,62,10,1003,Mobile Development,8,3,1,0,1,Product-Based Company Internship,1,6,3,1,0,59,8,6,8,3,Medium,1
+7.66,1,BTech IT,4,Advanced,230,21,1101,Cloud / DevOps,5,2,0,0,9,Company Internship,1,4,2,1,0,45,7,6,3,1,Medium,0
+6.92,0,MCA,1,Intermediate,98,9,837,Mobile Development,5,0,0,0,7,Company Internship,1,2,4,2,0,62,7,9,5,3,Low,1
+7.96,0,Other CS/IT,5,Intermediate,47,25,949,AI / Machine Learning,8,3,1,1,3,Startup Internship,1,3,2,0,0,43,8,6,7,1,Low,1
+6.9,0,BCA,3,Intermediate,89,16,1000,Data Science,2,2,1,1,10,Startup Internship,1,2,2,2,0,66,9,7,5,2,Medium,1
+7.45,1,BCA,2,Intermediate,104,33,677,Cybersecurity,11,4,1,1,8,Startup Internship,1,6,3,5,0,73,9,6,5,3,Medium,0
+8.49,0,BTech IT,4,Beginner,137,36,741,Mobile Development,4,3,1,2,12,Company Internship,1,4,1,0,0,56,7,7,4,2,Medium,1
+6.86,0,BTech AIML,3,Beginner,92,65,1258,Data Analytics,6,2,1,1,7,None,0,0,3,2,1,61,6,7,5,4,Medium,1
+8.3,0,BTech AIML,4,Intermediate,332,96,546,Full Stack Development,7,5,1,2,7,Product-Based Company Internship,1,3,3,2,0,69,7,6,5,3,Low,1
+8.16,1,BTech CSE,2,Intermediate,31,13,1065,Mobile Development,7,3,2,0,3,Startup Internship,1,6,1,1,0,65,6,4,2,3,Low,0
+6.45,0,BTech AIML,8,Intermediate,61,39,854,AI / Machine Learning,8,6,1,3,10,Virtual Internship,1,6,5,2,0,86,8,7,8,5,Medium,1
+8.47,1,MCA,2,Intermediate,47,16,700,AI / Machine Learning,9,2,1,0,4,None,0,0,3,1,0,56,5,7,7,2,Low,1
+8.18,0,BCA,3,Advanced,69,35,1463,Cloud / DevOps,6,1,0,0,5,None,0,0,2,1,0,74,8,6,4,1,Low,0
+7.56,0,MCA,2,Beginner,114,34,702,AI / Machine Learning,4,7,3,2,8,Startup Internship,1,6,3,3,0,70,6,1,8,3,Medium,1
+6.65,1,BTech IT,1,Beginner,108,33,656,Data Analytics,5,7,5,4,11,None,0,0,0,1,0,42,7,6,6,3,Medium,0
+6.55,2,BTech AIML,3,Beginner,135,41,901,Full Stack Development,6,2,0,0,11,None,0,0,2,0,0,67,4,7,8,4,Low,0
+6.89,0,BTech CSE,3,Advanced,98,26,750,Frontend Development,3,2,0,0,7,None,0,0,1,1,0,65,6,4,7,3,Low,0
+8.02,1,BTech IT,3,Intermediate,102,17,952,Data Analytics,4,1,0,1,6,None,0,0,5,3,3,59,7,8,5,2,Low,1
+6.45,0,BTech IT,1,Beginner,99,25,990,Other,4,3,1,2,10,Product-Based Company Internship,1,3,5,1,0,93,6,5,7,1,High,1
+7.91,0,BTech CSE,1,Beginner,64,91,1011,Mobile Development,4,1,1,0,10,Startup Internship,1,5,3,2,1,85,3,6,7,3,Medium,1
+6.15,0,BTech CSE,3,Intermediate,60,15,918,Data Science,14,0,0,0,5,Virtual Internship,1,4,1,0,0,55,4,6,8,4,Low,1
+7.24,0,BCA,8,Intermediate,46,18,767,Other,8,0,0,0,6,MAANG / Top-Tier Tech Internship,1,4,1,0,0,76,7,4,8,0,Medium,1
+7.57,0,BTech IT,2,Intermediate,140,12,1117,Backend Development,4,1,1,0,7,Virtual Internship,2,6,2,1,1,77,9,8,10,3,Medium,1
+10.0,0,BTech IT,1,Beginner,10,4,921,Cybersecurity,3,4,0,1,7,Product-Based Company Internship,1,3,3,0,0,68,6,8,8,3,Medium,1
+6.0,0,BTech CSE,6,Advanced,100,22,821,Data Science,11,5,2,3,8,Product-Based Company Internship,2,6,2,1,0,50,6,4,5,6,Medium,1
+9.0,0,BTech AIML,3,Intermediate,158,37,1335,Full Stack Development,8,7,3,0,8,Company Internship,3,15,4,0,0,52,8,6,6,2,High,1
+7.61,1,BTech IT,3,Intermediate,188,11,918,Full Stack Development,2,2,1,1,5,Startup Internship,3,15,3,3,1,74,6,10,4,4,High,1
+7.88,1,BTech IT,1,Intermediate,7,59,1234,Other,5,3,1,1,5,Company Internship,1,6,2,0,0,74,8,8,8,3,Low,1
+7.57,0,BTech AIML,3,Advanced,66,32,1269,Cloud / DevOps,11,3,2,2,6,None,0,0,0,3,0,62,6,3,5,1,Medium,1
+7.92,0,BTech CSE,7,Advanced,49,48,1285,Frontend Development,6,4,2,1,8,Virtual Internship,2,8,3,3,1,86,6,8,10,6,Medium,1
+7.29,0,Other CS/IT,3,Intermediate,61,30,1130,Other,6,2,0,0,5,None,0,0,3,1,0,88,8,1,5,1,Low,1
+8.98,0,BTech CSE,1,Intermediate,215,21,950,Full Stack Development,7,2,0,1,9,None,0,0,0,1,0,88,8,7,6,2,High,1
+6.97,0,BTech IT,4,Intermediate,49,17,933,AI / Machine Learning,12,4,2,3,6,None,0,0,5,0,0,88,6,5,5,3,High,0
+8.64,0,BTech CSE,2,Advanced,158,29,887,Mobile Development,8,4,3,2,8,Product-Based Company Internship,4,8,2,1,0,66,5,7,5,4,Medium,1
+6.77,0,BTech AIML,4,Intermediate,102,31,387,Full Stack Development,9,4,1,1,7,None,0,0,1,1,0,46,4,7,5,4,Low,1
+7.39,0,BTech IT,2,Beginner,59,15,1137,Other,7,3,2,1,5,Virtual Internship,1,2,2,2,1,61,4,6,6,4,Low,0
+6.32,0,MCA,5,Beginner,54,20,1014,Cloud / DevOps,5,3,1,1,8,Virtual Internship,1,6,0,2,0,64,5,7,6,2,Low,1
+7.93,0,BTech IT,3,Advanced,109,80,1165,Other,5,2,0,1,4,Virtual Internship,2,10,3,3,0,57,7,5,5,3,Medium,1
+8.97,0,BCA,3,Advanced,85,26,920,Cybersecurity,5,4,2,0,9,Product-Based Company Internship,1,4,6,4,0,60,4,5,7,2,Low,1
+7.37,0,BTech CSE,3,Advanced,17,28,1123,Cybersecurity,5,2,0,0,9,Company Internship,1,4,3,1,0,49,4,8,5,5,Medium,0
+7.24,0,BTech CSE,2,Intermediate,39,67,592,Backend Development,4,2,0,0,7,Company Internship,2,6,5,1,0,77,7,6,6,3,High,1
+6.28,0,BTech IT,1,Intermediate,111,31,646,Backend Development,3,3,2,0,4,Company Internship,2,6,1,2,1,90,9,5,9,4,Low,1
+7.21,0,BTech AIML,1,Advanced,30,23,306,Backend Development,8,0,0,0,5,Company Internship,1,3,3,1,0,98,8,6,5,2,High,0
+5.78,1,BTech IT,2,Beginner,174,47,915,Frontend Development,1,3,0,0,8,Virtual Internship,1,6,3,3,1,70,3,6,5,4,Medium,0
+6.49,0,Other CS/IT,1,Beginner,22,40,749,Cloud / DevOps,7,5,1,3,4,Virtual Internship,1,3,0,3,0,63,7,5,4,4,Medium,1
+7.69,0,BCA,1,Advanced,73,28,715,Full Stack Development,6,2,0,1,4,None,0,0,4,1,0,65,8,7,5,4,Low,1
+8.83,2,Other CS/IT,5,Beginner,143,30,1037,Data Science,5,5,1,0,5,None,0,0,2,0,0,86,6,5,7,1,Low,0
+10.0,1,BTech IT,1,Intermediate,37,19,839,Data Analytics,3,3,0,1,2,Product-Based Company Internship,1,5,3,1,0,86,6,9,5,2,Medium,1
+6.83,1,MCA,4,Intermediate,28,9,577,Data Analytics,7,3,1,1,5,Company Internship,1,3,1,0,0,62,7,7,4,2,Medium,1
+8.96,1,BTech AIML,2,Intermediate,125,36,1612,Data Science,3,3,2,1,5,Virtual Internship,1,6,0,2,0,84,7,3,7,5,Medium,0
+7.71,0,BTech AIML,1,Beginner,161,6,940,Backend Development,6,3,1,2,6,None,0,0,1,1,0,68,7,7,7,6,Low,0
+7.29,1,Other CS/IT,6,Intermediate,77,9,668,Frontend Development,6,5,2,0,5,Company Internship,1,5,0,0,0,55,8,4,7,3,Medium,1
+7.9,1,BCA,1,Beginner,64,20,776,Other,7,4,0,3,5,Product-Based Company Internship,1,2,2,4,1,64,7,6,4,3,Medium,1
+7.52,2,Other CS/IT,5,Advanced,21,18,905,Data Science,10,4,1,0,6,Product-Based Company Internship,1,6,2,2,0,92,5,6,8,3,Medium,1
+7.57,1,BCA,3,Beginner,95,39,904,Data Analytics,4,4,3,2,4,Company Internship,2,4,0,0,0,77,6,7,5,3,Low,1
+7.02,1,BTech CSE,4,Intermediate,14,46,1289,Data Analytics,5,3,1,2,5,Company Internship,1,6,1,0,0,58,5,7,4,1,Medium,0
+5.98,0,BCA,1,Intermediate,217,87,929,AI / Machine Learning,6,3,2,1,9,None,0,0,4,2,1,80,6,6,8,5,High,1
+5.83,1,BTech AIML,4,Beginner,80,5,1432,Mobile Development,10,3,1,0,7,None,0,0,1,0,0,77,7,10,8,1,Medium,0
+8.14,0,Other CS/IT,1,Beginner,40,33,838,AI / Machine Learning,5,0,0,0,7,None,0,0,2,3,0,61,5,5,5,7,High,0
+7.16,0,MCA,3,Intermediate,54,32,1061,Data Science,5,1,0,0,9,Startup Internship,1,3,2,0,0,55,8,9,5,4,Low,1
+6.82,1,BTech CSE,1,Beginner,100,29,1216,Cybersecurity,5,3,1,0,6,Product-Based Company Internship,1,6,1,1,0,49,5,9,7,3,Medium,1
+7.46,2,BTech CSE,4,Beginner,62,36,1261,AI / Machine Learning,6,5,1,0,6,Product-Based Company Internship,1,6,1,4,2,41,7,7,4,1,Low,0
+8.28,0,BTech CSE,1,Intermediate,88,41,1291,Cloud / DevOps,8,6,3,0,7,None,0,0,4,2,1,56,8,7,10,2,Low,1
+7.64,1,BTech AIML,2,Advanced,35,60,879,Cloud / DevOps,4,6,2,0,8,Virtual Internship,1,5,4,1,0,63,7,8,4,0,Low,0
+6.76,1,BTech CSE,1,Intermediate,190,30,949,Full Stack Development,8,4,1,1,9,None,0,0,0,1,0,85,3,6,7,4,Medium,1
+8.74,1,BCA,3,Intermediate,55,72,305,Cloud / DevOps,3,1,0,0,7,Startup Internship,1,4,4,2,0,78,7,5,6,1,Medium,0
+9.11,1,BTech AIML,3,Advanced,10,30,899,Cybersecurity,6,1,0,0,6,Company Internship,2,4,2,0,0,69,5,5,4,1,Medium,1
+7.97,0,MCA,3,Intermediate,66,16,1234,Backend Development,4,2,1,1,5,Company Internship,1,6,0,1,0,38,4,7,4,5,Medium,1
+8.47,0,BTech CSE,2,Intermediate,48,28,1183,Other,5,7,2,0,5,Product-Based Company Internship,4,8,3,2,0,70,7,5,8,1,Low,1
+8.75,2,BTech AIML,3,Intermediate,182,11,928,Full Stack Development,4,5,4,2,6,Startup Internship,1,5,3,0,0,41,4,5,7,3,Medium,1
+8.64,0,BTech CSE,2,Beginner,40,12,1392,Frontend Development,6,2,0,1,11,Company Internship,4,16,1,0,0,79,7,4,5,3,Low,0
+8.09,0,Other CS/IT,3,Beginner,61,21,850,Other,3,1,1,0,10,Product-Based Company Internship,1,3,1,1,0,80,9,4,5,2,Low,1
+8.08,0,BTech CSE,7,Intermediate,102,19,764,Cybersecurity,6,2,1,0,6,Company Internship,1,5,2,3,0,67,7,5,5,2,Medium,1
+8.0,0,BTech CSE,3,Beginner,135,59,828,Mobile Development,6,3,2,1,8,None,0,0,2,0,0,78,6,5,8,7,High,1
+6.3,1,BTech CSE,5,Intermediate,227,21,658,Cloud / DevOps,10,2,1,1,8,None,0,0,2,1,0,81,6,6,8,3,High,1
+8.19,1,MCA,3,Beginner,43,10,1112,Backend Development,4,3,1,1,4,None,0,0,1,3,0,68,8,5,7,4,High,1
+6.03,0,BTech CSE,3,Intermediate,210,24,1025,Data Science,2,1,0,1,7,None,0,0,1,0,0,64,6,7,6,0,Low,0
+6.62,0,BTech AIML,4,Beginner,177,30,1109,Data Analytics,4,4,2,2,12,Startup Internship,1,6,1,2,0,46,6,10,7,2,Medium,1
+8.82,0,BCA,3,Intermediate,47,26,842,Full Stack Development,3,4,2,1,12,Company Internship,1,6,1,0,0,61,5,8,3,3,High,1
+8.33,3,BCA,2,Intermediate,43,10,935,Data Analytics,7,3,1,1,12,None,0,0,3,1,0,51,5,4,6,2,Low,1
+9.01,1,BTech CSE,4,Intermediate,119,63,384,Full Stack Development,6,4,2,2,14,None,0,0,3,1,0,51,8,6,8,1,Medium,1
+7.16,1,BTech CSE,3,Beginner,87,4,1048,Frontend Development,3,2,1,1,7,None,0,0,4,1,0,55,6,4,6,1,Low,1
+6.24,0,BTech IT,4,Beginner,119,26,976,Frontend Development,3,3,0,1,4,Product-Based Company Internship,1,5,0,1,0,37,7,6,6,5,High,0
+7.2,0,BTech CSE,1,Advanced,68,9,664,Frontend Development,8,0,0,0,5,None,0,0,3,1,0,81,7,7,5,2,Medium,1
+7.56,0,BCA,4,Beginner,93,49,923,Full Stack Development,6,2,0,0,6,None,0,0,3,1,0,69,5,6,5,4,High,0
+7.53,0,BTech IT,6,Intermediate,80,33,883,Other,9,0,0,0,12,Startup Internship,1,3,1,1,0,83,5,4,5,1,Low,0
+8.64,3,BTech IT,3,Beginner,118,30,1409,Cybersecurity,4,5,2,0,8,Startup Internship,1,3,4,3,0,78,7,5,6,4,Low,1
+7.07,1,BTech CSE,2,Beginner,41,20,674,Data Analytics,7,2,1,1,6,None,0,0,0,2,0,73,7,8,5,5,Medium,0
+7.82,0,BTech AIML,1,Intermediate,99,59,1036,AI / Machine Learning,10,1,1,1,5,Company Internship,3,9,3,1,0,78,6,7,3,1,Low,1
+6.41,0,BTech CSE,2,Intermediate,224,20,666,Frontend Development,5,4,1,1,5,Virtual Internship,1,3,1,4,0,68,7,5,7,4,High,0
+7.92,0,BCA,2,Beginner,215,77,805,Other,5,3,1,2,8,Startup Internship,1,4,2,2,1,86,8,4,7,7,Medium,0
+7.45,0,BTech CSE,3,Advanced,108,12,1022,Mobile Development,3,2,0,1,9,Company Internship,1,5,1,2,0,58,6,6,7,4,Medium,1
+6.66,0,Other CS/IT,3,Beginner,41,24,895,Mobile Development,4,2,0,1,6,None,0,0,1,2,0,66,5,6,4,3,Low,0
+7.2,0,BCA,1,Intermediate,297,41,948,Data Science,7,0,0,0,7,None,0,0,2,4,1,62,7,4,5,3,Medium,1
+7.26,1,BTech CSE,7,Intermediate,118,35,1037,Full Stack Development,2,2,0,1,8,Virtual Internship,1,4,2,1,1,96,5,6,7,5,High,1
+7.17,1,BTech CSE,2,Intermediate,278,23,822,Cloud / DevOps,3,3,1,0,10,None,0,0,3,2,0,57,7,5,6,5,Medium,0
+9.31,1,BTech IT,2,Intermediate,121,5,1180,Data Science,3,5,3,1,7,None,0,0,1,4,1,85,6,5,5,2,Medium,1
+7.35,1,BTech CSE,2,Beginner,6,27,871,Backend Development,3,6,4,1,3,None,0,0,4,0,0,46,5,5,8,2,Medium,1
+7.19,1,BTech CSE,4,Advanced,295,18,925,AI / Machine Learning,10,3,0,1,6,Virtual Internship,1,3,1,0,0,68,6,7,5,2,Medium,1
+5.25,0,MCA,1,Intermediate,160,15,1044,Full Stack Development,2,1,1,0,8,Product-Based Company Internship,1,5,0,3,1,63,6,6,1,3,Low,0
+6.51,0,BTech AIML,3,Advanced,91,42,1009,Cybersecurity,7,2,1,1,5,Startup Internship,1,4,4,2,0,51,8,8,6,5,High,1
+7.17,1,BTech CSE,2,Advanced,16,4,1117,Frontend Development,4,4,1,2,8,Product-Based Company Internship,1,3,6,3,1,56,5,6,6,1,Low,0
+6.73,0,BTech AIML,2,Advanced,172,24,1032,Cybersecurity,6,3,2,0,3,Virtual Internship,1,4,2,1,0,74,5,8,6,3,Low,1
+8.9,0,BTech CSE,4,Intermediate,120,1,1072,Other,9,3,3,1,4,Virtual Internship,1,2,2,0,0,61,6,4,7,3,High,1
+7.28,0,Other CS/IT,3,Intermediate,352,35,865,Full Stack Development,8,2,0,1,8,None,0,0,3,0,0,52,7,6,5,2,Medium,1
+8.8,0,BTech CSE,2,Intermediate,259,43,672,Cloud / DevOps,5,8,3,3,7,None,0,0,1,1,0,79,8,5,8,3,Medium,1
+7.51,1,BCA,5,Intermediate,272,27,579,Full Stack Development,2,2,0,2,8,None,0,0,0,2,0,66,7,7,4,4,Low,0
+7.49,1,MCA,6,Intermediate,105,17,516,Cybersecurity,2,5,1,1,11,None,0,0,2,4,0,71,8,7,6,2,High,1
+7.36,0,BTech CSE,4,Intermediate,102,59,1408,Data Analytics,8,1,0,0,5,Company Internship,2,10,1,0,0,82,8,9,5,2,Medium,1
+7.45,0,BTech CSE,4,Beginner,121,61,375,Full Stack Development,6,3,0,2,3,Virtual Internship,1,6,2,3,0,89,7,4,8,3,Medium,0
+9.25,0,BTech IT,1,Advanced,52,31,1260,Mobile Development,4,6,3,0,12,None,0,0,1,3,0,32,5,5,5,1,Low,1
+5.01,1,MCA,3,Beginner,93,68,737,Mobile Development,10,3,0,2,6,Company Internship,1,4,5,1,0,64,6,7,6,2,Medium,0
+5.35,1,BTech AIML,1,Advanced,79,12,1258,Other,4,5,2,0,6,None,0,0,1,2,0,41,4,6,6,5,Low,0
+6.88,1,BCA,6,Beginner,206,22,377,Data Science,4,2,1,0,5,Product-Based Company Internship,1,3,0,2,0,98,7,4,6,3,Low,1
+7.47,0,MCA,4,Beginner,235,2,889,Other,4,1,1,0,10,Company Internship,2,12,2,3,1,68,6,7,5,2,Medium,0
+8.17,1,MCA,3,Advanced,146,9,1328,Cloud / DevOps,8,0,0,0,8,None,0,0,0,1,0,81,7,5,7,2,High,1
+7.95,1,BTech IT,4,Advanced,45,8,1135,Data Analytics,2,1,0,1,8,None,0,0,2,1,1,57,6,7,6,5,Low,0
+7.05,0,BTech AIML,4,Intermediate,308,35,862,AI / Machine Learning,5,2,0,0,11,MAANG / Top-Tier Tech Internship,2,8,2,0,0,61,6,3,7,2,Low,1
+8.52,0,BCA,5,Advanced,172,9,445,Backend Development,6,3,1,2,7,Company Internship,1,5,4,2,2,82,7,6,9,3,High,1
+8.53,1,BTech CSE,2,Beginner,115,14,606,Cloud / DevOps,4,3,0,2,8,Product-Based Company Internship,3,18,0,1,0,74,6,6,6,3,Medium,1
+7.64,2,MCA,4,Advanced,136,15,1311,Mobile Development,6,1,0,1,8,None,0,0,2,1,0,91,5,6,4,1,Medium,1
+8.46,0,BTech CSE,2,Intermediate,25,7,859,Full Stack Development,7,2,1,2,9,Startup Internship,1,2,2,1,0,53,5,7,9,3,Medium,1
+7.74,2,BTech CSE,6,Intermediate,79,25,931,Data Science,2,3,1,2,4,None,0,0,0,0,0,63,7,6,8,0,Low,1
+6.86,0,MCA,4,Intermediate,218,29,1024,Full Stack Development,8,4,1,2,5,Virtual Internship,1,4,2,0,0,74,4,7,7,5,Medium,1
+8.18,0,BTech IT,2,Beginner,24,6,611,AI / Machine Learning,6,6,1,2,6,None,0,0,1,1,0,76,9,6,6,7,High,1
+7.57,0,BTech CSE,4,Intermediate,23,39,1056,Mobile Development,7,6,3,3,9,Company Internship,1,4,2,2,0,72,9,7,7,2,Medium,1
+7.45,1,BTech CSE,1,Intermediate,172,11,841,Cloud / DevOps,8,2,2,2,3,Startup Internship,1,3,2,0,0,46,4,3,2,0,High,0
+9.0,0,BTech AIML,1,Beginner,129,15,1026,Frontend Development,6,1,0,0,4,Company Internship,4,16,1,1,1,52,7,1,9,3,Medium,1
+4.88,0,MCA,1,Advanced,24,33,800,Mobile Development,12,3,1,0,7,None,0,0,2,0,0,71,8,8,8,6,Low,0
+5.96,0,BTech CSE,1,Intermediate,74,15,541,Full Stack Development,5,4,2,1,11,MAANG / Top-Tier Tech Internship,2,6,0,1,0,43,5,5,6,4,Low,1
+6.2,0,BTech CSE,2,Beginner,115,9,839,Full Stack Development,5,5,1,2,8,Virtual Internship,1,6,1,3,0,53,7,3,8,4,Low,0
+7.07,1,BTech IT,2,Intermediate,105,24,1117,Other,5,4,3,3,8,Product-Based Company Internship,3,12,2,3,1,67,6,6,7,4,High,1
+7.18,0,Other CS/IT,4,Beginner,122,49,1052,Full Stack Development,6,7,1,1,3,Company Internship,1,2,4,2,1,54,8,5,4,3,High,1
+5.87,1,BTech CSE,1,Beginner,69,45,958,Backend Development,5,4,2,3,9,None,0,0,4,0,0,69,6,7,6,1,Low,0
+6.42,0,Other CS/IT,1,Intermediate,109,14,1184,Frontend Development,3,1,0,0,4,Company Internship,1,3,2,4,1,65,8,7,7,3,Low,1
+6.55,0,Other CS/IT,2,Beginner,146,10,897,Data Analytics,2,3,1,1,4,Startup Internship,1,2,2,0,0,54,6,5,6,1,High,0
+10.0,2,BTech IT,2,Beginner,138,12,965,Data Analytics,6,1,1,1,10,None,0,0,2,3,1,55,6,8,6,3,Medium,1
+9.34,0,MCA,1,Intermediate,71,46,825,Cybersecurity,4,3,2,2,9,None,0,0,4,2,0,85,7,4,8,4,Medium,1
+7.02,0,BCA,3,Beginner,155,12,1199,Other,4,2,1,1,10,Product-Based Company Internship,3,6,2,1,0,72,8,2,6,4,Low,1
+7.07,1,BTech AIML,2,Advanced,40,66,1026,Mobile Development,9,0,0,0,10,MAANG / Top-Tier Tech Internship,2,4,2,0,0,70,3,6,9,9,Low,0
+6.24,2,BTech IT,4,Intermediate,54,33,805,Data Science,4,0,0,0,4,Startup Internship,3,15,1,2,0,67,2,6,5,2,Low,0
+5.45,2,MCA,3,Beginner,172,22,563,Full Stack Development,6,5,2,3,5,None,0,0,3,1,1,52,7,3,7,8,Medium,1
+7.33,2,MCA,5,Intermediate,153,14,1237,Other,6,3,1,2,6,Virtual Internship,1,3,2,1,0,58,5,7,4,3,High,0
+6.4,1,BCA,3,Beginner,76,25,757,Data Analytics,7,1,1,1,9,None,0,0,2,0,0,30,4,3,7,5,Medium,0
+7.36,1,Other CS/IT,2,Intermediate,53,9,969,Backend Development,8,4,1,2,4,Startup Internship,1,3,0,2,0,56,6,6,4,2,Medium,1
+5.77,1,BTech IT,4,Beginner,59,6,1562,Data Analytics,8,1,0,0,9,Virtual Internship,1,2,2,3,1,57,10,7,7,2,Low,0
+6.65,1,MCA,1,Advanced,141,33,1158,AI / Machine Learning,1,4,2,0,6,Virtual Internship,1,2,2,0,0,74,4,7,8,3,High,1
+7.61,0,MCA,1,Beginner,123,22,1369,AI / Machine Learning,3,6,1,1,9,Company Internship,1,2,1,2,0,57,8,6,6,3,Medium,0
+7.83,0,BTech CSE,2,Intermediate,50,40,810,Data Science,12,4,2,0,4,MAANG / Top-Tier Tech Internship,1,6,1,0,0,78,5,5,4,5,Medium,1
+7.89,1,BTech CSE,3,Beginner,152,28,1228,Mobile Development,9,4,0,1,10,None,0,0,3,0,0,62,4,6,8,2,Low,0
+6.06,0,BTech IT,2,Beginner,74,14,957,Frontend Development,7,4,2,0,6,Virtual Internship,1,5,1,2,0,68,5,7,7,1,Medium,0
+8.35,1,MCA,3,Intermediate,41,45,1045,Other,4,3,1,0,2,Startup Internship,2,8,3,0,0,66,4,5,6,2,Low,0
+6.61,0,BTech IT,6,Intermediate,64,15,1475,Full Stack Development,5,2,1,1,6,None,0,0,3,3,0,76,4,4,4,2,Medium,0
+8.11,0,BCA,2,Advanced,98,54,878,Frontend Development,9,7,1,1,10,Virtual Internship,1,6,0,1,0,84,5,8,3,4,Medium,1
+7.44,0,BTech CSE,1,Beginner,149,15,955,Cloud / DevOps,5,3,1,0,12,None,0,0,0,2,0,51,5,9,10,1,Medium,1
+6.0,1,BTech IT,1,Beginner,142,7,715,Frontend Development,8,3,0,0,8,None,0,0,0,1,0,92,6,9,5,4,Low,0
+7.12,0,BTech AIML,4,Intermediate,85,61,1181,Mobile Development,10,3,2,0,6,Company Internship,3,6,1,1,0,53,7,1,4,2,Low,1
+7.83,2,BTech CSE,1,Intermediate,107,14,804,Mobile Development,3,0,0,0,8,None,0,0,2,1,0,63,5,8,7,1,Medium,0
+8.09,2,Other CS/IT,7,Advanced,79,15,1216,Data Science,4,3,0,1,7,Company Internship,1,6,0,5,0,58,7,5,4,5,Low,1
+7.3,1,BTech CSE,1,Advanced,50,7,521,Data Science,5,4,1,2,7,None,0,0,0,0,0,89,5,9,7,2,Low,1
+9.06,0,Other CS/IT,3,Advanced,87,21,1093,Other,7,2,0,1,10,Company Internship,1,6,2,2,1,50,6,4,8,1,Medium,1
+8.51,0,BTech CSE,3,Beginner,16,8,783,Mobile Development,8,0,0,0,7,Company Internship,1,4,0,0,0,77,3,4,4,4,Low,0
+7.18,0,Other CS/IT,2,Intermediate,238,59,1140,Cloud / DevOps,2,3,2,1,11,Company Internship,4,8,3,1,0,33,7,6,5,2,Medium,1
+8.24,1,BTech AIML,1,Intermediate,105,17,946,Frontend Development,7,4,1,3,6,None,0,0,0,2,1,78,10,5,7,3,Medium,1
+9.48,1,BTech CSE,2,Beginner,126,10,811,Data Analytics,9,2,1,1,8,Startup Internship,2,8,2,0,0,63,8,5,4,3,High,1
+9.51,0,BTech CSE,1,Intermediate,52,24,849,Full Stack Development,7,3,0,0,6,Product-Based Company Internship,1,2,2,1,0,60,6,8,4,1,Medium,1
+6.16,0,BTech CSE,1,Beginner,104,94,729,Backend Development,16,3,1,0,6,None,0,0,3,0,0,56,4,8,6,4,High,1
+6.48,0,BTech AIML,6,Beginner,117,25,1168,Cloud / DevOps,6,4,0,1,6,None,0,0,3,3,1,65,9,4,9,0,High,0
+9.01,5,MCA,6,Advanced,76,19,677,Data Science,3,3,1,1,8,Virtual Internship,1,5,1,0,0,61,6,9,5,0,Medium,1
+6.34,0,BTech IT,2,Beginner,80,23,881,Other,7,0,0,0,5,MAANG / Top-Tier Tech Internship,1,3,2,1,1,44,5,4,6,1,Low,0

@@ -1,0 +1,91 @@
+{
+  "dataset": "synthetic development data",
+  "rows": 1200,
+  "features": [
+    "cgpa",
+    "backlogs",
+    "programming_languages",
+    "leetcode_solved",
+    "leetcode_streak",
+    "competitive_programming_rating",
+    "technical_skills_count",
+    "projects_count",
+    "major_projects",
+    "deployed_projects",
+    "github_repos",
+    "internships_count",
+    "internship_months",
+    "certifications_count",
+    "hackathons_participated",
+    "hackathons_won",
+    "resume_score",
+    "communication_score",
+    "aptitude_score",
+    "technical_interview_score",
+    "open_source_contributions",
+    "degree",
+    "dsa_level",
+    "primary_domain",
+    "internship_type",
+    "github_activity"
+  ],
+  "selected_model": "logistic_regression",
+  "cross_validation_f1": {
+    "logistic_regression": {
+      "mean_f1": 0.7954210723668451,
+      "std_f1": 0.013777753325521851
+    },
+    "gaussian_nb": {
+      "mean_f1": 0.6886063103016152,
+      "std_f1": 0.04075805220297702
+    },
+    "knn": {
+      "mean_f1": 0.7702516573748482,
+      "std_f1": 0.015289746881408516
+    }
+  },
+  "test": {
+    "accuracy": 0.7125,
+    "precision": 0.7419354838709677,
+    "recall": 0.8679245283018868,
+    "f1": 0.8,
+    "roc_auc": 0.7478841524963119,
+    "confusion_matrix": [
+      [
+        33,
+        48
+      ],
+      [
+        21,
+        138
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.6111111111111112,
+        "recall": 0.4074074074074074,
+        "f1-score": 0.4888888888888889,
+        "support": 81.0
+      },
+      "1": {
+        "precision": 0.7419354838709677,
+        "recall": 0.8679245283018868,
+        "f1-score": 0.8,
+        "support": 159.0
+      },
+      "accuracy": 0.7125,
+      "macro avg": {
+        "precision": 0.6765232974910395,
+        "recall": 0.6376659678546471,
+        "f1-score": 0.6444444444444445,
+        "support": 240.0
+      },
+      "weighted avg": {
+        "precision": 0.6977822580645161,
+        "recall": 0.7125,
+        "f1-score": 0.6950000000000001,
+        "support": 240.0
+      }
+    }
+  }
+}
